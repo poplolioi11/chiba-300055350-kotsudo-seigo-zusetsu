@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《骨度正誤圖説》（村上宗占，寶曆二年跋，千葉大學附屬圖書館亥鼻分館，國書 300055350） / Kotsudo seigo zusetsu — Body Measurements and Medical Illustrations in Edo Japan</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25424357</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「骨度正誤（図説）」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055350">81291</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示未辨，〔 〕內為小字或訓點，｜分隔並行小字，從右讀起。逐欄本保留旁訓，閱讀本略訓點，雙行小註合讀，原有疑讀照留。○ 代表書中圈點，、代表短頓點。均照原書，不另加現代句讀。 ab represents a figure group or vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>骨度正誤圖説</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/0"/>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《骨度正誤圖説》（村上宗占，寶曆二年跋，千葉大學附屬圖書館亥鼻分館，國書 300055350） / Kotsudo seigo zusetsu — Body Measurements and Medical Illustrations in Edo Japan</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25425062</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「骨度正誤（図説）」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055350">81291</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示未辨，〔 〕內為小字或訓點，｜分隔並行小字，從右讀起。逐欄本保留旁訓，閱讀本略訓點，雙行小註合讀，原有疑讀照留。○ 代表書中圈點，、代表短頓點。均照原書，不另加現代句讀。 ab represents a figure group or vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>骨度正誤圖説</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/0"/>
 <pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/1"/>
 <pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/2"/>
 <ab xml:id="c003R01" type="column" n="R01">世ニ福シ取ル又ハ不<hi rend="small">㆑</hi>取ハ病ナリタイセツハ醫々ハ</ab>
 <ab xml:id="c003R02" type="column" n="R02">病察之傳先ニ身内之色ヲ觀ズルニ</ab>
 <ab xml:id="c003R03" type="column" n="R03">多少相ニアヤシムハ眼中ナリ無眼</ab>
-<ab xml:id="c003R04" type="column" n="R04">人者凡ナリ又我レガ無眼ナレバヨンジ</ab>
-<ab xml:id="c003R05" type="column" n="R05">ヤウナリヨク〳〵察シタル後手ヲ掛ケ</ab>
+<ab xml:id="c003R04" type="column" n="R04">人者凡ナリ又我レガ無眼ナレバ<unclear>ヲ</unclear>ンジ</ab>
+<ab xml:id="c003R05" type="column" n="R05">ヤウナリヨク〱察シタル後手ヲ掛ケ</ab>
 <ab xml:id="c003R06" type="column" n="R06">テ脉ヲ取ル可前ニ我レノ安ンジテ後之法</ab>
 <ab xml:id="c003L01" type="column" n="L01">骨度正誤序</ab>
 <ab xml:id="c003L02" type="column" n="L02">蓋醫之術大也人之死生係焉而其疾</ab>
@@ -16,7 +16,7 @@
 <ab xml:id="c003L06" type="column" n="L06">國家外平百有餘年豪傑并起夫人專</ab>
 <ab xml:id="c003L07" type="column" n="L07">門不乏其術唯經絡骨度惟難嚮水野</ab>
 <pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/3"/>
-<ab xml:id="c004R01" type="column" n="R01">壹列公出村上宗占所著書示不佞且</ab>
+<ab xml:id="c004R01" type="column" n="R01">壹<unclear>列</unclear>公出村上宗占所著書示不佞且</ab>
 <ab xml:id="c004R02" type="column" n="R02">命序不佞熟讀其書錯綜諸說參考百</ab>
 <ab xml:id="c004R03" type="column" n="R03">家正其違刊其謬間加己意以發千載</ab>
 <ab xml:id="c004R04" type="column" n="R04">不言之妙於是乎經絡之理骨度之法</ab>
@@ -30,84 +30,84 @@
 <ab xml:id="c004L05" type="column" n="L05">江都　官醫　井上雅貴撰</ab>
 <pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/4"/>
 <ab xml:id="c005L01" type="column" n="L01">骨度正誤自序</ab>
-<ab xml:id="c005L02" type="column" n="L02">夫<hi rend="small">レ</hi>氣血<hi rend="small">ハ</hi>者譬<hi rend="small">ヘハ</hi>如<hi rend="small">㆓</hi>流水<hi rend="small">ノ㆒</hi>也。經絡<hi rend="small">ハ</hi>者猶<hi rend="small">ヲ㆓</hi>堤坊<hi rend="small">ノ</hi>之</ab>
-<ab xml:id="c005L03" type="column" n="L03">在<hi rend="small">ルカ㆓</hi>河水<hi rend="small">ニ㆒</hi>也。是以<hi rend="small">テ</hi>流水爲<hi rend="small">メニ㆑</hi>物<hi rend="small">ノ</hi>妨礙<hi rend="small">スルトキハ</hi>則。乍<hi rend="small">メ</hi>行沈</ab>
-<ab xml:id="c005L04" type="column" n="L04">濫<hi rend="small">メ</hi>以<hi rend="small">テ</hi>遂<hi rend="small">ヒニ</hi>失<hi rend="small">ス㆓</hi>其<hi rend="small">ノ</hi>性<hi rend="small">ヲ㆒</hi>也。矣人<hi rend="small">ノ</hi>之經絡爲<hi rend="small">メニ㆑</hi>邪雍塞<hi rend="small">スルトキ</hi></ab>
+<ab xml:id="c005L02" type="column" n="L02">夫<hi rend="small">レ</hi>氣血<hi rend="small">ハ</hi>者譬<hi rend="small">ヘハ</hi>如<hi rend="small">㆓</hi>流水<hi rend="small">ノ㆒</hi>也。經絡<hi rend="small">ハ</hi>者猶<hi rend="small">ヲ㆔</hi>堤坊<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c005L03" type="column" n="L03">在<hi rend="small">ルカ㆓</hi>河水<hi rend="small">ニ㆒</hi>也。是以<hi rend="small">テ</hi>流水爲<hi rend="small">メニ㆑</hi>物<hi rend="small">ノ</hi>妨礙<hi rend="small">スレ<unclear>寸</unclear>ハ</hi>則。妄行<unclear>沈</unclear></ab>
+<ab xml:id="c005L04" type="column" n="L04">濫<hi rend="small">メ</hi>以<hi rend="small">テ</hi>遂<hi rend="small">ヒニ</hi>失<hi rend="small">ス㆓</hi>其<hi rend="small">ノ</hi>性<hi rend="small">ヲ㆒</hi>也。矣人<hi rend="small">ノ</hi>之經絡爲<hi rend="small">メニ㆑</hi>邪壅塞<hi rend="small">スル<unclear>寸</unclear></hi></ab>
 <ab xml:id="c005L05" type="column" n="L05">則。氣血爲<hi rend="small">メニ㆑</hi>之<hi rend="small">カ</hi>不<hi rend="small">メ㆑</hi>行<hi rend="small">カ</hi>而疾病立<hi rend="small">トコロニ</hi>至<hi rend="small">レ</hi>焉。欲<hi rend="small">スル㆑</hi>治<hi rend="small">セント㆑</hi>之<hi rend="small">ヲ</hi></ab>
 <ab xml:id="c005L06" type="column" n="L06">者<hi rend="small">ハ</hi>。能<hi rend="small">ク</hi>視<hi rend="small">㆓</hi>其<hi rend="small">ノ</hi>通塞<hi rend="small">ヲ㆒</hi>因<hi rend="small">テ㆓</hi>其<hi rend="small">ノ</hi>正道<hi rend="small">ニ㆒</hi>而。考<hi rend="small">ヘ㆓</hi>其<hi rend="small">ノ</hi>經絡<hi rend="small">ヲ㆒</hi>。究<hi rend="small">メ㆓</hi></ab>
 <ab xml:id="c005L07" type="column" n="L07">其<hi rend="small">ノ</hi>兪穴<hi rend="small">ヲ㆒</hi>。於<hi rend="small">テ㆑</hi>斯<hi rend="small">ニ</hi>也。鍼灸湯液施<hi rend="small">ス㆓</hi>其<hi rend="small">ノ</hi>宜<hi rend="small">キヲ㆒</hi>。豈<hi rend="small">ニ</hi>可<hi rend="small">ン㆑</hi>不<hi rend="small">ル㆓</hi></ab>
 <ab xml:id="c005L08" type="column" n="L08">九折<hi rend="small">シテ</hi>相<hi rend="small">ヒ</hi>慎<hi rend="small">マ㆒</hi>乎<hi rend="small">ヤ</hi>。故<hi rend="small">ニ</hi>伯仁<hi rend="small">ノ</hi>曰。不<hi rend="small">レハ㆑</hi>明<hi rend="small">ナラ㆓</hi>經絡<hi rend="small">ニ㆒</hi>則。不<hi rend="small">㆑</hi>知<hi rend="small">ラ㆓</hi></ab>
 <ab xml:id="c005L09" type="column" n="L09">邪<hi rend="small">ノ</hi>之所<hi rend="small">ヲ㆒㆑</hi>在<hi rend="small">ル</hi>。信<hi rend="small">ナル</hi>哉。此言也。今也。考<hi rend="small">ヘ㆓</hi>究<hi rend="small">ル</hi>經絡兪</ab>
 <pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/5"/>
-<ab xml:id="c006R01" type="column" n="R01">穴<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>。或<hi rend="small">ハ</hi>有<hi rend="small">リ</hi>焉。或<hi rend="small">ハ</hi>無<hi rend="small">シ</hi>焉。奚<hi rend="small">ソ</hi>得<hi rend="small">ン㆓</hi>其<hi rend="small">ノ</hi>眞<hi rend="small">ヲ㆒</hi>乎。蓋<hi rend="small">シ</hi>兪穴<hi rend="small">ノ</hi></ab>
+<ab xml:id="c006R01" type="column" n="R01">穴<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>。或<hi rend="small">ハ</hi>有<hi rend="small">リ</hi>焉。或<hi rend="small">ハ</hi>無<hi rend="small">シ</hi>焉。<unclear>奚</unclear><hi rend="small">ンソ</hi>得<hi rend="small">ン㆒</hi>其<hi rend="small">ノ</hi>眞<hi rend="small">ヲ㆒</hi>乎。蓋<hi rend="small">シ</hi>兪穴<hi rend="small">ノ</hi></ab>
 <ab xml:id="c006R02" type="column" n="R02">之正道在<hi rend="small">リ㆓</hi>骨度<hi rend="small">ニ㆒</hi>。骨度一<hi rend="small">ヒ</hi>差<hi rend="small">ヘハ</hi>則穴處無<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>差<hi rend="small">ハ</hi></ab>
-<ab xml:id="c006R03" type="column" n="R03">而。穴處差<hi rend="small">ヘハ</hi>則。灸刺非<hi rend="small">㆓</hi>徒<hi rend="small">ニ</hi>無<hi rend="small">キノミニ㆒㆑</hi>益。且<hi rend="small">ツ</hi>施<hi rend="small">スコト㆓</hi>害<hi rend="small">ヲ</hi>於人<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c006R03" type="column" n="R03">而。穴處差<hi rend="small">ヘハ</hi>則。灸刺非<hi rend="small">㆓</hi>徒<hi rend="small">㆓</hi>無<hi rend="small">キノミニ㆒㆑</hi>益。且<hi rend="small">ツ</hi>施<hi rend="small">ス<unclear>コト</unclear>㆓</hi>害<hi rend="small">ヲ</hi>於人<hi rend="small">ニ㆒</hi></ab>
 <ab xml:id="c006R04" type="column" n="R04">也<hi rend="small">ヤ</hi>必<hi rend="small">セリ</hi>矣。故<hi rend="small">ニ</hi>聖人立<hi rend="small">テ㆓</hi>骨度<hi rend="small">ノ</hi>之法<hi rend="small">ヲ㆒</hi>。以<hi rend="small">テ</hi>垂<hi rend="small">ル㆓</hi>教<hi rend="small">ヲ</hi>於後</ab>
 <ab xml:id="c006R05" type="column" n="R05">世<hi rend="small">ニ㆒</hi>。實<hi rend="small">ニ</hi>不易<hi rend="small">ノ</hi>之法也。向來經絡<hi rend="small">ノ</hi>之書。灸刺之</ab>
-<ab xml:id="c006R06" type="column" n="R06">法。積<hi rend="small">ンテ</hi>爲<hi rend="small">㆓</hi>卷數<hi rend="small">ヲ㆒</hi>。周<hi rend="small">ク</hi>行<hi rend="small">ル㆓</hi>于世<hi rend="small">ニ㆒</hi>家々喩<hi rend="small">シ</hi>戸<hi rend="small">コトニ</hi>曉<hi rend="small">ス</hi>。其<hi rend="small">ノ</hi>有<hi rend="small">ルコト㆑</hi>功<hi rend="small">㆓</hi></ab>
-<ab xml:id="c006R07" type="column" n="R07">於學者<hi rend="small">ニ㆒</hi>亦不<hi rend="small">㆑</hi>少<hi rend="small">カラ</hi>焉。然<hi rend="small">モ</hi>未<hi rend="small">タル㆑</hi>合<hi rend="small">㆓</hi>經旨<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>間々在<hi rend="small">リ</hi>矣。</ab>
+<ab xml:id="c006R06" type="column" n="R06">法。積<hi rend="small">ンテ</hi>爲<hi rend="small">㆓</hi>卷數<hi rend="small">ヲ㆒</hi>。周<hi rend="small">ク</hi>行<hi rend="small">ル㆓</hi>于世<hi rend="small">ニ㆒</hi>家々喩<hi rend="small">シ</hi>戸<hi rend="small">コトニ</hi>曉<hi rend="small">ス</hi>。其<hi rend="small">ノ</hi>有<hi rend="small">ル<unclear>ヲ</unclear>㆑</hi>功<hi rend="small">㆓</hi></ab>
+<ab xml:id="c006R07" type="column" n="R07">於學者<hi rend="small">ニ㆒</hi>亦不<hi rend="small">㆑</hi>少<hi rend="small">カラ</hi>焉。然<hi rend="small"><unclear>トモ</unclear></hi>未<hi rend="small">タル㆑</hi>合<hi rend="small">ハ㆓</hi>經旨<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>間々在<hi rend="small">リ</hi>矣。</ab>
 <ab xml:id="c006R08" type="column" n="R08">或人曰<hi rend="small">ク</hi>。視<hi rend="small">ルニ㆓</hi>此<hi rend="small">ノ</hi>書<hi rend="small">ヲ㆒</hi>。大凡的<hi rend="small">㆓</hi>張介賓<hi rend="small">ヲ㆒</hi>而。議<hi rend="small">ス</hi>。汝曾<hi rend="small">テ</hi>有<hi rend="small">ル</hi></ab>
 <ab xml:id="c006R09" type="column" n="R09"><hi rend="small">㆑</hi>讎<hi rend="small">㆓</hi>于張氏<hi rend="small">ニ㆒</hi>歟。抑〻按<hi rend="small">スルニ</hi>。景岳<hi rend="small">ハ</hi>者。明朝醫家<hi rend="small">ノ</hi>之孤</ab>
-<ab xml:id="c006L01" type="column" n="L01">霍。德高<hi rend="small">ク</hi>。才智豐<hi rend="small">ナリ</hi>而。天下顯名<hi rend="small">ノ</hi>之人也。合靈</ab>
+<ab xml:id="c006L01" type="column" n="L01">霍。德高<hi rend="small">ク</hi>。才智豐<hi rend="small"><unclear>ニシ</unclear></hi>而。天下顯名<hi rend="small">ノ</hi>之人也。合靈</ab>
 <ab xml:id="c006L02" type="column" n="L02">素二經<hi rend="small">ノ</hi>之類<hi rend="small">ヲ㆒</hi>。照<hi rend="small">シ㆓</hi>己<hi rend="small">ノ</hi>之見識<hi rend="small">ヲ㆒</hi>。著<hi rend="small">シ㆓</hi>二經<hi rend="small">ノ</hi>之註<hi rend="small">ヲ㆒</hi>。開</ab>
 <ab xml:id="c006L03" type="column" n="L03">啓<hi rend="small">㆓</hi>發<hi rend="small">ス</hi>蘊奧<hi rend="small">ヲ㆒</hi>矣。其<hi rend="small">ノ</hi>功績至大<hi rend="small">ナル</hi>哉。舉<hi rend="small">テ㆑</hi>世而賞<hi rend="small">ス</hi>焉。</ab>
 <ab xml:id="c006L04" type="column" n="L04">後學講<hi rend="small">スル㆓</hi>二經<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>。多<hi rend="small">ク</hi>賴<hi rend="small">レリ㆓</hi>於類經<hi rend="small">ニ㆒</hi>也。汝今舉<hi rend="small">テ㆓</hi>張</ab>
-<ab xml:id="c006L05" type="column" n="L05">氏<hi rend="small">ノ</hi>之說<hi rend="small">ヲ㆒</hi>。以<hi rend="small">テ</hi>爲<hi rend="small">シテ㆑</hi>非<hi rend="small">ト</hi>而議<hi rend="small">スル</hi>者<hi rend="small">ハ</hi>。恐<hi rend="small">クハ</hi>關<hi rend="small">リテ㆓</hi>人<hi rend="small">ノ</hi>之情<hi rend="small">ニ㆒</hi>而不</ab>
-<ab xml:id="c006L06" type="column" n="L06">可也。予應<hi rend="small">テ㆑</hi>之曰<hi rend="small">ク</hi>。雖<hi rend="small">㆓</hi>智者<hi rend="small">ト㆒</hi>亦不<hi rend="small">㆑</hi>能<hi rend="small">ハ㆑</hi>無<hi rend="small">キコト㆓</hi>一失<hi rend="small">㆒</hi>也。</ab>
+<ab xml:id="c006L05" type="column" n="L05">氏<hi rend="small">ノ</hi>之說<hi rend="small">ヲ㆒</hi>。以<hi rend="small">テ</hi>爲<hi rend="small">シテ㆑</hi>非<hi rend="small">ト</hi>而議<hi rend="small">スル</hi>者<hi rend="small">ハ</hi>。恐<hi rend="small">クハ</hi><unclear>關</unclear><hi rend="small">リテ㆓</hi>人<hi rend="small">ノ</hi>之情<hi rend="small">ニ㆒</hi>而不</ab>
+<ab xml:id="c006L06" type="column" n="L06">可也。予應<hi rend="small">テ㆑</hi>之曰<hi rend="small">ク</hi>。雖<hi rend="small">㆓</hi>智者<hi rend="small">ト㆒</hi>亦不<hi rend="small">㆑</hi>能<hi rend="small">ハ㆑</hi>無<hi rend="small">キ<unclear>コト</unclear>㆓</hi>一失<hi rend="small">㆒</hi>也。</ab>
 <ab xml:id="c006L07" type="column" n="L07">凡<hi rend="small">ソ</hi>是<hi rend="small">ヲ</hi>爲<hi rend="small">シ㆑</hi>是<hi rend="small">ト</hi>非<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>非<hi rend="small">ト</hi>者。天下之通論<hi rend="small">ナリ</hi>也。蓋<hi rend="small">シ</hi>按<hi rend="small">スル</hi></ab>
-<ab xml:id="c006L08" type="column" n="L08">類經附翼心主三焦命門辨。其<hi rend="small">ノ</hi>下<hi rend="small">ヒリテ</hi>者<hi rend="small">ハ</hi>。是<hi rend="small">トシ㆑</hi>之<hi rend="small">ヲ</hi></ab>
-<ab xml:id="c006L09" type="column" n="L09">高<hi rend="small">キ</hi>者。非<hi rend="small">トス㆑</hi>之<hi rend="small">ヲ</hi>。又圖翼謂所兪篇俠脊寸法形</ab>
+<ab xml:id="c006L08" type="column" n="L08">類經附翼心主三焦命門辨。其<hi rend="small">ノ</hi>下<hi rend="small"><unclear>ヒリト</unclear></hi>者<hi rend="small">ハ</hi>。是<hi rend="small">トシ㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c006L09" type="column" n="L09">高<hi rend="small">キ</hi>者。非<hi rend="small">トス㆑</hi>之<hi rend="small">ヲ</hi>。又圖翼謂<hi rend="small"><unclear>ク</unclear></hi><unclear>背</unclear>兪篇俠脊寸法形</ab>
 <pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/6"/>
 <ab xml:id="c007R01" type="column" n="R01">志篇草度<hi rend="small">ノ</hi>之法象。胸腹骨度<hi rend="small">ノ</hi>之折法。肩<hi rend="small">ヨリ</hi>至<hi rend="small">ル</hi></ab>
 <ab xml:id="c007R02" type="column" n="R02"><hi rend="small">㆑</hi>肘<hi rend="small">ニ</hi>骨度<hi rend="small">ノ</hi>之註。倶<hi rend="small">ニ</hi>皆<hi rend="small">ナ</hi>非<hi rend="small">㆓</hi>經旨<hi rend="small">ニ㆒</hi>也。雖<hi rend="small">㆑</hi>然<hi rend="small">リト</hi>舉<hi rend="small">テ㆑</hi>世以</ab>
 <ab xml:id="c007R03" type="column" n="R03">爲<hi rend="small">㆓</hi>博識敏達<hi rend="small">㆒</hi>。故<hi rend="small">ニ</hi>不<hi rend="small">㆑</hi>正<hi rend="small">サ㆓</hi>其<hi rend="small">ノ</hi>非<hi rend="small">ヲ㆒</hi>而。是<hi rend="small">トシ㆑</hi>之信<hi rend="small">スル㆑</hi>之者</ab>
-<ab xml:id="c007R04" type="column" n="R04">衆<hi rend="small">シ</hi>矣。余曾<hi rend="small">テ</hi>嘆<hi rend="small">ス</hi>。其<hi rend="small">ノ</hi>以<hi rend="small">テ㆑</hi>繆<hi rend="small">リ</hi>傳<hi rend="small">フ㆑</hi>誤<hi rend="small">ヲ</hi>。故<hi rend="small">ニ</hi>爲<hi rend="small">㆓</hi>吾<hi rend="small">カ</hi>子弟<hi rend="small">ノ㆒</hi>著<hi rend="small">ス</hi></ab>
+<ab xml:id="c007R04" type="column" n="R04">衆<hi rend="small">シ</hi>矣。余曾<hi rend="small">テ</hi>嘆<hi rend="small">ス</hi>。其<hi rend="small">ノ</hi>以<hi rend="small">テ㆑</hi>繆<hi rend="small">シ</hi>傳<hi rend="small">フ㆑</hi>誤<hi rend="small">ヲ</hi>。故<hi rend="small">ニ</hi>爲<hi rend="small">㆓</hi>吾<hi rend="small">カ</hi>子弟<hi rend="small">ノ㆒</hi>著<hi rend="small">ス</hi></ab>
 <ab xml:id="c007R05" type="column" n="R05">此<hi rend="small">ノ</hi>書<hi rend="small">ヲ</hi>。名<hi rend="small">ケテ</hi>曰<hi rend="small">㆓</hi>骨度正誤圖說<hi rend="small">ト㆒</hi>。不<hi rend="small">㆓</hi>敢<hi rend="small">テ</hi>有<hi rend="small">㆑</hi>仇<hi rend="small">㆓</hi>於張</ab>
-<ab xml:id="c007R06" type="column" n="R06">氏<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>得<hi rend="small">㆑</hi>已<hi rend="small">ムヲ</hi>也。篇末草度之法象。別<hi rend="small">ニ</hi>以<hi rend="small">テ㆓</hi>國字<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c007R06" type="column" n="R06">氏<hi rend="small">ニ㆒</hi>不<hi rend="small">㆑</hi>得<hi rend="small">㆑</hi>已<hi rend="small">ムヲ</hi>也。篇末草度之法象。別<hi rend="small">ニ</hi>以<hi rend="small">テ㆓</hi>國字<hi rend="small">ヲ㆒</hi></ab>
 <ab xml:id="c007R07" type="column" n="R07">和解<hi rend="small">メ</hi>而。便<hi rend="small">リトス㆓</hi>於初學童蒙<hi rend="small">ニ㆒</hi>云爾</ab>
 <ab xml:id="c007R08" type="column" n="R08">延享元年甲子十一月冬至日</ab>
 <ab xml:id="c007R09" type="column" n="R09">村上親方宗占自叙</ab>
 <ab xml:id="c007L01" type="column" n="L01">凡例</ab>
 <ab xml:id="c007L02" type="column" n="L02">一　先輩數多出<hi rend="small">セリ㆓</hi>銅人形圖畫<hi rend="small">ヲ㆒</hi>矣予嘗<hi rend="small">テ</hi>視<hi rend="small">ルニ㆓</hi>其<hi rend="small">ノ</hi>圖畫<hi rend="small">ヲ㆒</hi>間</ab>
-<ab xml:id="c007L03" type="column" n="L03">有<hi rend="small">リ㆓</hi>差繆<hi rend="small">㆒</hi>故<hi rend="small">ニ</hi>初學迷<hi rend="small">フ㆓</hi>其<hi rend="small">ノ</hi>正疑<hi rend="small">ニ㆒</hi>予以<hi rend="small">テ㆑</hi>所<hi rend="small">ヲ㆑</hi>學<hi rend="small">フ㆓</hi>于師<hi rend="small">ニ㆒</hi>爲<hi rend="small">㆓</hi>子</ab>
+<ab xml:id="c007L03" type="column" n="L03">有<hi rend="small">リ㆓</hi>差繆<hi rend="small">㆒</hi>故<hi rend="small">ニ</hi>初學迷<hi rend="small">フ㆓</hi>其<hi rend="small">ノ</hi>正疑<hi rend="small">㆒</hi>予以<hi rend="small">テ㆑</hi>所<hi rend="small">ヲ㆑</hi>學<hi rend="small">フ㆓</hi>于師<hi rend="small">ニ㆒</hi>爲<hi rend="small">ニ㆓</hi>子</ab>
 <ab xml:id="c007L04" type="column" n="L04">弟<hi rend="small">ノ㆒</hi>出<hi rend="small">ス㆓</hi>圖畫<hi rend="small">ヲ㆒</hi>爲於<hi rend="small">テ㆓</hi>胸腹手足<hi rend="small">ニ㆒</hi>附<hi rend="small">㆓</hi>刻<hi rend="small">メ</hi>骨度<hi rend="small">ノ</hi>之尺寸<hi rend="small">ヲ㆒</hi>而</ab>
-<ab xml:id="c007L05" type="column" n="L05">使<hi rend="small">ム㆔</hi>兪穴<hi rend="small">ヲ</hi>求<hi rend="small">メ</hi>知<hi rend="small">ラ㆓</hi>分寸<hi rend="small">ヲ㆒</hi>也負<hi rend="small">シテ㆓</hi>附刻<hi rend="small">ヲ㆒</hi>而可<hi rend="small">シ㆑</hi>知<hi rend="small">ル㆓</hi>骨度穴處<hi rend="small">ノ</hi>之</ab>
-<ab xml:id="c007L06" type="column" n="L06">尺寸<hi rend="small">ヲ㆒</hi>是<hi rend="small">㆑</hi>發<hi rend="small">ス㆓</hi>前人未<hi rend="small">タ㆑</hi>發<hi rend="small">セ㆒</hi>也</ab>
+<ab xml:id="c007L05" type="column" n="L05">使<hi rend="small">ム㆔</hi>兪穴<hi rend="small">ノメ</hi>知<hi rend="small">ラ㆓</hi>分寸<hi rend="small">ヲ㆒</hi>也負<hi rend="small">シテ㆓</hi>附刻<hi rend="small">ヲ㆒</hi>而可<hi rend="small">シ㆑</hi>知<hi rend="small">ル㆓</hi>骨度穴處<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c007L06" type="column" n="L06">尺寸<hi rend="small">ヲ㆒</hi>是<hi rend="small">㆑</hi>發<hi rend="small">ス㆓</hi>前人未<hi rend="small">タ<unclear>㆖</unclear>㆑</hi>發<hi rend="small">セ㆒</hi>也</ab>
 <ab xml:id="c007L07" type="column" n="L07">一　篇中獨<hi rend="small">リ</hi>的<hi rend="small">トメ㆓</hi>張景岳<hi rend="small">ヲ㆒</hi>而議<hi rend="small">ス</hi>焉不<hi rend="small">ス㆓</hi>敢<hi rend="small">テ</hi>有<hi rend="small">ルニ㆒㆑</hi>讎焉按<hi rend="small">スルニ</hi>晉<hi rend="small">ノ</hi>自<hi rend="small">リ㆓</hi></ab>
-<ab xml:id="c007L08" type="column" n="L08">皇甫謐下<hi rend="small">モ</hi>至<hi rend="small">テリ㆓</hi>明世<hi rend="small">ニ㆒</hi>豪傑起<hi rend="small">テ</hi>而經絡<hi rend="small">ノ</hi>之書今不<hi rend="small">㆑</hi>乏<hi rend="small">カラ</hi></ab>
+<ab xml:id="c007L08" type="column" n="L08">皇甫謐<hi rend="small">㆒</hi>下<hi rend="small">モ</hi>至<hi rend="small">テ㆓</hi>明世<hi rend="small">ニ㆒</hi>豪傑起<hi rend="small">テ</hi>而經絡<hi rend="small">ノ</hi>之書今不<hi rend="small">㆑</hi>乏<hi rend="small">カラ</hi></ab>
 <ab xml:id="c007L09" type="column" n="L09">蓋<hi rend="small">シ</hi>各々有<hi rend="small">リ㆓</hi>得失<hi rend="small">㆒</hi>今不<hi rend="small">㆑</hi>暇<hi rend="small">アラ㆑</hi>儀<hi rend="small">スルニ</hi>焉其<hi rend="small">ノ</hi>中景岳<hi rend="small">ハ</hi>尤<hi rend="small">モ</hi>爲<hi rend="small">㆓</hi>博識</ab>
 <ab xml:id="c007L10" type="column" n="L10">顯名之<hi rend="small">ノ</hi>人<hi rend="small">㆒</hi>舉<hi rend="small">テ㆑</hi>世賞<hi rend="small">ス</hi>焉然<hi rend="small">ルニ</hi>錯<hi rend="small">ル㆓</hi>骨度<hi rend="small">ヲ㆒</hi>故兪穴<hi rend="small">ノ</hi>之分寸<hi rend="small">モ</hi></ab>
 <pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/7"/>
-<ab xml:id="c008R01" type="column" n="R01">亦間差<hi rend="small">ヒ</hi>有<hi rend="small">リ</hi>不<hi rend="small">㆑</hi>似<hi rend="small">㆓</hi>于景岳<hi rend="small">カ</hi>之聰明<hi rend="small">ニ㆒</hi>也未<hi rend="small">タ㆑</hi>聞<hi rend="small">㆘</hi>有<hi rend="small">ルコトヲ㆔</hi>正<hi rend="small">ス</hi>其<hi rend="small">ノ</hi></ab>
-<ab xml:id="c008R02" type="column" n="R02">非<hi rend="small">㆒</hi>者<hi rend="small">ノ㆖</hi>却<hi rend="small">テ</hi>而是<hi rend="small">トスルヲ㆑</hi>之者<hi rend="small">ノ</hi>有<hi rend="small">リ</hi>焉予曾<hi rend="small">テ</hi>嘆<hi rend="small">ス㆑</hi>傳<hi rend="small">ルコトヲ㆓</hi>誤<hi rend="small">ヲ</hi>於世<hi rend="small">ニ㆒</hi>斯<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi></ab>
+<ab xml:id="c008R01" type="column" n="R01">亦間差<hi rend="small">ヒ</hi>有<hi rend="small">リ</hi>不<hi rend="small">㆑</hi>似<hi rend="small">㆓</hi>于景岳<hi rend="small">カ</hi>之聰明<hi rend="small">ニ㆒</hi>也未<hi rend="small">タ㆑</hi>聞有<hi rend="small">ルコヲ㆘</hi>正<hi rend="small">ス㆓</hi>其<hi rend="small">ノ</hi></ab>
+<ab xml:id="c008R02" type="column" n="R02">非<hi rend="small">㆒</hi>者<hi rend="small">ノ㆖</hi>却<hi rend="small">テ</hi>而是<hi rend="small">トスルヲ㆑</hi>之者<hi rend="small">ノ</hi>有<hi rend="small">リ</hi>焉予曾<hi rend="small">テ</hi>嘆<hi rend="small">ス㆑</hi>傳<hi rend="small">ルコヲ㆓</hi>誤<hi rend="small">ヲ</hi>於世<hi rend="small">ニ㆒</hi>斯<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi></ab>
 <ab xml:id="c008R03" type="column" n="R03">爲<hi rend="small">㆑</hi>敵<hi rend="small">ト</hi>而議<hi rend="small">ス</hi>焉</ab>
 <ab xml:id="c008R04" type="column" n="R04">一　銅人形圖系彩以<hi rend="small">テ㆓</hi>某<hi rend="small">ノ</hi>藏府<hi rend="small">ノ</hi>之色<hi rend="small">ヲ㆒</hi>由<hi rend="small">テ㆓</hi>于素問經絡</ab>
-<ab xml:id="c008R05" type="column" n="R05">論<hi rend="small">㆒</hi>也藏經<hi rend="small">ハ</hi>濃<hi rend="small">ク</hi>府經<hi rend="small">ハ</hi>薄<hi rend="small">シ</hi>今所<hi rend="small">㆑</hi>彩<hi rend="small">スル</hi>肺經銀○大腸經</ab>
+<ab xml:id="c008R05" type="column" n="R05">論<hi rend="small">ニ㆒</hi>也藏經<hi rend="small">ハ</hi>濃<hi rend="small">ク</hi>府經<hi rend="small">ハ</hi>薄<hi rend="small">シ</hi>今所<hi rend="small">㆑</hi>彩<hi rend="small">スル</hi>肺經銀○大腸經</ab>
 <ab xml:id="c008R06" type="column" n="R06">胡粉○心經朱○小腸經丹○心胞經紫　三</ab>
-<ab xml:id="c008R07" type="column" n="R07">焦經薄紫　腎經黑　膀胱經薄黑○脾經黄</ab>
-<ab xml:id="c008R08" type="column" n="R08">○胃經薄黄○肝經青○膽經緑青○督脉金</ab>
-<ab xml:id="c008R09" type="column" n="R09">○任脉銀視<hi rend="small">テ㆓</hi>其系彩<hi rend="small">ヲ㆒</hi>而可<hi rend="small">㆑</hi>知<hi rend="small">ル㆓</hi>藏府<hi rend="small">ノ</hi>之經行<hi rend="small">ヲ㆒</hi>矣</ab>
+<ab xml:id="c008R07" type="column" n="R07">焦經薄紫　腎經黑　膀胱經薄黑○脾經黃</ab>
+<ab xml:id="c008R08" type="column" n="R08">○胃經薄黃○肝經青○膽經緑青○督脉金</ab>
+<ab xml:id="c008R09" type="column" n="R09">○任脉銀視<hi rend="small">テ㆓</hi>其系彩<hi rend="small">ヲ㆒</hi>而可<hi rend="small">㆑</hi>知<hi rend="small">ル</hi>藏府<hi rend="small">ノ</hi>之經行<hi rend="small">ヲ㆒</hi>矣</ab>
 <ab xml:id="c008R10" type="column" n="R10">凡例終</ab>
 <ab xml:id="c008L01" type="column" n="L01">目錄</ab>
 <ab xml:id="c008L02" type="column" n="L02">一　銅人形經兪校正惣圖　并骨度正誤圖</ab>
 <ab xml:id="c008L03" type="column" n="L03">二　仰人<hi rend="small">ノ</hi>之骨度差繆<hi rend="small">ノ</hi>辨</ab>
 <ab xml:id="c008L04" type="column" n="L04">三　同<hi rend="small">ク</hi>正義</ab>
 <ab xml:id="c008L05" type="column" n="L05">四　同<hi rend="small">ク</hi>詳解</ab>
-<ab xml:id="c008L06" type="column" n="L06">五　巨闕下穴下說<hi rend="small">ニ</hi>謂<hi rend="small">フ㆓</hi>臍上六寸<hi rend="small">ト㆒</hi>當<hi rend="small">ニキ㆑</hi>爲<hi rend="small">㆓</hi>六寸半<hi rend="small">ト㆒</hi>辨</ab>
-<ab xml:id="c008L07" type="column" n="L07">六　臍<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>横骨<hi rend="small">ニ㆒</hi>下說<hi rend="small">ニ</hi>謂<hi rend="small">フ㆓</hi>五寸<hi rend="small">ト㆒</hi>也正義詳解</ab>
-<ab xml:id="c008L08" type="column" n="L08">七　兩乳<hi rend="small">ノ</hi>間<hi rend="small">ニアハ</hi>在<hi rend="small">㆓</hi>骨度<hi rend="small">ニ㆒</hi>爲<hi rend="small">㆓</hi>九寸半<hi rend="small">ト㆒</hi>取<hi rend="small">ル㆓</hi>經穴<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>當<hi rend="small">ニキ㆑</hi>爲<hi rend="small">㆓</hi>八寸<hi rend="small">ト㆒</hi>辨</ab>
-<ab xml:id="c008L09" type="column" n="L09">八　肩<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆑</hi>肘<hi rend="small">キニ</hi>下尺七寸下說有<hi rend="small">リ㆑</hi>誤以<hi rend="small">テ</hi>辨<hi rend="small">ス</hi></ab>
+<ab xml:id="c008L06" type="column" n="L06">五　巨闕<hi rend="small">ノ</hi>一穴一說<hi rend="small">ニ</hi>調<hi rend="small">フ㆓</hi>臍上六寸<hi rend="small">ト㆒</hi>當<hi rend="small">ニキ㆑</hi>爲<hi rend="small">㆓</hi>六寸半<hi rend="small">ト㆒</hi>辨</ab>
+<ab xml:id="c008L07" type="column" n="L07">六　臍<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>横骨<hi rend="small">ニ㆒</hi>一說<hi rend="small">ニ</hi>調<hi rend="small">フ㆓</hi>五寸<hi rend="small">ト㆒</hi>也正義詳解</ab>
+<ab xml:id="c008L08" type="column" n="L08">七　兩乳<hi rend="small">ノ</hi>濶<hi rend="small"><unclear>サ</unclear></hi>在<hi rend="small">テハ㆓</hi>骨度<hi rend="small">ニ㆒</hi>爲<hi rend="small">㆓</hi>九寸半<hi rend="small">ト㆒</hi>取<hi rend="small">ル㆓</hi>經穴<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>當<hi rend="small">ニキ㆑</hi>爲<hi rend="small">㆓</hi>八寸<hi rend="small">ト㆒</hi>辨</ab>
+<ab xml:id="c008L09" type="column" n="L09">八　肩<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆑</hi>肘<hi rend="small">チニ</hi>一尺七寸一說有<hi rend="small">リ㆑</hi>誤以<hi rend="small">テ</hi>辨<hi rend="small">ス</hi></ab>
 <ab xml:id="c008L10" type="column" n="L10">九　同<hi rend="small">ク</hi>正義</ab>
 <pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/8"/>
 <ab xml:id="c009R01" type="column" n="R01">十　中指本節<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆑</hi>末<hi rend="small">ニ</hi>四寸半辨</ab>
 <ab xml:id="c009R02" type="column" n="R02">十一　胃經下行<hi rend="small">スル㆑</hi>腹<hi rend="small">ヲ</hi>之經穴骨度辨</ab>
-<ab xml:id="c009R03" type="column" n="R03">十二　督脉<hi rend="small">ノ</hi>之穴處所<hi rend="small">㆑</hi>在<hi rend="small">ル</hi>衆說與<hi rend="small">㆓</hi>景岳<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>同<hi rend="small">カラ</hi>以<hi rend="small">テ</hi>辨<hi rend="small">ス</hi></ab>
+<ab xml:id="c009R03" type="column" n="R03">十二　督脉<hi rend="small">ノ</hi>之穴處所<hi rend="small">㆑</hi>在<hi rend="small">ル</hi>衆說<hi rend="small">ト</hi>與<hi rend="small">㆓</hi>景岳<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>同<hi rend="small">カラ</hi>以<hi rend="small">テ</hi>辨<hi rend="small">ス</hi></ab>
 <ab xml:id="c009R04" type="column" n="R04">十三　背兪<hi rend="small">ノ</hi>寸方辨<hi rend="small">ス㆑</hi>不<hi rend="small">ヲ㆑</hi>同<hi rend="small">カラ</hi></ab>
 <ab xml:id="c009R05" type="column" n="R05">十四　同<hi rend="small">ク</hi>或問二條</ab>
-<ab xml:id="c009R06" type="column" n="R06">十五　血氣形<hi rend="small">ケイ</hi>志<hi rend="small">シ</hi>篇草<hi rend="small">サウ</hi>度<hi rend="small">トノ</hi>之方解</ab>
+<ab xml:id="c009R06" type="column" n="R06">十五　血氣形<hi rend="small">ケイ</hi>志<hi rend="small">シ</hi>篇草<hi rend="small">ソウ</hi>度<hi rend="small">トノ</hi>之方解</ab>
 <ab xml:id="c009R07" type="column" n="R07">十六　同<hi rend="small">ク</hi>草度<hi rend="small">ノ</hi>之方象國字解</ab>
 <ab xml:id="c009R08" type="column" n="R08">十七　脊骨長短　十八　或問草度<hi rend="small">ノ</hi>之方</ab>
-<ab xml:id="c009R09" type="column" n="R09">十九　張介賓草度方解　廿　背兪篇俠<hi rend="small">ム㆑</hi>脊辨</ab>
+<ab xml:id="c009R09" type="column" n="R09">十九　張介賓草度方解　廿　背兪篇俠<hi rend="small">ム㆑</hi>脊<hi rend="small">ヲ</hi>辨</ab>
 <ab xml:id="c009R10" type="column" n="R10">目錄終</ab>
 <ab xml:id="c009L01" type="figure-group" n="L01">銅人形總圖</ab>
 <ab xml:id="c009L02" type="figure-group" n="L02">兪穴中</ab>
@@ -127,7 +127,7 @@
 <ab xml:id="c009L16" type="figure-group" n="L16">卒谷</ab>
 <ab xml:id="c009L17" type="figure-group" n="L17">陽白</ab>
 <ab xml:id="c009L18" type="figure-group" n="L18">攢竹</ab>
-<ab xml:id="c009L19" type="figure-group" n="L19">絲竹空</ab>
+<ab xml:id="c009L19" type="figure-group" n="L19">紫竹空</ab>
 <ab xml:id="c009L20" type="figure-group" n="L20">曲髮</ab>
 <ab xml:id="c009L21" type="figure-group" n="L21">和髎</ab>
 <ab xml:id="c009L22" type="figure-group" n="L22">睛明</ab>
@@ -159,8 +159,8 @@
 <ab xml:id="c009L48" type="figure-group" n="L48">結</ab>
 <ab xml:id="c009L49" type="figure-group" n="L49">水突</ab>
 <ab xml:id="c009L50" type="figure-group" n="L50">肩髃</ab>
-<ab xml:id="c009L51" type="figure-group" n="L51">突</ab>
-<ab xml:id="c009L52" type="figure-group" n="L52">天</ab>
+<ab xml:id="c009L51" type="figure-group" n="L51">突▲</ab>
+<ab xml:id="c009L52" type="figure-group" n="L52">天▲</ab>
 <ab xml:id="c009L53" type="figure-group" n="L53">機舍</ab>
 <ab xml:id="c009L54" type="figure-group" n="L54">盆</ab>
 <ab xml:id="c009L55" type="figure-group" n="L55">缺</ab>
@@ -212,7 +212,7 @@
 <ab xml:id="c010R30" type="figure-group" n="R30">大赫</ab>
 <ab xml:id="c010R31" type="figure-group" n="R31">横骨</ab>
 <ab xml:id="c010R32" type="figure-group" n="R32">不容</ab>
-<ab xml:id="c010R33" type="figure-group" n="R33">承滿</ab>
+<ab xml:id="c010R33" type="figure-group" n="R33">承消</ab>
 <ab xml:id="c010R34" type="figure-group" n="R34">梁門</ab>
 <ab xml:id="c010R35" type="figure-group" n="R35">關門</ab>
 <ab xml:id="c010R36" type="figure-group" n="R36">太乙門</ab>
@@ -225,7 +225,7 @@
 <ab xml:id="c010R43" type="figure-group" n="R43">氣衝</ab>
 <ab xml:id="c010R44" type="figure-group" n="R44">膺窓</ab>
 <ab xml:id="c010R45" type="figure-group" n="R45">乳中</ab>
-<ab xml:id="c010R46" type="figure-group" n="R46"><gap reason="illegible"/></ab>
+<ab xml:id="c010R46" type="figure-group" n="R46"><gap reason="unclear"/></ab>
 <ab xml:id="c010R47" type="figure-group" n="R47">乳根</ab>
 <ab xml:id="c010R48" type="figure-group" n="R48">期門</ab>
 <ab xml:id="c010R49" type="figure-group" n="R49">日月</ab>
@@ -280,7 +280,7 @@
 <ab xml:id="c011R08" type="figure-group" n="R08">内關</ab>
 <ab xml:id="c011R09" type="figure-group" n="R09">列缺</ab>
 <ab xml:id="c011R10" type="figure-group" n="R10">太淵</ab>
-<ab xml:id="c011R11" type="figure-group" n="R11"><unclear>魚際</unclear></ab>
+<ab xml:id="c011R11" type="figure-group" n="R11"><unclear>魚</unclear>際</ab>
 <ab xml:id="c011R12" type="figure-group" n="R12">經渠</ab>
 <ab xml:id="c011R13" type="figure-group" n="R13">大陵</ab>
 <ab xml:id="c011R14" type="figure-group" n="R14">通里</ab>
@@ -368,7 +368,7 @@
 <ab xml:id="c012R33" type="figure-group" n="R33">冲陽</ab>
 <ab xml:id="c012R34" type="figure-group" n="R34">丘墟</ab>
 <ab xml:id="c012R35" type="figure-group" n="R35">崑崙</ab>
-<ab xml:id="c012R36" type="figure-group" n="R36">太冲</ab>
+<ab xml:id="c012R36" type="figure-group" n="R36">大冲</ab>
 <ab xml:id="c012R37" type="figure-group" n="R37">行間</ab>
 <ab xml:id="c012R38" type="figure-group" n="R38">陷谷</ab>
 <ab xml:id="c012R39" type="figure-group" n="R39">地五</ab>
@@ -389,12 +389,12 @@
 <ab xml:id="c012L02" type="figure-group" n="L02">百會</ab>
 <ab xml:id="c012L03" type="figure-group" n="L03">後頂</ab>
 <ab xml:id="c012L04" type="figure-group" n="L04">絡却</ab>
-<ab xml:id="c012L05" type="figure-group" n="L05">顖會</ab>
+<ab xml:id="c012L05" type="figure-group" n="L05"><unclear>顖</unclear>會</ab>
 <ab xml:id="c012L06" type="figure-group" n="L06">上星</ab>
 <ab xml:id="c012L07" type="figure-group" n="L07">五所</ab>
 <ab xml:id="c012L08" type="figure-group" n="L08">承光</ab>
 <ab xml:id="c012L09" type="figure-group" n="L09">通天</ab>
-<ab xml:id="c012L10" type="figure-group" n="L10">正營</ab>
+<ab xml:id="c012L10" type="figure-group" n="L10">正営</ab>
 <ab xml:id="c012L11" type="figure-group" n="L11">目窓</ab>
 <ab xml:id="c012L12" type="figure-group" n="L12">本神</ab>
 <ab xml:id="c012L13" type="figure-group" n="L13">頭維</ab>
@@ -415,7 +415,7 @@
 <ab xml:id="c012L28" type="figure-group" n="L28">卒谷</ab>
 <ab xml:id="c012L29" type="figure-group" n="L29">浮白</ab>
 <ab xml:id="c012L30" type="figure-group" n="L30">腦戸</ab>
-<ab xml:id="c012L31" type="figure-group" n="L31">絲竹空</ab>
+<ab xml:id="c012L31" type="figure-group" n="L31">紫竹空</ab>
 <ab xml:id="c012L32" type="figure-group" n="L32">瞳子髎</ab>
 <ab xml:id="c012L33" type="figure-group" n="L33">睛明</ab>
 <ab xml:id="c012L34" type="figure-group" n="L34">承泣</ab>
@@ -486,7 +486,7 @@
 <ab xml:id="c013R13" type="figure-group" n="R13">陰交</ab>
 <ab xml:id="c013R14" type="figure-group" n="R14">氣海</ab>
 <ab xml:id="c013R15" type="figure-group" n="R15">石門</ab>
-<ab xml:id="c013R16" type="figure-group" n="R16">關元</ab>
+<ab xml:id="c013R16" type="figure-group" n="R16">開元</ab>
 <ab xml:id="c013R17" type="figure-group" n="R17">神封</ab>
 <ab xml:id="c013R18" type="figure-group" n="R18">步廊</ab>
 <ab xml:id="c013R19" type="figure-group" n="R19">幽門</ab>
@@ -525,7 +525,7 @@
 <ab xml:id="c013R52" type="figure-group" n="R52">腹結</ab>
 <ab xml:id="c013R53" type="figure-group" n="R53">府舍</ab>
 <ab xml:id="c013R54" type="figure-group" n="R54">衝門</ab>
-<ab xml:id="c013R55" type="figure-group" n="R55"><unclear>胸</unclear>鄉</ab>
+<ab xml:id="c013R55" type="figure-group" n="R55"><unclear>胷</unclear>鄉</ab>
 <ab xml:id="c013R56" type="figure-group" n="R56">天谿</ab>
 <ab xml:id="c013R57" type="figure-group" n="R57">食竇</ab>
 <ab xml:id="c013R58" type="figure-group" n="R58">淵液</ab>
@@ -577,15 +577,15 @@
 <ab xml:id="c013L35" type="figure-group" n="L35">厥陰</ab>
 <ab xml:id="c013L36" type="figure-group" n="L36">附分</ab>
 <ab xml:id="c013L37" type="figure-group" n="L37">魄戸</ab>
-<ab xml:id="c013L38" type="figure-group" n="L38"><unclear>膏肓</unclear></ab>
+<ab xml:id="c013L38" type="figure-group" n="L38">秉風</ab>
 <ab xml:id="c013L39" type="figure-group" n="L39">肩外</ab>
-<ab xml:id="c013L40" type="figure-group" n="L40"><unclear>俞</unclear></ab>
+<ab xml:id="c013L40" type="figure-group" n="L40"><unclear>天髎</unclear></ab>
 <ab xml:id="c013L41" type="figure-group" n="L41">肩井</ab>
 <ab xml:id="c013L42" type="figure-group" n="L42">曲垣</ab>
 <ab xml:id="c013L43" type="figure-group" n="L43">天宗</ab>
 <ab xml:id="c013L44" type="figure-group" n="L44">巨骨</ab>
 <ab xml:id="c013L45" type="figure-group" n="L45">肩髃</ab>
-<ab xml:id="c013L46" type="figure-group" n="L46"><unclear>肩髎</unclear></ab>
+<ab xml:id="c013L46" type="figure-group" n="L46">肩髎</ab>
 <ab xml:id="c013L47" type="figure-group" n="L47">臑兪</ab>
 <ab xml:id="c013L48" type="figure-group" n="L48">肩貞</ab>
 <ab xml:id="c013L49" type="figure-group" n="L49">臑會</ab>
@@ -594,7 +594,7 @@
 <pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/13"/>
 <ab xml:id="c014R01" type="figure-group" n="R01">曲池至腕之陽谿一尺二寸半</ab>
 <ab xml:id="c014R02" type="figure-group" n="R02">五里</ab>
-<ab xml:id="c014R03" type="figure-group" n="R03">肘髎</ab>
+<ab xml:id="c014R03" type="figure-group" n="R03">肘<unclear>髎</unclear></ab>
 <ab xml:id="c014R04" type="figure-group" n="R04">曲池</ab>
 <ab xml:id="c014R05" type="figure-group" n="R05">三里</ab>
 <ab xml:id="c014R06" type="figure-group" n="R06">清冷淵</ab>
@@ -603,7 +603,7 @@
 <ab xml:id="c014R09" type="figure-group" n="R09">膏肓</ab>
 <ab xml:id="c014R10" type="figure-group" n="R10">神堂</ab>
 <ab xml:id="c014R11" type="figure-group" n="R11">譩譆</ab>
-<ab xml:id="c014R12" type="figure-group" n="R12">膈關</ab>
+<ab xml:id="c014R12" type="figure-group" n="R12">鬲關</ab>
 <ab xml:id="c014R13" type="figure-group" n="R13">魂門</ab>
 <ab xml:id="c014R14" type="figure-group" n="R14">陽綱</ab>
 <ab xml:id="c014R15" type="figure-group" n="R15">意舍</ab>
@@ -627,7 +627,7 @@
 <ab xml:id="c014R33" type="figure-group" n="R33">脊中</ab>
 <ab xml:id="c014R34" type="figure-group" n="R34">懸樞</ab>
 <ab xml:id="c014R35" type="figure-group" n="R35">命門</ab>
-<ab xml:id="c014R36" type="figure-group" n="R36">陽關</ab>
+<ab xml:id="c014R36" type="figure-group" n="R36">陽開</ab>
 <ab xml:id="c014R37" type="figure-group" n="R37">上髎</ab>
 <ab xml:id="c014R38" type="figure-group" n="R38">次髎</ab>
 <ab xml:id="c014R39" type="figure-group" n="R39">中髎　下髎</ab>
@@ -640,7 +640,7 @@
 <ab xml:id="c014R46" type="figure-group" n="R46">秩邊</ab>
 <ab xml:id="c014R47" type="figure-group" n="R47">腰兪</ab>
 <ab xml:id="c014R48" type="figure-group" n="R48">長強</ab>
-<ab xml:id="c014R49" type="figure-group" n="R49">環跳</ab>
+<ab xml:id="c014R49" type="figure-group" n="R49"><unclear>環跳</unclear></ab>
 <ab xml:id="c014L01" type="figure-group" n="L01">承扶</ab>
 <ab xml:id="c014L02" type="figure-group" n="L02">殷門</ab>
 <ab xml:id="c014L03" type="figure-group" n="L03">浮郄</ab>
@@ -650,22 +650,22 @@
 <ab xml:id="c014L07" type="figure-group" n="L07">承筋</ab>
 <ab xml:id="c014L08" type="figure-group" n="L08">承山</ab>
 <ab xml:id="c014L09" type="figure-group" n="L09">飛陽</ab>
-<ab xml:id="c014L10" type="figure-group" n="L10">禁灸之穴歌　數<hi rend="small">ク</hi>唱<hi rend="small">フ</hi>而可<hi rend="small">シ㆓</hi>記臆<hi rend="small">㆒</hi>焉</ab>
+<ab xml:id="c014L10" type="figure-group" n="L10">禁灸之穴歌　數<hi rend="small">く</hi>唱<hi rend="small">テ</hi>而可<hi rend="small">シ㆓</hi>記臆<hi rend="small">㆒</hi><unclear>烏</unclear></ab>
 <ab xml:id="c014L11" type="figure-group" n="L11">禁灸<hi rend="small">ノ</hi>之穴四十五。承光瘂門及<hi rend="small">ヒ</hi>風府。天柱素髎</ab>
 <ab xml:id="c014L12" type="figure-group" n="L12">臨泣上<hi rend="small">ル</hi>。睛明攢竹迎香數<hi rend="small">フ</hi>。禾髎顴髎紫竹空。頭</ab>
 <ab xml:id="c014L13" type="figure-group" n="L13">維下關與<hi rend="small">㆓</hi>脊中<hi rend="small">㆒</hi>。肩貞心兪白環<hi rend="small">ノ</hi>兪。天牖人迎倶<hi rend="small">㆓</hi></ab>
 <pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/14"/>
-<ab xml:id="c015R01" type="column" n="R01">乳中<hi rend="small">㆒</hi>。周榮淵液并<hi rend="small">ニ</hi>鳩尾。腹哀少商魚際位。經渠</ab>
-<ab xml:id="c015R02" type="column" n="R02">天府及<hi rend="small">ヒ</hi>中衝。陽關陽池地五會<hi rend="small">ス</hi>。隱白漏谷陰陵</ab>
+<ab xml:id="c015R01" type="column" n="R01">乳中。周榮淵液并<hi rend="small">ニ</hi>鳩尾。腹哀少商魚際位。經渠</ab>
+<ab xml:id="c015R02" type="column" n="R02">天府及<hi rend="small">ヒ</hi>中衝。陽關陽池地五會<hi rend="small">ヲ</hi>。隱白漏谷陰陵</ab>
 <ab xml:id="c015R03" type="column" n="R03">泉。條口犢鼻與<hi rend="small">㆓</hi>陰市<hi rend="small">㆒</hi>。伏兔髀關委中<hi rend="small">ノ</hi>穴。殷門申</ab>
 <ab xml:id="c015R04" type="column" n="R04">脉承扶忌。</ab>
 <ab xml:id="c015R05" type="column" n="R05">禁鍼<hi rend="small">ノ</hi>之穴歌</ab>
 <ab xml:id="c015R06" type="column" n="R06">二十二穴不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>鍼<hi rend="small">ス</hi>。腦戸顖會及<hi rend="small">ヒ</hi>神庭。絡却玉枕</ab>
 <ab xml:id="c015R07" type="column" n="R07">角孫<hi rend="small">ノ</hi>穴。顱顖承泣與<hi rend="small">㆓</hi>承靈<hi rend="small">㆒</hi>。神道靈臺膻中忌<hi rend="small">ム</hi>。水</ab>
 <ab xml:id="c015R08" type="column" n="R08">分神闕並<hi rend="small">ニ</hi>會陰。横骨氣衝手<hi rend="small">ノ</hi>五里。箕門承筋及<hi rend="small">ヒ</hi></ab>
-<ab xml:id="c015R09" type="column" n="R09">青靈。更<hi rend="small">ニ</hi>加<hi rend="small">フ</hi>臂上<hi rend="small">ノ</hi>三陽絡。</ab>
-<ab xml:id="c015R10" type="column" n="R10">婦人常<hi rend="small">ニ</hi>禁<hi rend="small">ス㆓</hi>石門<hi rend="small">ノ</hi>穴<hi rend="small">㆒</hi>。合谷三陰交孕<hi rend="small">ニ</hi>忌<hi rend="small">ム</hi>。若<hi rend="small">シ</hi>深<hi rend="small">スレハ㆓</hi>肩井<hi rend="small">ヲ㆒</hi></ab>
-<ab xml:id="c015R11" type="column" n="R11">人<hi rend="small">ト</hi>問倒<hi rend="small">ス</hi>。補<hi rend="small">テ㆓</hi>三里<hi rend="small">ノ</hi>穴<hi rend="small">ヲ㆒</hi>必<hi rend="small">ス</hi>平安。莫<hi rend="small">レ㆔</hi>深<hi rend="small">ク</hi>刺<hi rend="small">ス㆓</hi>雲門鳩尾<hi rend="small">ヲ㆒</hi>。缺</ab>
+<ab xml:id="c015R09" type="column" n="R09">靑靈。更<hi rend="small">ニ</hi>加<hi rend="small">フ</hi>臂上<hi rend="small">ノ</hi>三陽絡。</ab>
+<ab xml:id="c015R10" type="column" n="R10">婦人常禁<hi rend="small">ス</hi>石門<hi rend="small">ノ</hi>穴。合谷三陰交孕<hi rend="small">ニ</hi>忌<hi rend="small">ム</hi>。若<hi rend="small">シ</hi>深<hi rend="small">スレハ㆓</hi>肩井<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c015R11" type="column" n="R11">人<hi rend="small">ト</hi>悶倒<hi rend="small">ス</hi>。補<hi rend="small">テ㆓</hi>三里<hi rend="small">ノ</hi>穴<hi rend="small">ヲ㆒</hi>必<hi rend="small">ス</hi>平安。莫<hi rend="small">レ㆔</hi>深<hi rend="small">ク</hi>刺<hi rend="small">ス㆓</hi>雲門鳩尾<hi rend="small">ヲ㆒</hi>。缺</ab>
 <ab xml:id="c015R12" type="column" n="R12">盆並<hi rend="small">ニ</hi>客主人<hi rend="small">ノ</hi>穴。</ab>
 <ab xml:id="c015L01" type="figure-group" n="L01">村上親方宗占自畫</ab>
 <ab xml:id="c015L02" type="figure-group" n="L02">附<hi rend="small">㆓</hi>刻<hi rend="small">スル</hi>於胸腹<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi></ab>
@@ -676,14 +676,14 @@
 <ab xml:id="c015L07" type="figure-group" n="L07">經之</ab>
 <ab xml:id="c015L08" type="figure-group" n="L08">本旨</ab>
 <ab xml:id="c015L09" type="figure-group" n="L09">也矣</ab>
-<ab xml:id="c015L10" type="figure-group" n="L10">自<hi rend="small">㆓</hi>缺盆<hi rend="small">ノ</hi>中天突<hi rend="small">㆒</hi>至<hi rend="small">㆓</hi>骭骨<hi rend="small">㆒</hi>九寸</ab>
-<ab xml:id="c015L11" type="figure-group" n="L11">自<hi rend="small">㆓</hi>骭骨<hi rend="small">㆒</hi>至<hi rend="small">㆓</hi>天樞<hi rend="small">㆒</hi>八寸</ab>
-<ab xml:id="c015L12" type="figure-group" n="L12">骭骨一名蔽骨</ab>
+<ab xml:id="c015L10" type="figure-group" n="L10">自<hi rend="small">㆓</hi>缺盆<hi rend="small">ノ</hi>中天突<hi rend="small">㆒</hi>至<hi rend="small">㆓</hi><unclear>𩩲骬</unclear><hi rend="small">ニ㆒</hi>九寸</ab>
+<ab xml:id="c015L11" type="figure-group" n="L11">自<hi rend="small">㆓</hi><unclear>𩩲骬</unclear><hi rend="small">㆒</hi>至<hi rend="small">㆓</hi>天樞<hi rend="small">㆒</hi>八寸</ab>
+<ab xml:id="c015L12" type="figure-group" n="L12"><unclear>𩩲骬</unclear>一名蔽骨</ab>
 <ab xml:id="c015L13" type="figure-group" n="L13">一名尾翳</ab>
 <ab xml:id="c015L14" type="figure-group" n="L14">一名鳩尾</ab>
 <ab xml:id="c015L15" type="figure-group" n="L15">腎經循<hi rend="small">ル㆑</hi>腹<hi rend="small">ヲ</hi>者<hi rend="small">ノ</hi>去<hi rend="small">リ㆓</hi>任中<hi rend="small">ヲ㆒</hi>各々五分</ab>
 <ab xml:id="c015L16" type="figure-group" n="L16">胃經下行<hi rend="small">スル㆑</hi>腹者<hi rend="small">ノ</hi>去<hi rend="small">リ㆓</hi>任中<hi rend="small">ヲ㆒</hi>各々二寸</ab>
-<ab xml:id="c015L17" type="figure-group" n="L17">脾經衝門至<hi rend="small">㆓</hi>腹哀<hi rend="small">㆒</hi>間任中<hi rend="small">ヲ</hi>各四寸半也</ab>
+<ab xml:id="c015L17" type="figure-group" n="L17">脾經衝門至<hi rend="small">㆓</hi>腹哀<hi rend="small"><unclear>ア</unclear></hi><hi rend="small">㆒</hi>間<hi rend="small"><unclear>リ</unclear>㆓</hi>任中<hi rend="small">ヲ㆒</hi>各四寸半也</ab>
 <ab xml:id="c015L18" type="figure-group" n="L18">胸腹前横寸方<hi rend="small">ハ</hi>者皆用<hi rend="small">㆓</hi>兩乳八寸<hi rend="small">ヲ㆒</hi></ab>
 <ab xml:id="c015L19" type="figure-group" n="L19">天突</ab>
 <ab xml:id="c015L20" type="figure-group" n="L20">璇璣</ab>
@@ -698,8 +698,8 @@
 <ab xml:id="c015L29" type="figure-group" n="L29">中脘</ab>
 <ab xml:id="c015L30" type="figure-group" n="L30">建里</ab>
 <ab xml:id="c015L31" type="figure-group" n="L31">下脘</ab>
-<ab xml:id="c015L32" type="figure-group" n="L32">水<unclear>分</unclear></ab>
-<ab xml:id="c015L33" type="figure-group" n="L33">神<unclear>闕</unclear></ab>
+<ab xml:id="c015L32" type="figure-group" n="L32"><unclear>水</unclear>分</ab>
+<ab xml:id="c015L33" type="figure-group" n="L33"><unclear>神闕</unclear></ab>
 <ab xml:id="c015L34" type="figure-group" n="L34">幽門</ab>
 <ab xml:id="c015L35" type="figure-group" n="L35">通谷</ab>
 <ab xml:id="c015L36" type="figure-group" n="L36">陰都</ab>
@@ -743,14 +743,14 @@
 <ab xml:id="c016R25" type="figure-group" n="R25">府舍</ab>
 <ab xml:id="c016R26" type="figure-group" n="R26">衝門</ab>
 <ab xml:id="c016L01" type="figure-group" n="L01">異說</ab>
-<ab xml:id="c016L02" type="figure-group" n="L02">如<hi rend="small">㆑</hi>此臍下<hi rend="small">ノ</hi>之骨度諸經皆爲<hi rend="small">スト㆓</hi>五寸<hi rend="small">ト㆒</hi></ab>
+<ab xml:id="c016L02" type="figure-group" n="L02">如<hi rend="small">㆑</hi>此臍下<hi rend="small">ノ</hi>之骨度諸經皆爲<hi rend="small">すハ㆓</hi>五寸<hi rend="small">ト㆒</hi></ab>
 <ab xml:id="c016L03" type="figure-group" n="L03">則脾胃<hi rend="small">ノ</hi>之兩經穴處不<hi rend="small">㆑</hi>居<hi rend="small">ヲ㆓</hi>本位<hi rend="small">ニ㆒</hi>也</ab>
 <ab xml:id="c016L04" type="figure-group" n="L04">故爲<hi rend="small">㆑</hi>誤<hi rend="small">ト</hi>焉</ab>
-<ab xml:id="c016L05" type="figure-group" n="L05">近世所<hi rend="small">㆑</hi>謂歸來當<hi rend="small">ルトス㆓</hi>横</ab>
+<ab xml:id="c016L05" type="figure-group" n="L05">近世所謂歸來當<hi rend="small">ルトス㆓</hi>横</ab>
 <ab xml:id="c016L06" type="figure-group" n="L06">骨下<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>誤<hi rend="small">レリ</hi>也按<hi rend="small">ルニ</hi>歸來<hi rend="small">ハ</hi></ab>
 <ab xml:id="c016L07" type="figure-group" n="L07">在<hi rend="small">㆓</hi>横骨<hi rend="small">ノ</hi>之上廉<hi rend="small">ニ㆒</hi>也氣衝<hi rend="small">ハ</hi></ab>
 <ab xml:id="c016L08" type="figure-group" n="L08">者在<hi rend="small">㆓</hi>歸來<hi rend="small">ノ</hi>之下横骨<hi rend="small">ノ</hi>之</ab>
-<ab xml:id="c016L09" type="figure-group" n="L09">下廉<hi rend="small">ニ㆒</hi>也歸來在<hi rend="small">スハ㆓</hi>横骨<hi rend="small">ノ</hi>下<hi rend="small">ニ㆒</hi>則氣衝無<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>著地<hi rend="small">㆒</hi>矣圖翼誤<hi rend="small">㆓</hi>骨度<hi rend="small">ヲ㆒</hi>也</ab>
+<ab xml:id="c016L09" type="figure-group" n="L09">下廉<hi rend="small">ニ㆒</hi>也歸來在<hi rend="small">すハ㆓</hi>横骨<hi rend="small">ノ</hi>下<hi rend="small">ニ㆒</hi>則氣衝無<hi rend="small">㆓</hi>可<hi rend="small">㆑</hi>著地<hi rend="small">㆒</hi>矣圖翼誤<hi rend="small">ル㆓</hi>骨度<hi rend="small">ヲ㆒</hi>也</ab>
 <ab xml:id="c016L10" type="figure-group" n="L10">天樞</ab>
 <ab xml:id="c016L11" type="figure-group" n="L11">外陵</ab>
 <ab xml:id="c016L12" type="figure-group" n="L12">大巨</ab>
@@ -772,16 +772,16 @@
 <ab xml:id="c017R10" type="figure-group" n="R10">一尺</ab>
 <ab xml:id="c017R11" type="figure-group" n="R11">曲池</ab>
 <ab xml:id="c017R12" type="figure-group" n="R12">一尺二寸半</ab>
-<ab xml:id="c017R13" type="figure-group" n="R13"><unclear>八</unclear></ab>
-<ab xml:id="c017R14" type="figure-group" n="R14">骨度篇<hi rend="small">ニ</hi>曰肩<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆑</hi>肘<hi rend="small">ニ</hi>一尺七寸</ab>
+<ab xml:id="c017R13" type="figure-group" n="R13"><gap reason="unclear"/></ab>
+<ab xml:id="c017R14" type="figure-group" n="R14">骨度篇<hi rend="small">ニ</hi>曰肩<hi rend="small">ヨリ</hi>至<hi rend="small">㆑</hi>肘<hi rend="small">ニ</hi>一尺七寸</ab>
 <ab xml:id="c017R15" type="figure-group" n="R15">者脊中至<hi rend="small">㆓</hi>肘<hi rend="small">ノ</hi>後骨<hi rend="small">ノ</hi>尖<hi rend="small">ニ㆒</hi>爲<hi rend="small">㆓</hi>一尺七寸<hi rend="small">ト㆒</hi></ab>
-<ab xml:id="c017R16" type="figure-group" n="R16">矣自<hi rend="small">㆓</hi>肘<hi rend="small">ノ</hi>後骨<hi rend="small">ノ</hi>尖<hi rend="small">㆒</hi>至<hi rend="small">㆓</hi>腕横紋<hi rend="small">㆒</hi>一尺二寸半</ab>
-<ab xml:id="c017R17" type="figure-group" n="R17">自<hi rend="small">㆓</hi>腕<hi rend="small">ノ</hi>横紋<hi rend="small">㆒</hi>至<hi rend="small">㆓</hi>中指本節<hi rend="small">㆒</hi>四寸自<hi rend="small">㆓</hi>中指本節</ab>
-<ab xml:id="c017R18" type="figure-group" n="R18">至<hi rend="small">㆑</hi>末<hi rend="small">ニ</hi>四寸經<hi rend="small">ニ</hi>曰四寸半<hi rend="small">ト</hi>云按<hi rend="small">ルニ</hi>半<hi rend="small">ノ</hi>字衍也可<hi rend="small">シ</hi></ab>
+<ab xml:id="c017R16" type="figure-group" n="R16">矣自<hi rend="small">㆓</hi>肘<hi rend="small">ノ</hi>後骨<hi rend="small">ノ</hi>尖<hi rend="small">㆒</hi>至<hi rend="small">㆓</hi>腕<hi rend="small"><unclear>ノ</unclear></hi>横紋<hi rend="small">ニ㆒</hi>一尺二寸半</ab>
+<ab xml:id="c017R17" type="figure-group" n="R17">自<hi rend="small">㆓</hi>腕<hi rend="small">ノ</hi>横紋<hi rend="small">㆒</hi>至<hi rend="small">㆓</hi>中指本節<hi rend="small">ニ㆒</hi>四寸自<hi rend="small">㆓</hi>中指本節</ab>
+<ab xml:id="c017R18" type="figure-group" n="R18">至<hi rend="small">㆑</hi>末<hi rend="small">ニ</hi>四寸經<hi rend="small">ニ</hi>曰四寸半<hi rend="small">ト云</hi>按<hi rend="small">ルニ</hi>半<hi rend="small">ノ</hi>字衍也可<hi rend="small">シ</hi></ab>
 <ab xml:id="c017R19" type="figure-group" n="R19"><hi rend="small">㆑</hi>削<hi rend="small">ル</hi>蓋<hi rend="small">シ</hi>此<hi rend="small">ノ</hi>章別<hi rend="small">ニ</hi>有<hi rend="small">㆓</hi>口傳<hi rend="small">㆒</hi>矣</ab>
 <ab xml:id="c017L01" type="figure-group" n="L01">正說此内經之本旨也矣</ab>
 <ab xml:id="c017L02" type="figure-group" n="L02">自<hi rend="small">㆓</hi>天突<hi rend="small">㆒</hi>至<hi rend="small">㆓</hi>肘<hi rend="small">ノ</hi>之横紋<hi rend="small">ニ㆒</hi></ab>
-<ab xml:id="c017L03" type="figure-group" n="L03">長一尺七寸</ab>
+<ab xml:id="c017L03" type="figure-group" n="L03">長<hi rend="small"><unclear>サ</unclear></hi>一尺七寸</ab>
 <ab xml:id="c017L04" type="figure-group" n="L04">一尺二寸半</ab>
 <ab xml:id="c017L05" type="figure-group" n="L05">肘横紋</ab>
 <ab xml:id="c017L06" type="figure-group" n="L06">一尺</ab>
@@ -812,275 +812,275 @@
 <ab xml:id="c018R17" type="figure-group" n="R17">陰</ab>
 <ab xml:id="c018R18" type="figure-group" n="R18">五</ab>
 <ab xml:id="c018R19" type="figure-group" n="R19">急</ab>
-<ab xml:id="c018R20" type="figure-group" n="R20">脈</ab>
+<ab xml:id="c018R20" type="figure-group" n="R20">脉</ab>
 <ab xml:id="c018R21" type="figure-group" n="R21">廉</ab>
 <ab xml:id="c018R22" type="figure-group" n="R22">里</ab>
 <ab xml:id="c018R23" type="figure-group" n="R23">脾經</ab>
 <ab xml:id="c018R24" type="figure-group" n="R24">肝經</ab>
 <ab xml:id="c018R25" type="figure-group" n="R25">陰蹻</ab>
-<ab xml:id="c018R26" type="figure-group" n="R26">任脈</ab>
+<ab xml:id="c018R26" type="figure-group" n="R26">任脉</ab>
 <ab xml:id="c018R27" type="figure-group" n="R27">陰蹻</ab>
 <ab xml:id="c018L01" type="column" n="L01">骨度正誤圖說</ab>
 <ab xml:id="c018L02" type="column" n="L02">土浦城醫員　一得子村上親方宗占著</ab>
 <ab xml:id="c018L03" type="column" n="L03">男　村上宗民</ab>
 <ab xml:id="c018L04" type="column" n="L04">飯山城醫員　門人　岩崎隆碩　輯</ab>
 <ab xml:id="c018L05" type="column" n="L05">東都　隱醫　友生　加藤俊文　校</ab>
-<ab xml:id="c018L06" type="column" n="L06">○二骨度篇曰<hi rend="small">ク</hi>缺盆<hi rend="small">ヨリ</hi>至<hi rend="small">テ㆓</hi>髃骬<hi rend="small">㆒</hi>九寸　髃骬<hi rend="small">ヨリ</hi>至<hi rend="small">テ㆓</hi>天樞<hi rend="small">㆒</hi>八寸</ab>
+<ab xml:id="c018L06" type="column" n="L06">○二骨度篇曰<hi rend="small">ク</hi>缺盆<hi rend="small">ヨリ</hi>至<hi rend="small">テ㆓</hi><unclear>𩩲骬</unclear><hi rend="small">㆒</hi>九寸　<unclear>𩩲骬</unclear><hi rend="small">ヨリ</hi>至<hi rend="small">テ㆓</hi>天樞<hi rend="small">㆒</hi>八寸</ab>
 <ab xml:id="c018L07" type="column" n="L07">天樞<hi rend="small">ヨリ</hi>至<hi rend="small">テ㆓</hi>横骨<hi rend="small">ニ㆒</hi>六寸半云云</ab>
 <ab xml:id="c018L08" type="column" n="L08">類經圖翼胸腹折法<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>胸腹<hi rend="small">ノ</hi>折法直寸<hi rend="small">ハ</hi>以<hi rend="small">テ㆓</hi>中行<hi rend="small">ヲ㆒</hi></ab>
 <ab xml:id="c018L09" type="column" n="L09">爲<hi rend="small">㆑</hi>主<hi rend="small">ト</hi>自<hi rend="small">リ㆓</hi>缺盆<hi rend="small">ノ</hi>中天突<hi rend="small">㆒</hi>起<hi rend="small">テ</hi>至<hi rend="small">テ㆓</hi>岐骨<hi rend="small">ノ</hi>際上中庭穴<hi rend="small">ニ㆒</hi>止<hi rend="small">ム</hi></ab>
-<ab xml:id="c018L10" type="column" n="L10">折<hi rend="small">テ</hi>作<hi rend="small">ス</hi>八寸四分<hi rend="small">ト㆒</hi>自<hi rend="small">リ㆓</hi>髃骬<hi rend="small">ノ</hi>上岐骨際<hi rend="small">イ㆒</hi>下<hi rend="small">モ</hi>至<hi rend="small">テ㆓</hi>臍中<hi rend="small">ニ㆒</hi>折<hi rend="small">テ</hi></ab>
+<ab xml:id="c018L10" type="column" n="L10">折<hi rend="small">シテ</hi>作<hi rend="small">ス</hi>八寸四分<hi rend="small">ト㆒</hi>自<hi rend="small">リ㆓</hi><unclear>𩩲骬</unclear><hi rend="small">ノ</hi>上岐骨際<hi rend="small">イ㆒</hi>下<hi rend="small">モ</hi>至<hi rend="small">テ㆓</hi>臍中<hi rend="small">ニ㆒</hi>折<hi rend="small">シテ</hi></ab>
 <pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/18"/>
 <ab xml:id="c019R01" type="column" n="R01">作<hi rend="small">ス㆓</hi>八寸<hi rend="small">ト㆒</hi>自<hi rend="small">㆓</hi>臍心<hi rend="small">㆒</hi>下<hi rend="small">モ</hi>至<hi rend="small">リ㆓</hi>毛際曲骨<hi rend="small">ノ</hi>穴<hi rend="small">ニ㆒</hi>折<hi rend="small">テ</hi>作<hi rend="small">ス㆓</hi>五寸<hi rend="small">ト㆒</hi>也</ab>
-<ab xml:id="c019R02" type="column" n="R02">胸腹<hi rend="small">ノ</hi>直寸法並<hi rend="small">ニ</hi>依<hi rend="small">ルト㆑</hi>之<hi rend="small">ニ</hi>云<hi rend="small">フ</hi>按<hi rend="small">ルニ㆓</hi>此<hi rend="small">ノ</hi>說<hi rend="small">㆒</hi>非也由<hi rend="small">㆓</hi>張氏發<hi rend="small">ス</hi></ab>
+<ab xml:id="c019R02" type="column" n="R02">胸腹<hi rend="small">ノ</hi>直寸法並<hi rend="small">ニ</hi>依<hi rend="small">ルト㆑</hi>之<hi rend="small">ニ</hi>云<hi rend="small">フ</hi>按<hi rend="small">ルニ</hi>此<hi rend="small">ノ</hi>說非也由<hi rend="small">㆔</hi>張氏發<hi rend="small">ス㆓</hi></ab>
 <ab xml:id="c019R03" type="column" n="R03">此<hi rend="small">ノ</hi>語<hi rend="small">ヲ㆒</hi>以後世醫從<hi rend="small">フ㆑</hi>之<hi rend="small">ニ</hi>者<hi rend="small">ノ</hi>衆矣又醫學綱目<hi rend="small">ニ</hi>立<hi rend="small">ツ㆓</hi>異</ab>
-<ab xml:id="c019R04" type="column" n="R04">說<hi rend="small">ヲ㆒</hi>甚<hi rend="small">タ</hi>非也非<hi rend="small">ス㆓</hi>自<hi rend="small">ラ</hi>誤<hi rend="small">ルノミニ㆒</hi>而使<hi rend="small">ム㆓</hi>學者<hi rend="small">ヲシテ</hi>誤<hi rend="small">ラ㆒</hi>焉仆竊樓英<hi rend="small">ノ</hi>二</ab>
-<ab xml:id="c019R05" type="column" n="R05">子素<hi rend="small">ヨリ</hi>明<hi rend="small">ニ㆓</hi>經史<hi rend="small">ニ㆒</hi>博<hi rend="small">ク</hi>通<hi rend="small">シ㆓</hi>諸家<hi rend="small">ノ</hi>之言<hi rend="small">ニ㆒</hi>而<hi rend="small">シテ</hi>註<hi rend="small">スル㆓</hi>内經<hi rend="small">ヲ㆒</hi>也多<hi rend="small">シ㆑</hi>所<hi rend="small">㆓</hi></ab>
-<ab xml:id="c019R06" type="column" n="R06">發明<hi rend="small">スル㆒</hi>故<hi rend="small">ニ</hi>今有<hi rend="small">テ㆑</hi>助<hi rend="small">ケ㆓</hi>於醫家<hi rend="small">ニ㆒</hi>不<hi rend="small">㆑</hi>少<hi rend="small">カラ</hi>矣雖<hi rend="small">モ㆑</hi>然其<hi rend="small">ノ</hi>於<hi rend="small">ル㆓</hi>骨度</ab>
+<ab xml:id="c019R04" type="column" n="R04">說<hi rend="small">ヲ㆒</hi>甚<hi rend="small"><unclear>クテ</unclear></hi>非也非<hi rend="small">ス㆓</hi>自誤<hi rend="small">ルノミニ㆒</hi>而使<hi rend="small">ム㆓</hi>學者<hi rend="small">ヲシテ</hi>誤<hi rend="small">ラ㆒</hi>焉<unclear>介</unclear>賓樓英<hi rend="small">ノ</hi>二</ab>
+<ab xml:id="c019R05" type="column" n="R05">子素<hi rend="small">ヨリ</hi>明<hi rend="small">㆓</hi>經史<hi rend="small">ニ㆒</hi>博<hi rend="small">ク</hi>通<hi rend="small">シ㆓</hi>諸家<hi rend="small">ノ</hi>之言<hi rend="small">ニ㆒</hi>而<hi rend="small">シテ</hi>註<hi rend="small">スル㆓</hi>内經<hi rend="small">㆒</hi>也<hi rend="small">ヤ</hi>多<hi rend="small">シ㆑</hi>所<hi rend="small">㆓</hi></ab>
+<ab xml:id="c019R06" type="column" n="R06">發明<hi rend="small">スル㆒</hi>故<hi rend="small">ニ</hi>今有<hi rend="small">ル㆑</hi>助<hi rend="small">ケ㆓</hi>於醫家<hi rend="small">ニ㆒</hi>不<hi rend="small">㆑</hi>少<hi rend="small">カラ</hi>矣雖<hi rend="small">モ㆑</hi>然其<hi rend="small">ノ</hi>於<hi rend="small">ル㆓</hi>骨度</ab>
 <ab xml:id="c019R07" type="column" n="R07">有<hi rend="small">ル㆓</hi>註解<hi rend="small">ノ</hi>之誤<hi rend="small">リ㆒</hi>也二子<hi rend="small">ノ</hi>之聰明如何<hi rend="small">ソ</hi>如<hi rend="small">ナル㆑</hi>此哉<hi rend="small">ヤ</hi>按<hi rend="small">ルニ㆓</hi>周</ab>
 <ab xml:id="c019R08" type="column" n="R08">身<hi rend="small">ノ</hi>之輸穴分寸<hi rend="small">ハ</hi>者以<hi rend="small">テノ㆓</hi>骨度<hi rend="small">ヲ㆒</hi>量<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>也骨度兪穴一<hi rend="small">ヒ</hi></ab>
-<ab xml:id="c019R09" type="column" n="R09">差<hi rend="small">フコトハ</hi>則灸刺不<hi rend="small">シテ㆑</hi>徒<hi rend="small">ニ㆓</hi>益<hi rend="small">アラ㆒</hi>而却<hi rend="small">テ</hi>施<hi rend="small">シ㆓</hi>害<hi rend="small">ヲ</hi>於人<hi rend="small">ニ㆒</hi>也<hi rend="small">ヤ</hi>必<hi rend="small">セリ</hi>矣不<hi rend="small">㆑</hi>可<hi rend="small">ラ㆑</hi></ab>
-<ab xml:id="c019R10" type="column" n="R10">不<hi rend="small">カル㆑</hi>慎<hi rend="small">マ</hi>也張氏<hi rend="small">ノ</hi>曰<hi rend="small">ク</hi>自<hi rend="small">㆓</hi>髃骬<hi rend="small">ノ</hi>上岐骨<hi rend="small">ノ</hi>際<hi rend="small">イ㆒</hi>下<hi rend="small">モ</hi>至<hi rend="small">リ㆓</hi>臍心<hi rend="small">ニ㆒</hi>謂<hi rend="small">フ㆓</hi></ab>
-<ab xml:id="c019L01" type="column" n="L01">八寸<hi rend="small">ト㆒</hi>也由<hi rend="small">テ㆑</hi>是<hi rend="small">ニ</hi>觀<hi rend="small">レハ㆑</hi>之<hi rend="small">ヲ</hi>則自<hi rend="small">㆓</hi>岐骨<hi rend="small">ノ</hi>際<hi rend="small">イ</hi>上<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>天突<hi rend="small">㆒</hi>爲<hi rend="small">ルト㆓</hi>九</ab>
-<ab xml:id="c019L02" type="column" n="L02">寸一分明<hi rend="small">ニシテ</hi>也自<hi rend="small">㆓</hi>張氏發<hi rend="small">シ㆓</hi>此<hi rend="small">ノ</hi>語<hi rend="small">ヲ㆒</hi>以下今<hi rend="small">ノ</hi>之醫多<hi rend="small">シ</hi>本<hi rend="small">クコト㆑</hi>之</ab>
-<ab xml:id="c019L03" type="column" n="L03">也愚嘗<hi rend="small">テ</hi>聞<hi rend="small">ク㆓</hi>當世談<hi rend="small">スル㆓</hi>經絡<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>言<hi rend="small">ヲ㆖</hi>自<hi rend="small">㆓</hi>缺盆<hi rend="small">ノ</hi>中天突<hi rend="small">㆒</hi>至</ab>
-<ab xml:id="c019L04" type="column" n="L04">岐骨<hi rend="small">ノ</hi>之推端<hi rend="small">ニ㆒</hi>九寸自<hi rend="small">㆓</hi>岐骨<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>臍中<hi rend="small">ニ㆒</hi>八寸自<hi rend="small">㆓</hi>臍中</ab>
-<ab xml:id="c019L05" type="column" n="L05">至<hi rend="small">リ㆓</hi>横骨<hi rend="small">ノ</hi>上廉<hi rend="small">ニ㆒</hi>五寸<hi rend="small">ト㆒</hi>云<hi rend="small">フ</hi>此<hi rend="small">レ</hi>豈<hi rend="small">ニ</hi>經<hi rend="small">ノ</hi>之本意<hi rend="small">ナランヤ</hi>按<hi rend="small">ル</hi>皇甫</ab>
-<ab xml:id="c019L06" type="column" n="L06">氏王氏滑氏馬氏<hi rend="small">ノ</hi>之輩<hi rend="small">ヲ㆒</hi>皆<hi rend="small">ナ</hi>云<hi rend="small">フ</hi>自<hi rend="small">㆓</hi>缺盆<hi rend="small">ノ</hi>中天突<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi></ab>
-<ab xml:id="c019L07" type="column" n="L07">髃骬<hi rend="small">ニ㆒</hi>九寸髃骬<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>臍中<hi rend="small">ニ㆒</hi>八寸臍中<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>横骨<hi rend="small">ニ㆒</hi>六寸</ab>
-<ab xml:id="c019L08" type="column" n="L08">半是<hi rend="small">レ㆑</hi>經意也予不才<hi rend="small">ニシテ</hi>雖<hi rend="small">モ㆑</hi>不<hi rend="small">㆑</hi>足以論<hi rend="small">スルニ㆓</hi>先學<hi rend="small">ノ</hi>之是非<hi rend="small">ヲ㆒</hi></ab>
-<ab xml:id="c019L09" type="column" n="L09">唯恨<hi rend="small">ハ</hi>張氏背<hi rend="small">キ㆓</hi>經旨<hi rend="small">㆒</hi>且<hi rend="small">ツ</hi>差<hi rend="small">テ㆔</hi>四子<hi rend="small">ノ</hi>之說<hi rend="small">ニ㆒</hi>而立<hi rend="small">テ㆓</hi>異說<hi rend="small">ヲ㆒</hi>誤<hi rend="small">ル㆓</hi></ab>
-<ab xml:id="c019L10" type="column" n="L10">骨度<hi rend="small">ヲ㆒</hi>也予是以<hi rend="small">テ</hi>論<hi rend="small">ス㆓</hi>先輩之是非<hi rend="small">ヲ㆒</hi>以<hi rend="small">テ</hi>示<hi rend="small">ス㆓</hi>同志<hi rend="small">ノ</hi>之者<hi rend="small">ニ</hi></ab>
+<ab xml:id="c019R09" type="column" n="R09">差<hi rend="small">フコトハ</hi>則灸刺不<hi rend="small">タ㆓</hi>徒<hi rend="small">ニ</hi>益<hi rend="small">アラ㆒</hi>而却<hi rend="small">テ</hi>施<hi rend="small">シ㆓</hi>害<hi rend="small">ヲ</hi>於人<hi rend="small">ニ㆒</hi>也<hi rend="small">ヤ</hi>必<hi rend="small">セリ</hi>矣不<hi rend="small">㆑</hi>可<hi rend="small">テ㆑</hi></ab>
+<ab xml:id="c019R10" type="column" n="R10">不<hi rend="small"><unclear>フル</unclear>㆑</hi>慎<hi rend="small">マ</hi>也張氏<hi rend="small">ノ</hi>曰<hi rend="small">ク</hi>自<hi rend="small">㆓</hi><unclear>𩩲</unclear>骬<hi rend="small">ノ</hi>上岐骨<hi rend="small">ノ</hi>際<hi rend="small">イ㆒</hi>下<hi rend="small">モ</hi>至<hi rend="small">リ㆓</hi>臍心<hi rend="small">ニ㆒</hi>謂<hi rend="small">フ㆓</hi></ab>
+<ab xml:id="c019L01" type="column" n="L01">八寸<hi rend="small">ト㆒</hi>也由<hi rend="small">テ㆑</hi>是<hi rend="small">ニ</hi>觀<hi rend="small">レハ㆑</hi>之<hi rend="small">ヲ</hi>則自<hi rend="small">㆓</hi>岐骨<hi rend="small">ノ</hi>際<hi rend="small">イ</hi>上<hi rend="small"><unclear>ヨ</unclear></hi>至<hi rend="small">リ㆓</hi>天突<hi rend="small">㆒</hi>爲<hi rend="small">スル<unclear>コト</unclear>㆓</hi>九</ab>
+<ab xml:id="c019L02" type="column" n="L02">寸<hi rend="small">㆒</hi>分明<hi rend="small"><unclear>之</unclear></hi>也自<hi rend="small">㆔</hi>張氏發<hi rend="small">シ㆓</hi>此<hi rend="small">ノ</hi>語<hi rend="small">ヲ㆒</hi>以來今<hi rend="small">ノ</hi>之醫多<hi rend="small">シ</hi>本<hi rend="small"><unclear>ツク</unclear>㆑</hi>之</ab>
+<ab xml:id="c019L03" type="column" n="L03">也愚嘗<hi rend="small">テ</hi>聞<hi rend="small">ク<unclear>㆘</unclear></hi>當世談<hi rend="small">スル㆓</hi>經絡<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>言<hi rend="small">ヲ㆖</hi>自<hi rend="small">㆓</hi>缺盆<hi rend="small">ノ</hi>中天突<hi rend="small">㆒</hi>至</ab>
+<ab xml:id="c019L04" type="column" n="L04">岐骨<hi rend="small">ノ</hi>之推端<hi rend="small">㆒</hi>九寸自<hi rend="small">㆓</hi>岐骨<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>臍中<hi rend="small">ニ㆒</hi>八寸自<hi rend="small">㆓</hi>臍中</ab>
+<ab xml:id="c019L05" type="column" n="L05">至<hi rend="small">リ㆓</hi>橫骨<hi rend="small">ノ</hi>上廉<hi rend="small">ニ㆒</hi>五寸<hi rend="small">ト</hi>云<hi rend="small">フ</hi>此<hi rend="small">レ</hi>豈<hi rend="small">ニ</hi>經<hi rend="small">ノ</hi>之本意<hi rend="small">アランヤ</hi>乎按<hi rend="small">ル</hi>皇甫</ab>
+<ab xml:id="c019L06" type="column" n="L06">氏王氏滑氏馬氏<hi rend="small">ノ</hi>之輩<hi rend="small">ヲ</hi>皆<hi rend="small">ナ</hi>云<hi rend="small">フ</hi>自<hi rend="small">㆓</hi>缺盆<hi rend="small">ノ</hi>中天突<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi></ab>
+<ab xml:id="c019L07" type="column" n="L07"><unclear>𩩲</unclear>骬<hi rend="small">ニ㆒</hi>九寸<unclear>𩩲</unclear>骬<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>臍中<hi rend="small">ニ㆒</hi>八寸臍中<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>橫骨<hi rend="small">ニ㆒</hi>六寸</ab>
+<ab xml:id="c019L08" type="column" n="L08">半是<hi rend="small">㆑</hi>經意也予不才<hi rend="small">ニシテ</hi>雖<hi rend="small">トモ㆔</hi>不<hi rend="small">㆑</hi>足以論<hi rend="small">スルニ㆓</hi>先學<hi rend="small">ノ</hi>之是非<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c019L09" type="column" n="L09">唯恨<hi rend="small"><unclear>ツ</unclear>ハ</hi>張氏背<hi rend="small">キ㆓</hi>經旨<hi rend="small">ニ㆒</hi>且<hi rend="small">ツ</hi>差<hi rend="small">テ㆓</hi>四子<hi rend="small">ノ</hi>之說<hi rend="small">ニ㆒</hi>而立<hi rend="small">テ㆓</hi>異說<hi rend="small">ヲ㆒</hi>誤<hi rend="small">ル㆓</hi></ab>
+<ab xml:id="c019L10" type="column" n="L10">骨度<hi rend="small">ヲ㆒</hi>也予是以<hi rend="small">テ</hi>論<hi rend="small"><unclear>シ</unclear>㆓</hi>先輩之是非<hi rend="small">ヲ㆒</hi>以<hi rend="small">テ</hi>示<hi rend="small">ス㆓</hi>同志<hi rend="small">ノ</hi>之者<hi rend="small">ニ㆒</hi></ab>
 <pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/19"/>
 <ab xml:id="c020R01" type="column" n="R01">詳義如<hi rend="small">シ㆑</hi>左</ab>
-<ab xml:id="c020R02" type="column" n="R02">○三胸腹<hi rend="small">ノ</hi>之骨度近世所以<hi rend="small">ノ㆑</hi>誤<hi rend="small">ル</hi>者<hi rend="small">ノ</hi>熟<hi rend="small">ト</hi>考<hi rend="small">フルニ㆑</hi>之<hi rend="small">ヲ</hi>十四經發</ab>
-<ab xml:id="c020R03" type="column" n="R03">揮任脈伯仁氏<hi rend="small">ノ</hi>曰<hi rend="small">ク</hi>靈樞經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>髃骬<hi rend="small">即<hi rend="small">チ</hi>岐｜骨也</hi>以<hi rend="small">㆘</hi>下至<hi rend="small">リ㆓</hi></ab>
-<ab xml:id="c020R04" type="column" n="R04">天樞<hi rend="small">ニ㆒</hi><hi rend="small">天樞足<hi rend="small">ノ</hi>陽明經<hi rend="small">ノ</hi>之穴臍<hi rend="small">ノ</hi>｜旁二寸蓋<hi rend="small">シ</hi>臍<hi rend="small">ト</hi>與平直也</hi>長八寸<hi rend="small">ニシテ</hi>而中脘居<hi rend="small">ル</hi></ab>
-<ab xml:id="c020R05" type="column" n="R05">中<hi rend="small">ニ㆓</hi>是<hi rend="small">レ</hi>也然<hi rend="small">レトモ</hi>人<hi rend="small">ノ</hi>胃<hi rend="small">ニ</hi>有<hi rend="small">リ㆓</hi>大小<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>拘<hi rend="small">ル㆑</hi>以<hi rend="small">テ㆓</hi>身寸<hi rend="small">ヲ㆒</hi>但<hi rend="small">シ</hi>髃骬<hi rend="small">ヨリ</hi></ab>
-<ab xml:id="c020R06" type="column" n="R06">至<hi rend="small">リ㆓</hi>臍中<hi rend="small">ニ㆒</hi>以<hi rend="small">テ㆓</hi>八寸<hi rend="small">ヲ㆒</hi>爲<hi rend="small">㆑</hi>度<hi rend="small">ト</hi>各々依<hi rend="small">テ㆓</hi>部分<hi rend="small">ニ㆒</hi>取<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>云<hi rend="small">フ</hi>夫<hi rend="small">レ</hi>惟<hi rend="small">ニ</hi>伯</ab>
-<ab xml:id="c020R07" type="column" n="R07">仁發揮<hi rend="small">スルコト㆓</hi>經旨<hi rend="small">ヲ㆒</hi>周悉詳盡反復丁寧既<hi rend="small">ニ</hi>如<hi rend="small">シ㆑</hi>此後人</ab>
-<ab xml:id="c020R08" type="column" n="R08">學<hi rend="small">フ㆓</hi>經絡<hi rend="small">ヲ㆒</hi>者莫<hi rend="small">シ㆑</hi>不<hi rend="small">ル㆑</hi>依<hi rend="small">㆑</hi>之<hi rend="small">ニ</hi>誠爲<hi rend="small">ニ㆓</hi>經絡<hi rend="small">ノ</hi>之學<hi rend="small">㆒</hi>則<hi rend="small">ト</hi>矣張氏</ab>
-<ab xml:id="c020R09" type="column" n="R09">以<hi rend="small">テ㆓</hi>岐骨<hi rend="small">ヲ㆒</hi>分<hi rend="small">ツ㆓</hi>骨度<hi rend="small">ヲ㆒</hi>其<hi rend="small">ノ</hi>意蓋<hi rend="small">即<hi rend="small">チ</hi>岐｜骨也</hi>本<hi rend="small">クカ㆓</hi>于如<hi rend="small">キ㆑</hi>此之細註<hi rend="small">ニ㆒</hi></ab>
-<ab xml:id="c020R10" type="column" n="R10">歟<hi rend="small">カ</hi>然<hi rend="small">ラハ</hi>則不<hi rend="small">㆑</hi>達<hi rend="small">セ㆓</hi>經<hi rend="small">ニ</hi>所<hi rend="small">㆑</hi>謂<hi rend="small">ユル</hi>髃骬<hi rend="small">ノ</hi>之義<hi rend="small">ニ㆒</hi>也愚按<hi rend="small">ルニ㆓</hi>即<hi rend="small">チ</hi>岐骨<hi rend="small">ノ</hi></ab>
-<ab xml:id="c020L01" type="column" n="L01">也之細註<hi rend="small">㆒</hi>好<hi rend="small">ム㆑</hi>事<hi rend="small">ヲ</hi>者<hi rend="small">ノ</hi>所<hi rend="small">ナラン㆑</hi>加<hi rend="small">フル</hi>也乎或<hi rend="small">ハ</hi>岐<hi rend="small">ノ</hi>字<hi rend="small">ハ</hi>則<hi rend="small">チ</hi>蔽字<hi rend="small">ノ</hi>之</ab>
-<ab xml:id="c020L02" type="column" n="L02">誤<hi rend="small">リ</hi>歟伯仁<hi rend="small">ノ</hi>之才何<hi rend="small">ソ</hi>有<hi rend="small">ン㆘</hi>髃骬蔽骨岐骨<hi rend="small">ノ</hi>之義不<hi rend="small">ルコト㆑</hi>明<hi rend="small">ナラ</hi></ab>
+<ab xml:id="c020R02" type="column" n="R02">○三胸腹<hi rend="small">ノ</hi>之骨度近世所<hi rend="small">㆑</hi>以<hi rend="small">ノ㆑</hi>誤<hi rend="small">ル</hi>者<hi rend="small">ノ</hi>熟<hi rend="small">ト</hi>考<hi rend="small">フルニ㆓</hi>之<hi rend="small">ヲ</hi>十四經發</ab>
+<ab xml:id="c020R03" type="column" n="R03">揮任脉<hi rend="small">ニ㆒</hi>伯仁氏<hi rend="small">ノ</hi>曰<hi rend="small">ク</hi>靈樞經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi><unclear>𩩲</unclear>骬<hi rend="small">即<hi rend="small">チ</hi>岐｜骨也</hi>以下至<hi rend="small">リ㆓</hi></ab>
+<ab xml:id="c020R04" type="column" n="R04">天樞<hi rend="small">ニ㆒</hi><hi rend="small">天樞足<hi rend="small">ノ</hi>陽明經<hi rend="small">ノ</hi>之穴臍<hi rend="small">ノ</hi>｜旁二寸蓋<hi rend="small">シ</hi>臍<hi rend="small">ト</hi>與平直也</hi>長八寸<hi rend="small">ニシテ</hi>而中脘居<hi rend="small">ル㆑</hi></ab>
+<ab xml:id="c020R05" type="column" n="R05">中<hi rend="small"><unclear>カニ</unclear></hi>是<hi rend="small">レ</hi>也然<hi rend="small">レトモ</hi>人<hi rend="small">ノ</hi>胃<hi rend="small">ニ</hi>有<hi rend="small">リ㆓</hi>大小<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>拘<hi rend="small">ハル㆑</hi>以<hi rend="small">テ㆓</hi>身寸<hi rend="small">ヲ㆒</hi>但<hi rend="small">シ</hi><unclear>𩩲</unclear>骬<hi rend="small">ヨリ</hi></ab>
+<ab xml:id="c020R06" type="column" n="R06">至<hi rend="small">リ㆓</hi>臍中<hi rend="small">ニ㆒</hi>以<hi rend="small">テ㆓</hi>八寸<hi rend="small">ヲ㆒</hi>爲<hi rend="small">㆑</hi>度<hi rend="small">ト</hi>各々依<hi rend="small">テ㆓</hi>部分<hi rend="small">ニ㆒</hi>取<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>云<hi rend="small">フ</hi>夫<hi rend="small">レ</hi>惟<hi rend="small">ルニ</hi>伯</ab>
+<ab xml:id="c020R07" type="column" n="R07">仁發<hi rend="small">㆓</hi>揮<hi rend="small">スルコト</hi>經旨<hi rend="small">ヲ㆒</hi>周悉詳盡反復丁寧旣<hi rend="small">ニ</hi>如<hi rend="small">シ㆑</hi>此後人</ab>
+<ab xml:id="c020R08" type="column" n="R08">學<hi rend="small">フ㆓</hi>經絡<hi rend="small">ヲ㆒</hi>者莫<hi rend="small">シ㆑</hi>不<hi rend="small">ル㆑</hi>依<hi rend="small">㆑</hi>之<hi rend="small">ニ</hi>誠爲<hi rend="small">㆓</hi>經絡<hi rend="small">ノ</hi>之學則<hi rend="small">ト㆒</hi>矣張氏</ab>
+<ab xml:id="c020R09" type="column" n="R09">以<hi rend="small">テ㆓</hi>岐骨<hi rend="small">ヲ㆒</hi>分<hi rend="small">ツ㆓</hi>骨度<hi rend="small">ヲ㆒</hi>其<hi rend="small">ノ</hi>意。蓋<hi rend="small">即<hi rend="small">チ</hi>岐｜骨也</hi>本<hi rend="small"><unclear>ク</unclear>㆓</hi>于如<hi rend="small">㆑</hi>此之細註<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c020R10" type="column" n="R10">歟<hi rend="small">カ</hi>然<hi rend="small">ル<unclear>トキ</unclear>ハ</hi>則不<hi rend="small"><unclear>ト</unclear>㆑</hi>達<hi rend="small">セ㆓</hi>經<hi rend="small">ニ</hi>所<hi rend="small">㆑</hi>謂<hi rend="small">ニ</hi><unclear>𩩲</unclear>骬<hi rend="small">ノ</hi>之義<hi rend="small">ニ㆒</hi>也愚按<hi rend="small">ルニ</hi>即<hi rend="small">チ</hi>岐骨<hi rend="small">ノ</hi></ab>
+<ab xml:id="c020L01" type="column" n="L01">也之細註好<hi rend="small">ム㆑</hi>事<hi rend="small">ヲ</hi>者<hi rend="small">ノ</hi>所<hi rend="small">ナラン㆑</hi>加<hi rend="small">フル</hi>也乎或<hi rend="small">ハ</hi>岐<hi rend="small">ノ</hi>字<hi rend="small">ハ</hi>則<hi rend="small">チ</hi>蔽字<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c020L02" type="column" n="L02">誤<hi rend="small">リ</hi>歟伯仁<hi rend="small">ノ</hi>之才何<hi rend="small">ソ</hi>有<hi rend="small">㆓</hi><unclear>𩩲</unclear>骬蔽骨岐骨<hi rend="small">ノ</hi>之義不<hi rend="small">ルコト㆑</hi>明<hi rend="small">ナラ</hi></ab>
 <ab xml:id="c020L03" type="column" n="L03">歟即<hi rend="small">チ</hi>岐骨也<hi rend="small">トハ</hi>者非<hi rend="small">ルコト㆓</hi>伯仁<hi rend="small">ノ</hi>之言<hi rend="small">ニ㆒</hi>也必<hi rend="small">セリ</hi>矣何<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>言<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi></ab>
-<ab xml:id="c020L04" type="column" n="L04">所<hi rend="small">㆑</hi>謂<hi rend="small">ハ</hi>人<hi rend="small">ノ</hi>胃<hi rend="small">ニ</hi>有<hi rend="small">リ㆓</hi>大小<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>拘<hi rend="small">ル㆑</hi>以<hi rend="small">テ㆓</hi>身寸<hi rend="small">ヲ㆒</hi>但髃骬<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>臍</ab>
+<ab xml:id="c020L04" type="column" n="L04">所<hi rend="small">㆑</hi>謂<hi rend="small">ハ</hi>人<hi rend="small">ノ</hi>胃<hi rend="small">ニ</hi>有<hi rend="small">リ㆓</hi>大小<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>拘<hi rend="small">ハル㆑</hi>以<hi rend="small">テ㆓</hi>身寸<hi rend="small">ヲ㆒</hi>但<unclear>𩩲</unclear>骬<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>臍</ab>
 <ab xml:id="c020L05" type="column" n="L05">中<hi rend="small">ニ㆒</hi>以<hi rend="small">テ㆓</hi>八寸<hi rend="small">ヲ㆒</hi>爲<hi rend="small">㆑</hi>度<hi rend="small">ト</hi>各依<hi rend="small">テ㆓</hi>部分<hi rend="small">ニ㆒</hi>取<hi rend="small">ルト㆑</hi>之<hi rend="small">ヲ</hi>云<hi rend="small">フ</hi>以<hi rend="small">テ㆑</hi>此<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>證<hi rend="small">ト</hi>伯</ab>
-<ab xml:id="c020L06" type="column" n="L06">仁如<hi rend="small">ク㆑</hi>此<hi rend="small">ノ</hi>丁寧<hi rend="small">ニシテ</hi>而誘<hi rend="small">ヘリ㆑</hi>人<hi rend="small">ヲ</hi>也然<hi rend="small">ニ</hi>今<hi rend="small">ノ</hi>諸家多<hi rend="small">ク</hi>以<hi rend="small">テ㆓</hi>岐骨<hi rend="small">ヲ㆒</hi>分<hi rend="small">ツ㆓</hi></ab>
-<ab xml:id="c020L07" type="column" n="L07">骨度<hi rend="small">ヲ㆒</hi>豈<hi rend="small">ニ</hi>可<hi rend="small">ケンヤ</hi>乎經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>缺盆<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>髃骬<hi rend="small">ニ㆒</hi>九寸如<hi rend="small">シ㆑</hi>其<hi rend="small">ノ</hi>至<hi rend="small">リ㆓</hi>岐</ab>
-<ab xml:id="c020L08" type="column" n="L08">骨<hi rend="small">ニ㆒</hi>有<hi rend="small">ラハ㆓</hi>九寸<hi rend="small">㆒</hi>則經<hi rend="small">ニ</hi>直<hi rend="small">クニ</hi>可<hi rend="small">シ㆑</hi>說<hi rend="small">ク㆑</hi>至<hi rend="small">ルト㆓</hi>岐骨<hi rend="small">ニ㆒</hi>何<hi rend="small">ソ</hi>言<hi rend="small">ンヤ㆑</hi>至<hi rend="small">ルト㆓</hi>髃骬<hi rend="small">ニ㆒</hi>哉</ab>
-<ab xml:id="c020L09" type="column" n="L09">依<hi rend="small">リテ㆓</hi>文<hi rend="small">ニ㆒</hi>原<hi rend="small">ヌレハ㆑</hi>義<hi rend="small">ヲ㆓</hi>經<hi rend="small">ノ</hi>意可<hi rend="small">シ㆑</hi>觀<hi rend="small">ル</hi>也嗚呼甚<hi rend="small">シキ</hi>哉諸家<hi rend="small">ノ</hi>之誤也</ab>
-<ab xml:id="c020L10" type="column" n="L10">尚<hi rend="small">ヲ</hi>爲<hi rend="small">ニ㆑</hi>初學<hi rend="small">ノ</hi>作<hi rend="small">テ㆓</hi>詳解<hi rend="small">ヲ㆒</hi>如<hi rend="small">シ㆑</hi>左</ab>
+<ab xml:id="c020L06" type="column" n="L06">仁如<hi rend="small">ク㆑</hi>此<hi rend="small">ク</hi>丁寧<hi rend="small">ニシテ</hi>而誘<hi rend="small">ヒリ㆑</hi>人<hi rend="small">ヲ</hi>也然<hi rend="small">ルニ</hi>今<hi rend="small">ノ</hi>諸家多<hi rend="small">ク</hi>以<hi rend="small">テ㆓</hi>岐骨<hi rend="small">ヲ㆒</hi>分<hi rend="small">ツ㆓</hi></ab>
+<ab xml:id="c020L07" type="column" n="L07">骨度<hi rend="small">ヲ㆒</hi>豈<hi rend="small">ニ</hi>可<hi rend="small">ナランヤ</hi>乎經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>缺盆<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi><unclear>𩩲</unclear>骬<hi rend="small">ニ㆒</hi>九寸如<hi rend="small">シ<unclear>㆑</unclear></hi>其<hi rend="small">ノ</hi>至<hi rend="small">リ㆓</hi>岐</ab>
+<ab xml:id="c020L08" type="column" n="L08">骨<hi rend="small">ニ㆒</hi>有<hi rend="small"><unclear>ス</unclear>ハ㆓</hi>九寸<hi rend="small">㆒</hi>則經<hi rend="small">ニ</hi>直<hi rend="small">クニ</hi>可<hi rend="small">シ㆑</hi>說<hi rend="small">ク㆑</hi>至<hi rend="small">ルト㆓</hi>岐骨<hi rend="small">ニ㆒</hi>何<hi rend="small"><unclear>ヲ</unclear></hi>言<hi rend="small">ンヤ㆑</hi>至<hi rend="small">ルト㆓</hi><unclear>𩩲</unclear>骬<hi rend="small">ニ㆒</hi>哉</ab>
+<ab xml:id="c020L09" type="column" n="L09">依<hi rend="small">リ㆑</hi>文<hi rend="small">ニ</hi>原<hi rend="small"><unclear>ヒ</unclear>テ㆑</hi>義<hi rend="small"><unclear>ヲ</unclear></hi>經<hi rend="small">ノ</hi>意可<hi rend="small">シ㆑</hi>觀<hi rend="small">ル</hi>也嗚呼甚<hi rend="small">タ<unclear>ナ</unclear></hi>哉諸家<hi rend="small">ノ</hi>之誤也</ab>
+<ab xml:id="c020L10" type="column" n="L10">尚<hi rend="small">ヲ</hi>爲<hi rend="small">ニ㆓</hi>初學<hi rend="small">ノ㆒</hi>作<hi rend="small"><unclear>コト</unclear>㆓</hi>詳解<hi rend="small">ヲ㆒</hi>如<hi rend="small">シ㆑</hi>左</ab>
 <pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/20"/>
-<ab xml:id="c021R01" type="column" n="R01">○四經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>缺盆<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>髃骬<hi rend="small">ニ㆒</hi>九寸度<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>者<hi rend="small">ハ</hi>先<hi rend="small">ツ</hi>上<hi rend="small">ニ</hi>定<hi rend="small">メ㆓</hi>天突<hi rend="small">ヲ㆒</hi>又</ab>
-<ab xml:id="c021R02" type="column" n="R02">定<hi rend="small">テ㆓</hi>兩乳<hi rend="small">ノ</hi>間<hi rend="small">ヲ㆒</hi>於<hi rend="small">㆓</hi>膻中<hi rend="small">ニ㆒</hi>而自<hi rend="small">㆓</hi>天突<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>膻中<hi rend="small">ニ㆒</hi>量<hi rend="small">リ㆑</hi>之<hi rend="small">ヲ</hi>爲<hi rend="small">ス㆓</hi>六</ab>
-<ab xml:id="c021R03" type="column" n="R03">寸八分<hi rend="small">ト㆒</hi>也言<hi rend="small">ハ</hi>心<hi rend="small">ハ</hi>天突下<hi rend="small">タ</hi>一寸<hi rend="small">ハ</hi>璇璣璇璣<hi rend="small">ノ</hi>下一寸<hi rend="small">ハ</hi>華</ab>
+<ab xml:id="c021R01" type="column" n="R01">○四經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>缺盆<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi><unclear>𩩲</unclear>骬<hi rend="small">ニ㆒</hi>九寸度<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>者<hi rend="small">ハ</hi>先<hi rend="small">ツ</hi>上<hi rend="small">ニ</hi>定<hi rend="small">メ㆓</hi>天突<hi rend="small">ヲ㆒</hi>又</ab>
+<ab xml:id="c021R02" type="column" n="R02">定<hi rend="small">テ㆓</hi>兩乳<hi rend="small">ノ</hi>間<hi rend="small">ヲ㆒</hi>於膻中<hi rend="small">ニ㆒</hi>而自<hi rend="small">㆓</hi>天突<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>膻中<hi rend="small">ニ㆒</hi>量<hi rend="small">リ㆑</hi>之<hi rend="small">ヲ</hi>爲<hi rend="small">ス㆓</hi>六</ab>
+<ab xml:id="c021R03" type="column" n="R03">寸八分<hi rend="small">ト㆒</hi>也言<hi rend="small">心ハ</hi>天突下<hi rend="small">タ</hi>一寸<hi rend="small">ハ</hi>璇璣璇璣<hi rend="small">ノ</hi>下一寸<hi rend="small">ハ</hi>華</ab>
 <ab xml:id="c021R04" type="column" n="R04">蓋華蓋<hi rend="small">ノ</hi>下一寸六分<hi rend="small">ハ</hi>紫宮紫宮<hi rend="small">ノ</hi>下一寸六分<hi rend="small">ハ</hi>玉</ab>
-<ab xml:id="c021R05" type="column" n="R05">堂玉堂<hi rend="small">ノ</hi>下一寸六分<hi rend="small">ハ</hi>膻中也合<hi rend="small">シテ</hi>六寸八分也又</ab>
-<ab xml:id="c021R06" type="column" n="R06">膻中<hi rend="small">ノ</hi>下一寸六分<hi rend="small">ノ</hi>之處<hi rend="small">ロ</hi>當<hi rend="small">ニシテ</hi>爲<hi rend="small">㆓</hi>中庭<hi rend="small">ノ</hi>穴<hi rend="small">ト㆒</hi>也<hi rend="small">當<hi rend="small">ル㆓</hi>于岐｜骨<hi rend="small">ノ</hi>上際<hi rend="small">ニ㆒</hi></hi></ab>
-<ab xml:id="c021R07" type="column" n="R07"><hi rend="small">此<hi rend="small">ノ</hi>寸用<hi rend="small">ユルル㆓</hi>上<hi rend="small">ニ</hi>六寸八｜分<hi rend="small">ノ</hi>之一寸六分<hi rend="small">ヲ㆒</hi></hi>又中庭下六分<hi rend="small">ノ</hi>之處<hi rend="small">ロ</hi>當<hi rend="small">ニシテ</hi>爲<hi rend="small">㆓</hi>髃</ab>
-<ab xml:id="c021R08" type="column" n="R08">骬<hi rend="small">ノ</hi>之端<hi rend="small">シト㆒</hi>也<hi rend="small">髃骬一名蔽骨一名尾翳｜又謂<hi rend="small">フ㆓</hi>鳩尾骨蔽心骨<hi rend="small">ト㆒</hi>也</hi>上自<hi rend="small">㆓</hi>天突</ab>
-<ab xml:id="c021R09" type="column" n="R09">下<hi rend="small">モ</hi>髃骬通<hi rend="small">シテ</hi>而度<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>即<hi rend="small">チ</hi>有<hi rend="small">リ㆓</hi>九寸<hi rend="small">㆒</hi>此<hi rend="small">レ</hi>非<hi rend="small">ス㆓</hi>予<hi rend="small">カ</hi>臆說<hi rend="small">ニ㆒</hi>也經<hi rend="small">ニ</hi></ab>
-<ab xml:id="c021R10" type="column" n="R10">所<hi rend="small">㆑</hi>謂缺盆<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>髃骬<hi rend="small">ニ㆒</hi>九寸者是<hi rend="small">レ</hi>也經<hi rend="small">ニ</hi>分<hi rend="small">ツ㆓</hi>骨度<hi rend="small">ヲ㆒</hi>皆<hi rend="small">ナ</hi>以<hi rend="small">テ㆓</hi></ab>
-<ab xml:id="c021L01" type="column" n="L01">用<hi rend="small">ルナリ㆒</hi>其<hi rend="small">ノ</hi>處<hi rend="small">ノ</hi>之界限<hi rend="small">ヲ</hi>也假令<hi rend="small">ハ</hi>天樞<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>横骨<hi rend="small">ニ㆒</hi>肘<hi rend="small">ヨリ</hi>至<hi rend="small">ル㆑</hi>腕<hi rend="small">ニ</hi>之</ab>
-<ab xml:id="c021L02" type="column" n="L02">類也聖人之言不<hi rend="small">㆑</hi>苟<hi rend="small">セ</hi>夫<hi rend="small">レ</hi>髃骬<hi rend="small">ハ</hi>者蔽<hi rend="small">フ㆓</hi>心<hi rend="small">ヲ㆒</hi>骨<hi rend="small">ニシテ</hi>而從<hi rend="small">リ㆓</hi>岐</ab>
-<ab xml:id="c021L03" type="column" n="L03">骨<hi rend="small">ノ</hi>之間<hi rend="small">タ㆒</hi>垂<hi rend="small">レ</hi>下<hi rend="small">リ</hi>如<hi rend="small">キ㆓</hi>指<hi rend="small">ノ</hi>大<hi rend="small">サ㆒</hi>骨子也附<hi rend="small">ス㆓</hi>于胸骨<hi rend="small">ノ</hi>之部分<hi rend="small">ニ㆒</hi>也</ab>
-<ab xml:id="c021L04" type="column" n="L04">是<hi rend="small">レ</hi>胸腹<hi rend="small">ノ</hi>之限也經<hi rend="small">ニ</hi>至<hi rend="small">リ㆓</hi>髃骬<hi rend="small">ニ㆒</hi>分<hi rend="small">ツ㆓</hi>骨度<hi rend="small">ヲ㆒</hi>豈<hi rend="small">ニ</hi>不<hi rend="small">ヤ㆑</hi>宜<hi rend="small">ナラ</hi>乎是<hi rend="small">レ</hi></ab>
-<ab xml:id="c021L05" type="column" n="L05">爲<hi rend="small">ナリ㆓</hi>胸腹<hi rend="small">ノ</hi>之界限<hi rend="small">ト㆒</hi>也不<hi rend="small">シテ㆑</hi>察<hi rend="small">セ㆓</hi>于此<hi rend="small">ヲ㆒</hi>而以<hi rend="small">テ㆓</hi>岐骨<hi rend="small">ヲ㆒</hi>爲<hi rend="small">㆑</hi>限<hi rend="small">ト</hi>以<hi rend="small">テ</hi></ab>
-<ab xml:id="c021L06" type="column" n="L06">分<hi rend="small">ツ㆓</hi>骨度<hi rend="small">ヲ㆒</hi>豈合<hi rend="small">セン㆓</hi>經旨<hi rend="small">ニ㆒</hi>乎捨<hi rend="small">テ㆓</hi>蔽骨<hi rend="small">ヲ㆒</hi>而操<hi rend="small">㆓</hi>岐骨<hi rend="small">ヲ㆒</hi>豈合<hi rend="small">セント㆓</hi>骨</ab>
+<ab xml:id="c021R05" type="column" n="R05">堂玉堂<hi rend="small">ノ</hi>下一寸六分<hi rend="small">ハ</hi>膻中也合<hi rend="small"><unclear>シ</unclear></hi>六寸八分也又</ab>
+<ab xml:id="c021R06" type="column" n="R06">膻中<hi rend="small">ノ</hi>下一寸六分<hi rend="small">ノ</hi>之處。當<hi rend="small">ニ㆔㆑</hi>爲<hi rend="small">㆓</hi>中庭<hi rend="small">ノ</hi>穴<hi rend="small">ト㆒</hi>也<hi rend="small">當<hi rend="small">ル㆓</hi>于岐｜骨<hi rend="small">ノ</hi>上際<hi rend="small">ニ㆒</hi></hi></ab>
+<ab xml:id="c021R07" type="column" n="R07"><hi rend="small">此<hi rend="small">ノ</hi>寸用<hi rend="small">ル<unclear>ナリ</unclear>㆓</hi>上<hi rend="small">ミ</hi>六寸八｜分<hi rend="small">ノ</hi>又一寸六分<hi rend="small">ヲ㆒</hi></hi>又中庭下六分<hi rend="small">ノ</hi>之處。當<hi rend="small">ニ㆔㆑</hi>爲<hi rend="small">㆓</hi><unclear>𩩲</unclear></ab>
+<ab xml:id="c021R08" type="column" n="R08">骬<hi rend="small">ノ</hi>之端<hi rend="small">シト㆒</hi>也<hi rend="small"><unclear>𩩲</unclear>骬一名蔽骨一名尾翳｜又謂<hi rend="small">フ㆓</hi>鳩尾骨蔽心骨<hi rend="small">ト㆒</hi>也</hi>上<hi rend="small">㆒</hi>自<hi rend="small">㆓</hi>天突</ab>
+<ab xml:id="c021R09" type="column" n="R09">下<hi rend="small">モ</hi><unclear>𩩲</unclear>骬通<hi rend="small"><unclear>メ</unclear></hi>而度<hi rend="small"><unclear>リ</unclear>㆑</hi>之<hi rend="small">ヲ</hi>即<hi rend="small">チ</hi>有<hi rend="small">リ㆓</hi>九寸<hi rend="small">㆒</hi>此<hi rend="small">レ</hi>非<hi rend="small">ス㆓</hi>予<hi rend="small">カ</hi>臆說<hi rend="small">ニ㆒</hi>也經<hi rend="small">ニ</hi></ab>
+<ab xml:id="c021R10" type="column" n="R10">所<hi rend="small">㆑</hi>謂缺盆<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi><unclear>𩩲</unclear>骬<hi rend="small">㆒</hi>九寸者是<hi rend="small">レ</hi>也經<hi rend="small">ニ</hi>分<hi rend="small">ツ㆓</hi>骨度<hi rend="small">ヲ㆒</hi>皆<hi rend="small">ナ</hi>以<hi rend="small">テ㆓</hi></ab>
+<ab xml:id="c021L01" type="column" n="L01">用<hi rend="small">ルナリ㆓</hi>其<hi rend="small">ノ</hi>處<hi rend="small">ノ</hi>之界限<hi rend="small">ヲ㆒</hi>也假令<hi rend="small">ハ</hi>天樞<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>橫骨<hi rend="small"><unclear>ニ</unclear>㆒</hi>肘<hi rend="small">ヨリ</hi>至<hi rend="small">ル㆑</hi>腕<hi rend="small">ニ</hi>之</ab>
+<ab xml:id="c021L02" type="column" n="L02">類也聖人之言不<hi rend="small">㆑</hi>苟<hi rend="small">セ</hi>夫<unclear>𩩲</unclear>骬<hi rend="small">ハ</hi>者蔽<hi rend="small">フ㆑</hi>心<hi rend="small">ヲ</hi>骨<hi rend="small">ニシテ</hi>而從<hi rend="small">リ㆓</hi>岐</ab>
+<ab xml:id="c021L03" type="column" n="L03">骨<hi rend="small">ノ</hi>之間<hi rend="small">タ㆒</hi>垂<hi rend="small">レ</hi>下<hi rend="small">リ</hi>如<hi rend="small">キ㆓</hi>指<hi rend="small">ノ</hi>大<hi rend="small">サ㆒</hi>骨子也附<hi rend="small"><unclear>シ</unclear>㆓</hi>于胸骨<hi rend="small">ノ</hi>之部分<hi rend="small">ニ㆒</hi>也</ab>
+<ab xml:id="c021L04" type="column" n="L04">是<hi rend="small">レ</hi>胸腹<hi rend="small">ノ</hi>之限也經<hi rend="small">ニ</hi>至<hi rend="small">リ㆓</hi><unclear>𩩲</unclear>骬<hi rend="small">ニ㆒</hi>分<hi rend="small">ツ㆓</hi>骨度<hi rend="small">ヲ㆒</hi>豈<hi rend="small">ニ</hi>不<hi rend="small">ヤ㆑</hi>宜<hi rend="small">ナラ</hi>乎是<hi rend="small">レ</hi></ab>
+<ab xml:id="c021L05" type="column" n="L05">爲<hi rend="small">ナリ㆓</hi>胸腹<hi rend="small">ノ</hi>之界限<hi rend="small">ト㆒</hi>也不<hi rend="small"><unclear>ノ</unclear>㆑</hi>察<hi rend="small">セ㆓</hi>于此<hi rend="small">ヲ㆒</hi>而以<hi rend="small">テ㆓</hi>岐骨<hi rend="small">ヲ㆒</hi>爲<hi rend="small"><unclear>シ</unclear>㆑</hi>限<hi rend="small">ト</hi>以<hi rend="small">テ</hi></ab>
+<ab xml:id="c021L06" type="column" n="L06">分<hi rend="small">ツ㆓</hi>骨度<hi rend="small">ヲ㆒</hi>豈合<hi rend="small">セン㆓</hi>經旨<hi rend="small">ニ㆒</hi>乎<hi rend="small">ヤ</hi>捨<hi rend="small">テ㆓</hi>蔽骨<hi rend="small">ヲ㆒</hi>而操<hi rend="small">ル㆓</hi>岐骨<hi rend="small">ヲ㆒</hi>豈合<hi rend="small">セン<unclear>ヤ</unclear>㆓</hi>骨</ab>
 <ab xml:id="c021L07" type="column" n="L07">度<hi rend="small">ニ㆒</hi>乎故<hi rend="small">ニ</hi>余不<hi rend="small">㆑</hi>隨<hi rend="small">ハ㆓</hi>當世<hi rend="small">ノ</hi>之說<hi rend="small">ニ㆒</hi>也是以<hi rend="small">テ</hi>今爲<hi rend="small">シテ㆓</hi>骨度正</ab>
 <ab xml:id="c021L08" type="column" n="L08">誤<hi rend="small">ノ</hi>之圖<hi rend="small">ヲ㆒</hi>以<hi rend="small">テ</hi>示<hi rend="small">ス㆓</hi>友人<hi rend="small">ニ㆒</hi>蓋<hi rend="small">シ</hi>雖<hi rend="small">モ㆘</hi>胸腹<hi rend="small">ノ</hi>之骨度以<hi rend="small">テ㆓</hi>蔽骨<hi rend="small">ヲ㆒</hi>爲<hi rend="small">㆗</hi></ab>
 <ab xml:id="c021L09" type="column" n="L09">界限<hi rend="small">ト㆖</hi>而蔽骨由<hi rend="small">テ㆑</hi>人<hi rend="small">ニ</hi>不<hi rend="small">㆑</hi>見或<hi rend="small">ハ</hi>有<hi rend="small">リ㆓</hi>浮沈長短異<hi rend="small">ナル㆒</hi>不<hi rend="small">㆑</hi>拘<hi rend="small">ラ</hi></ab>
-<ab xml:id="c021L10" type="column" n="L10"><hi rend="small">㆑</hi>之<hi rend="small">ニ</hi>只<hi rend="small">タ</hi>從<hi rend="small">リ㆓</hi>天突<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>中庭<hi rend="small">ニ㆒</hi>八寸四分胸部直寸法皆<hi rend="small">ナ</hi></ab>
+<ab xml:id="c021L10" type="column" n="L10"><hi rend="small">㆑</hi>之<hi rend="small">ニ</hi>只<hi rend="small"><unclear>㆖</unclear></hi>從<hi rend="small">リ㆓</hi>天突<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>中庭<hi rend="small">ニ㆒</hi>八寸四分胸部直寸法皆<hi rend="small">ナ</hi></ab>
 <pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/21"/>
-<ab xml:id="c022R01" type="column" n="R01">可<hi rend="small">シ㆑</hi>用<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>矣蓋<hi rend="small">シ</hi>中庭<hi rend="small">ハ</hi>當<hi rend="small">ル㆓</hi>岐骨<hi rend="small">ノ</hi>之上二分許<hi rend="small">リニ㆒</hi>也<hi rend="small">一說<hi rend="small">ニ</hi>｜云<hi rend="small">ク</hi>中</hi></ab>
-<ab xml:id="c022R02" type="column" n="R02"><hi rend="small">庭<hi rend="small">ハ</hi>岐骨之上<hi rend="small">ニ</hi>六分膻中岐骨<hi rend="small">ノ</hi>之上<hi rend="small">ニ</hi>二寸二分<hi rend="small">ト</hi>云<hi rend="small">フ</hi>｜又云<hi rend="small">ク</hi>胸部直骨度天突<hi rend="small">ヨリ</hi>至<hi rend="small">テ㆓</hi>岐骨<hi rend="small">ニ㆒</hi>可<hi rend="small">シ㆑</hi>爲<hi rend="small">㆓</hi>九寸<hi rend="small">ト㆒</hi>云<hi rend="small">フ</hi>此<hi rend="small">ノ</hi></hi></ab>
-<ab xml:id="c022R03" type="column" n="R03"><hi rend="small">■甚<hi rend="small">タ</hi>誤<hi rend="small">ナリ</hi>也如<hi rend="small">シ㆑</hi>所<hi rend="small">ノ㆑</hi>謂<hi rend="small">フ</hi>則胸部<hi rend="small">ノ</hi>之｜寸方皆<hi rend="small">ナ</hi>差<hi rend="small">フ</hi>故有<hi rend="small">ル㆑</hi>害也必<hi rend="small">セリ</hi>矣</hi>按<hi rend="small">ルニ</hi>從<hi rend="small">リ㆓</hi>岐骨<hi rend="small">ノ</hi>際<hi rend="small">イ㆒</hi>下<hi rend="small">モ</hi>長<hi rend="small">サ</hi></ab>
-<ab xml:id="c022R04" type="column" n="R04">一寸當<hi rend="small">ニ</hi>爲<hi rend="small">㆓</hi>髃骬<hi rend="small">ノ</hi>之分<hi rend="small">ト㆒</hi>而<hi rend="small">シテ</hi>從<hi rend="small">リ㆓</hi>岐骨<hi rend="small">ノ</hi>際<hi rend="small">イ㆒</hi>至<hi rend="small">リ㆓</hi>臍中<hi rend="small">ニ㆒</hi>當<hi rend="small">ニ</hi>爲<hi rend="small">㆓</hi></ab>
-<ab xml:id="c022R05" type="column" n="R05">九寸<hi rend="small">ト㆒</hi>大腹直寸法用<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>矣是<hi rend="small">レ</hi>非<hi rend="small">ス㆓</hi>予<hi rend="small">カ</hi>臆說<hi rend="small">ニ㆒</hi>詳義口</ab>
+<ab xml:id="c022R01" type="column" n="R01">可<hi rend="small">シ㆑</hi>用<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>矣蓋<hi rend="small">シ</hi>中庭<hi rend="small">ハ</hi>當<hi rend="small">ル㆓</hi>岐骨<hi rend="small">ノ</hi>之上<hi rend="small">ミ</hi>一分許<hi rend="small">リニ㆒</hi>也<hi rend="small">一說<hi rend="small">ニ</hi>｜云<hi rend="small">ク</hi>中</hi></ab>
+<ab xml:id="c022R02" type="column" n="R02"><hi rend="small">庭<hi rend="small">ハ</hi>岐骨<hi rend="small">ノ</hi>之上<hi rend="small">ミ</hi>六分膻中岐骨<hi rend="small">ノ</hi>之上<hi rend="small">ミ</hi>二寸二分<hi rend="small">ト</hi>云<hi rend="small">フ</hi>｜又云<hi rend="small">ク</hi>胸部直骨度天突<hi rend="small">ヨリ</hi>至<hi rend="small">テ㆓</hi>岐骨<hi rend="small">ニ㆒</hi>可<hi rend="small">シ㆑</hi>爲<hi rend="small">㆓</hi>九寸<hi rend="small">ト㆒</hi>云<hi rend="small">フ</hi>此<hi rend="small">ノ</hi></hi></ab>
+<ab xml:id="c022R03" type="column" n="R03"><hi rend="small">■甚<hi rend="small">タ</hi>誤<hi rend="small">ナリ</hi>也如<hi rend="small">㆑</hi>所<hi rend="small">ノ㆑</hi>謂<hi rend="small">フ</hi>則胸部<hi rend="small">ノ</hi>之｜寸方皆<hi rend="small">ナ</hi>差<hi rend="small">フ</hi>故有<hi rend="small">ルコト㆑</hi>害也<hi rend="small">ヤ</hi>必<hi rend="small">セリ</hi>矣</hi>按<hi rend="small">ルニ</hi>從<hi rend="small">リ㆓</hi>岐骨<hi rend="small">ノ</hi>際<hi rend="small">イ㆒</hi>下<hi rend="small">モ</hi>長<hi rend="small">サ</hi></ab>
+<ab xml:id="c022R04" type="column" n="R04">一寸當<hi rend="small">ニシ㆑</hi>爲<hi rend="small">㆓</hi><unclear>𩩲</unclear>骬<hi rend="small">ノ</hi>之分<hi rend="small">ト㆒</hi>而<hi rend="small"><unclear>シ</unclear></hi>從<hi rend="small">リ㆓</hi>岐骨<hi rend="small">ノ</hi>際<hi rend="small">イ㆒</hi>至<hi rend="small">リ㆓</hi>臍中<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシ㆑</hi>爲<hi rend="small">㆓</hi></ab>
+<ab xml:id="c022R05" type="column" n="R05">九寸<hi rend="small">ト㆒</hi>大腹直寸法用<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>矣是<hi rend="small">レ</hi>非<hi rend="small">ス㆓</hi>予<hi rend="small">カ</hi>臆說<hi rend="small">ニ㆒</hi>詳議口</ab>
 <ab xml:id="c022R06" type="column" n="R06">授</ab>
-<ab xml:id="c022R07" type="column" n="R07">○五巨闕一穴今<hi rend="small">ノ</hi>人多<hi rend="small">ク</hi>言<hi rend="small">フ</hi>臍上六寸<hi rend="small">ト㆒</hi>非也是<hi rend="small">レ</hi>亦自<hi rend="small">㆓</hi>張</ab>
-<ab xml:id="c022R08" type="column" n="R08">氏<hi rend="small">㆒</hi>始<hi rend="small">ル</hi>是<hi rend="small">レ</hi>由<hi rend="small">ル㆓</hi>岐骨蔽骨<hi rend="small">ノ</hi>之差<hi rend="small">ニ㆒</hi>也當<hi rend="small">ニ</hi>爲<hi rend="small">㆓</hi>六寸五分<hi rend="small">ト㆒</hi>矣</ab>
+<ab xml:id="c022R07" type="column" n="R07">○五巨闕一穴今<hi rend="small">ノ</hi>人多久<hi rend="small"><unclear>シ</unclear></hi>言<hi rend="small">フ</hi>臍上六寸<hi rend="small">ト㆒</hi>非也是<hi rend="small">レモ</hi>亦自<hi rend="small">㆓</hi>張</ab>
+<ab xml:id="c022R08" type="column" n="R08">氏<hi rend="small">㆒</hi>始<hi rend="small">ル</hi>是<hi rend="small">レ</hi>由<hi rend="small">ル㆓</hi>岐骨蔽骨<hi rend="small">ノ</hi>之差<hi rend="small">ニ㆒</hi>也當<hi rend="small">ニシ㆑</hi>爲<hi rend="small">㆓</hi>六寸五分<hi rend="small">ト㆒</hi>矣</ab>
 <ab xml:id="c022R09" type="column" n="R09">伯仁<hi rend="small">ノ</hi>曰<hi rend="small">ク</hi>上脘<hi rend="small">ハ</hi>在<hi rend="small">リ㆓</hi>巨闕下<hi rend="small">モ</hi>一寸五分<hi rend="small">㆒</hi>去<hi rend="small">ルコト㆓</hi>蔽骨<hi rend="small">ヲ㆒</hi>三寸</ab>
-<ab xml:id="c022R10" type="column" n="R10">巨闕<hi rend="small">ハ</hi>在<hi rend="small">リ㆓</hi>鳩尾下<hi rend="small">タ</hi>一寸<hi rend="small">ニ㆒</hi>鳩尾在<hi rend="small">リ㆓</hi>蔽骨<hi rend="small">ノ</hi>端<hi rend="small">ニ㆒</hi>其<hi rend="small">ノ</hi>骨垂下<hi rend="small">テ</hi></ab>
-<ab xml:id="c022L01" type="column" n="L01">如<hi rend="small">ニシテ㆓</hi>鳩<hi rend="small">ノ</hi>形<hi rend="small">ノ㆒</hi>故<hi rend="small">ニ</hi>以<hi rend="small">テ</hi>爲<hi rend="small">㆑</hi>名<hi rend="small">ト</hi>臆前蔽骨<hi rend="small">ノ</hi>下五分<hi rend="small">ナリ</hi><hi rend="small">鳩尾｜穴也</hi>人<hi rend="small">ト</hi>無<hi rend="small">キ</hi></ab>
-<ab xml:id="c022L02" type="column" n="L02">蔽骨者從<hi rend="small">リ㆓</hi>岐骨<hi rend="small">ノ</hi>際<hi rend="small">イ㆒</hi>下<hi rend="small">モ</hi>一寸<hi rend="small">蔽骨<hi rend="small">ノ</hi>｜之長<hi rend="small">ナリ</hi></hi>愚謂<hi rend="small">ラク</hi>骨度<hi rend="small">ノ</hi>之法</ab>
-<ab xml:id="c022L03" type="column" n="L03">自<hi rend="small">㆓</hi>髃骬<hi rend="small">㆒</hi>至<hi rend="small">ル㆓</hi>臍中<hi rend="small">ニ㆒</hi>八寸上脘<hi rend="small">ハ</hi>當<hi rend="small">ル㆓</hi>于臍上五寸<hi rend="small">ニ㆒</hi>去<hi rend="small">ルコト㆓</hi>蔽</ab>
+<ab xml:id="c022R10" type="column" n="R10">巨闕<hi rend="small">ハ</hi>在<hi rend="small">リ㆓</hi>鳩尾下<hi rend="small">タ</hi>一寸<hi rend="small">ニ㆒</hi>鳩尾在<hi rend="small">リ㆓</hi>蔽骨<hi rend="small">ノ</hi>端<hi rend="small">ニ㆒</hi>其骨垂下<hi rend="small">テ</hi></ab>
+<ab xml:id="c022L01" type="column" n="L01">如<hi rend="small"><unclear>ニシ</unclear>㆓</hi>鳩<hi rend="small">ノ</hi>形<hi rend="small">ノ㆒</hi>故<hi rend="small">ニ</hi>以<hi rend="small">テ</hi>爲<hi rend="small">㆑</hi>名<hi rend="small">ト</hi>臆前蔽骨<hi rend="small">ノ</hi>下五分<hi rend="small">ナリ</hi><hi rend="small">鳩尾｜穴也</hi>人<hi rend="small">ト</hi>無<hi rend="small">キ</hi></ab>
+<ab xml:id="c022L02" type="column" n="L02">蔽骨<hi rend="small">㆒</hi>者從<hi rend="small">リ㆓</hi>岐骨<hi rend="small">ノ</hi>際<hi rend="small">イ㆒</hi>下<hi rend="small">モ</hi>一寸<hi rend="small">蔽骨<hi rend="small">ノ</hi>｜之長<hi rend="small">サ</hi></hi>愚謂<hi rend="small">ヘラク</hi>骨度<hi rend="small">ノ</hi>之法</ab>
+<ab xml:id="c022L03" type="column" n="L03">自<hi rend="small">㆓</hi><unclear>𩩲</unclear>骬<hi rend="small">㆒</hi>至<hi rend="small"><unclear>ト</unclear>㆓</hi>臍中<hi rend="small">ニ㆒</hi>八寸上脘<hi rend="small">ハ</hi>當<hi rend="small">ル㆓</hi>于臍上五寸<hi rend="small">ニ㆒</hi>去<hi rend="small">ルコト㆓</hi>蔽</ab>
 <ab xml:id="c022L04" type="column" n="L04">骨<hi rend="small">ヲ㆒</hi>三寸也巨闕<hi rend="small">ハ</hi>在<hi rend="small">リ㆓</hi>蔽骨<hi rend="small">ノ</hi>下<hi rend="small">タ</hi>一寸五分<hi rend="small">ニ㆒</hi>巨闕<hi rend="small">ト</hi>與<hi rend="small">㆓</hi>上</ab>
-<ab xml:id="c022L05" type="column" n="L05">脘<hi rend="small">㆒</hi>相去<hi rend="small">ルコト</hi>一寸五分也須<hi rend="small">ク</hi>知<hi rend="small">ルヘシ</hi>巨闕臍上六寸五分</ab>
-<ab xml:id="c022L06" type="column" n="L06">也近年岡本爲竹著<hi rend="small">ス㆓</hi>十四經和語鈔<hi rend="small">ヲ㆒</hi>任脈巨闕</ab>
+<ab xml:id="c022L05" type="column" n="L05">脘<hi rend="small">㆒</hi>相去<hi rend="small">ルコト</hi>一寸五分也須<hi rend="small">ク㆑</hi>知<hi rend="small">ル</hi>巨闕臍上六寸五分</ab>
+<ab xml:id="c022L06" type="column" n="L06">也近年岡本爲竹著<hi rend="small">ス㆓</hi>十四經和語鈔<hi rend="small">ヲ㆒</hi>任脉巨闕</ab>
 <ab xml:id="c022L07" type="column" n="L07">上脘<hi rend="small">ノ</hi>說<hi rend="small">ニ</hi>云<hi rend="small">ク</hi>滑氏巨闕<hi rend="small">ノ</hi>註誤<hi rend="small">ナリト</hi>愚謂<hi rend="small">ラク</hi>伯仁<hi rend="small">ノ</hi>之註全<hi rend="small">ク</hi>不</ab>
 <ab xml:id="c022L08" type="column" n="L08"><hi rend="small">㆑</hi>誤<hi rend="small">ラ</hi>巨闕上脘之和語<hi rend="small">ノ</hi>之說全誤<hi rend="small">リ</hi>也學者宜<hi rend="small">ク㆑</hi>審<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi></ab>
-<ab xml:id="c022L09" type="column" n="L09">○六經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>臍<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>横骨<hi rend="small">ニ㆒</hi>六寸半矣張氏云<hi rend="small">ク</hi>自<hi rend="small">㆓</hi>臍心<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>毛</ab>
-<ab xml:id="c022L10" type="column" n="L10">際曲骨<hi rend="small">ノ</hi>穴<hi rend="small">ニ㆒</hi>折<hi rend="small">テ</hi>五寸臍下<hi rend="small">ノ</hi>骨度等<hi rend="small">シク</hi>用<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>今人多從</ab>
+<ab xml:id="c022L09" type="column" n="L09">○六經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>臍<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>橫骨<hi rend="small">ニ㆒</hi>六寸半矣張氏云<hi rend="small">ク</hi>自<hi rend="small">㆓</hi>臍心<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>毛</ab>
+<ab xml:id="c022L10" type="column" n="L10">際曲骨<hi rend="small">ノ</hi>穴<hi rend="small">ニ㆒</hi>折<hi rend="small">シテ</hi>五寸<hi rend="small">ト</hi>臍下<hi rend="small">ノ</hi>骨度等<hi rend="small">シク</hi>用<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>今人多從</ab>
 <pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/22"/>
-<ab xml:id="c023R01" type="column" n="R01"><hi rend="small">㆑</hi>之<hi rend="small">ニ</hi>按<hi rend="small">ルニ</hi>臍下<hi rend="small">ノ</hi>骨度不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>等<hi rend="small">ク</hi>為<hi rend="small">ス㆑</hi>五寸<hi rend="small">ト㆒</hi>也等<hi rend="small">シク</hi>取<hi rend="small">ル㆓</hi>于五寸<hi rend="small">ニ㆒</hi></ab>
-<ab xml:id="c023R02" type="column" n="R02">者<hi rend="small">ハ</hi>非也蓋<hi rend="small">シ</hi>任脈<hi rend="small">ト</hi>與<hi rend="small">㆓</hi>腎經<hi rend="small">ニ㆒</hi>者取<hi rend="small">レ㆓</hi>臍下<hi rend="small">ヲ</hi>於五寸<hi rend="small">ニ㆒</hi>而已</ab>
-<ab xml:id="c023R03" type="column" n="R03">非<hi rend="small">㆑</hi>為<hi rend="small">ニ㆓</hi>骨度<hi rend="small">ト㆒</hi>也度<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>者<hi rend="small">ハ</hi>先<hi rend="small">ツ</hi>取<hi rend="small">リ㆘</hi>神闕<hi rend="small">ト</hi>與<hi rend="small">㆓</hi>曲骨<hi rend="small">㆒</hi>中間<hi rend="small">ノ</hi>之</ab>
-<ab xml:id="c023R04" type="column" n="R04">長<hi rend="small">サヲ㆖</hi>折<hi rend="small">テ</hi>作<hi rend="small">リ㆑</hi>五<hi rend="small">ヲ</hi>即<hi rend="small">チ</hi>折<hi rend="small">リタタミ</hi>出<hi rend="small">ス㆑</hi>四<hi rend="small">ツ</hi>而<hi rend="small">シテ</hi>伸<hi rend="small">ヘ㆑</hi>之<hi rend="small">ヲ</hi>當<hi rend="small">テ㆓</hi>于神闕<hi rend="small">ト</hi>與<hi rend="small">㆓</hi>曲骨</ab>
-<ab xml:id="c023R05" type="column" n="R05">則上端<hi rend="small">ハ</hi>神闕<hi rend="small">ニ</hi>下端<hi rend="small">ハ</hi>曲骨也毎<hi rend="small">ニ㆓</hi>中<hi rend="small">ニ㆒</hi>折點<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>也中極</ab>
-<ab xml:id="c023R06" type="column" n="R06">關元石門陰交也通<hi rend="small">シテ</hi>而爲<hi rend="small">㆓</hi>五寸<hi rend="small">㆒</hi>氣海<hi rend="small">ノ</hi>一穴在<hi rend="small">リ㆓</hi>石</ab>
-<ab xml:id="c023R07" type="column" n="R07">門<hi rend="small">ト</hi>與<hi rend="small">㆓</hi>陰交<hi rend="small">㆒</hi>中間<hi rend="small">ニ㆖</hi>也腎經<hi rend="small">モ</hi>亦如<hi rend="small">シ㆑</hi>此自<hi rend="small">㆓</hi>横骨<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>肓兪<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c023R01" type="column" n="R01"><hi rend="small">㆑</hi>之<hi rend="small">ニ</hi>按<hi rend="small">ルニ</hi>臍下<hi rend="small">ノ</hi>骨度不<hi rend="small">㆑</hi>可<hi rend="small">㆔</hi>等<hi rend="small">ク㆑</hi>爲<hi rend="small">ス㆓</hi>五寸<hi rend="small">ト㆒</hi>也等<hi rend="small">シク</hi>取<hi rend="small">ル㆓</hi>于五寸<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c023R02" type="column" n="R02">者<hi rend="small">ハ</hi>非也蓋<hi rend="small">シ</hi>任脉<hi rend="small">ト</hi>與<hi rend="small">ハ㆓</hi>腎經<hi rend="small">㆒</hi>者取<hi rend="small">ル㆓</hi>臍下<hi rend="small">ヲ</hi>於五寸<hi rend="small">ニ㆒</hi>而已</ab>
+<ab xml:id="c023R03" type="column" n="R03">非<hi rend="small">㆑</hi>爲<hi rend="small">ルニ㆓</hi>骨度<hi rend="small">ト㆒</hi>也度<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>者<hi rend="small">ハ</hi>先<hi rend="small">ツ</hi>取<hi rend="small">リ㆘</hi>神闕<hi rend="small">ト</hi>與<hi rend="small">㆓</hi>曲骨<hi rend="small">㆒</hi>中間<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c023R04" type="column" n="R04">長<hi rend="small">ヲ㆖</hi>折<hi rend="small">クテ</hi>作<hi rend="small"><unclear>シ</unclear>㆑</hi>五<hi rend="small">ヲ</hi>即<hi rend="small">チ</hi>折<hi rend="small">リ<unclear>メ</unclear></hi>出<hi rend="small">ス㆑</hi>四<hi rend="small"><unclear>ツ</unclear></hi>而<hi rend="small">シテ</hi>伸<hi rend="small">ヘ㆑</hi>之<hi rend="small">ヲ</hi>當<hi rend="small">テ㆓</hi>于神闕<hi rend="small">ト</hi>與<hi rend="small">㆓</hi>曲骨<hi rend="small">㆒</hi></ab>
+<ab xml:id="c023R05" type="column" n="R05">則上端<hi rend="small">ハ</hi>神闕<hi rend="small"><unclear>シ</unclear></hi>下端<hi rend="small">ハ</hi>曲骨也毎<hi rend="small">トニ㆓</hi>中折<hi rend="small">㆒</hi>點<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>也中極</ab>
+<ab xml:id="c023R06" type="column" n="R06">關元石門陰交也通<hi rend="small">メ</hi>而爲<hi rend="small">㆓</hi>五寸<hi rend="small">㆒</hi>氣海<hi rend="small">ノ</hi>一穴在<hi rend="small">リ㆓</hi>石</ab>
+<ab xml:id="c023R07" type="column" n="R07">門<hi rend="small">ト</hi>與<hi rend="small">ノ㆓</hi>陰交<hi rend="small">㆒</hi>中間<hi rend="small">ニ㆖</hi>也腎經<hi rend="small">モ</hi>亦如<hi rend="small">シ㆑</hi>此自<hi rend="small">㆓</hi>橫骨<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>肓兪<hi rend="small">ニ㆒</hi></ab>
 <ab xml:id="c023R08" type="column" n="R08">折<hi rend="small">テ</hi>作<hi rend="small">シ㆑</hi>五<hi rend="small">ツト</hi>可<hi rend="small">シ㆑</hi>量<hi rend="small">ル</hi>也脾胃<hi rend="small">ノ</hi>之兩經<hi rend="small">ハ</hi>者可<hi rend="small">シ㆑</hi>取<hi rend="small">ル㆓</hi>臍下<hi rend="small">ヲ</hi>於六</ab>
-<ab xml:id="c023R09" type="column" n="R09">寸半<hi rend="small">ニ㆒</hi>矣等<hi rend="small">シク</hi>取<hi rend="small">ラハ㆓</hi>于五寸<hi rend="small">ニ㆒</hi>則胃經<hi rend="small">ノ</hi>氣來低<hi rend="small">ク</hi>而不<hi rend="small">㆑</hi>居<hi rend="small">ラ㆓</hi>本</ab>
-<ab xml:id="c023R10" type="column" n="R10">位<hi rend="small">ニ㆒</hi>也學者宜<hi rend="small">クニ㆓</hi>校正<hi rend="small">ス㆒</hi>焉經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>臍<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>横骨<hi rend="small">ニ㆒</hi>六寸半<hi rend="small">ハ</hi>者</ab>
-<ab xml:id="c023L01" type="column" n="L01">非<hi rend="small">カ</hi>歟今言<hi rend="small">フ㆓</hi>五寸<hi rend="small">ト㆒</hi>者<hi rend="small">ハ</hi>是<hi rend="small">カ</hi>歟其<hi rend="small">レ</hi>如<hi rend="small">キ㆑</hi>之<hi rend="small">ヲ</hi>何<hi rend="small">ン</hi>有<hi rend="small">リ㆑</hi>圖見<hi rend="small">タリ㆑</hi>前<hi rend="small">ニ</hi></ab>
-<ab xml:id="c023L02" type="column" n="L02">○七經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>兩乳間九寸半是<hi rend="small">レ</hi>骨度也圖翼<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>灸法<hi rend="small">ハ</hi>以<hi rend="small">テ㆓</hi></ab>
-<ab xml:id="c023L03" type="column" n="L03">八寸<hi rend="small">ヲ㆒</hi>爲<hi rend="small">㆑</hi>當<hi rend="small">トセリ</hi>今醫有<hi rend="small">リ㆘</hi>謂<hi rend="small">フ㆓</hi>張氏<hi rend="small">ノ</hi>之發明<hi rend="small">ト㆒</hi>者<hi rend="small">ノ㆖</hi>殊<hi rend="small">ニ</hi>不<hi rend="small">㆑</hi>知<hi rend="small">ラ</hi>焉</ab>
+<ab xml:id="c023R09" type="column" n="R09">寸半<hi rend="small">ニ㆒</hi>矣等<hi rend="small">シク</hi>取<hi rend="small"><unclear>ヨ</unclear>ハ㆓</hi>于五寸<hi rend="small">ニ㆒</hi>則胃經<hi rend="small">ノ</hi>氣來低<hi rend="small">ク<unclear>ノ</unclear></hi>而不<hi rend="small">㆑</hi>居<hi rend="small">ラ㆓</hi>本</ab>
+<ab xml:id="c023R10" type="column" n="R10">位<hi rend="small">ニ㆒</hi>也學者宜<hi rend="small">ク㆓</hi>校正<hi rend="small">ス㆒</hi>焉經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>臍<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>橫骨<hi rend="small">ニ㆒</hi>六寸半<hi rend="small">トハ</hi>者</ab>
+<ab xml:id="c023L01" type="column" n="L01">非<hi rend="small">カ</hi>歟今言<hi rend="small">フ㆓</hi>五寸<hi rend="small">ト㆒</hi>者<hi rend="small">ハ</hi>是<hi rend="small">カ</hi>歟其<hi rend="small"><unclear>ノ</unclear></hi>如<hi rend="small">㆑</hi>之<hi rend="small">ヲ</hi>何<hi rend="small">ン</hi>有<hi rend="small">リ㆑</hi>圖見<hi rend="small">タリ㆑</hi>前<hi rend="small">ニ</hi></ab>
+<ab xml:id="c023L02" type="column" n="L02">○七經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>兩乳濶<hi rend="small"><unclear>コト</unclear></hi>九寸半是<hi rend="small">レ</hi>骨度也圖翼<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>灸法<hi rend="small">ハ</hi>以<hi rend="small">テ㆓</hi></ab>
+<ab xml:id="c023L03" type="column" n="L03">八寸<hi rend="small">ヲ㆒</hi>爲<hi rend="small">㆑</hi>當<hi rend="small">レリ<unclear>ト</unclear></hi>今醫有<hi rend="small">リ㆘</hi>謂<hi rend="small">フ㆓</hi>張氏<hi rend="small">ノ</hi>之發明<hi rend="small">ト㆒</hi>者<hi rend="small">ノ㆖</hi>殊<hi rend="small">ニ</hi>不<hi rend="small">㆑</hi>知<hi rend="small">ラ</hi>焉</ab>
 <ab xml:id="c023L04" type="column" n="L04">明<hi rend="small">カナリ㆓</hi>於滑氏發揮<hi rend="small">ニ㆒</hi>也豈<hi rend="small">ニ</hi>是<hi rend="small">レ</hi>張氏<hi rend="small">ノ</hi>發明<hi rend="small">ナランヤ</hi>乎兩乳八寸</ab>
-<ab xml:id="c023L05" type="column" n="L05">不<hi rend="small">㆑</hi>知<hi rend="small">ラ㆑</hi>所<hi rend="small">㆘</hi>以<hi rend="small">ノ㆑</hi>然<hi rend="small">ル</hi>者多<hi rend="small">シ</hi>焉愚謂<hi rend="small">ラク</hi>自<hi rend="small">リ㆓</hi>膻中<hi rend="small">㆒</hi>横<hi rend="small">ニ</hi>至<hi rend="small">リ㆓</hi>神封<hi rend="small">ニ㆒</hi>二</ab>
-<ab xml:id="c023L06" type="column" n="L06">寸神封<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>乳中<hi rend="small">ニ㆒</hi>二寸左右合<hi rend="small">シ</hi>而得<hi rend="small">タリ㆓</hi>八寸<hi rend="small">ヲ㆒</hi>施<hi rend="small">ス㆓</hi>鍼灸<hi rend="small">ヲ㆒</hi></ab>
-<ab xml:id="c023L07" type="column" n="L07">於胸腹<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>横闊之寸法依<hi rend="small">ルト㆑</hi>之<hi rend="small">ニ</hi>也矣</ab>
-<ab xml:id="c023L08" type="column" n="L08">○八經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>肩<hi rend="small">ヨリ</hi>至<hi rend="small">ル㆑</hi>肘<hi rend="small">ニ</hi>一尺七寸張氏云<hi rend="small">フ</hi>肩<hi rend="small">トハ</hi>者肩端<hi rend="small">ナリ</hi>也愚</ab>
-<ab xml:id="c023L09" type="column" n="L09">按<hi rend="small">スルニ</hi>肩端<hi rend="small">ハ</hi>自<hi rend="small">リ㆓</hi>肩髃<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>肘曲池<hi rend="small">ニ㆒</hi>爲<hi rend="small">スハ㆓</hi>一尺七寸<hi rend="small">ト㆒</hi>歟<hi rend="small">カナリ</hi>也是<hi rend="small">モ</hi></ab>
-<ab xml:id="c023L10" type="column" n="L10">亦<hi rend="small">タ</hi>非也近年世醫多<hi rend="small">ク</hi>宗<hi rend="small">トシテ㆑</hi>之<hi rend="small">ヲ</hi>是<hi rend="small">トス㆑</hi>之<hi rend="small">ヲ</hi>且<hi rend="small">ツ</hi>樓英<hi rend="small">カ</hi>說共<hi rend="small">ニ</hi>合<hi rend="small">テ</hi></ab>
+<ab xml:id="c023L05" type="column" n="L05">不<hi rend="small">㆑</hi>知<hi rend="small">ラ㆑</hi>所以<hi rend="small"><unclear>シ</unclear>㆑</hi>然<hi rend="small">ル</hi>者多<hi rend="small">シ</hi>焉愚謂<hi rend="small">ラク</hi>自<hi rend="small">リ㆓</hi>膻中<hi rend="small">㆒</hi>橫<hi rend="small">ニ</hi>至<hi rend="small">リ㆓</hi>神封<hi rend="small">ニ㆒</hi>二</ab>
+<ab xml:id="c023L06" type="column" n="L06">寸神封<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>乳中<hi rend="small">ニ㆒</hi>二寸左右合<hi rend="small"><unclear>メ</unclear></hi>而得<hi rend="small">タリ㆓</hi>八寸<hi rend="small">ヲ㆒</hi>施<hi rend="small">ス㆓</hi>鍼灸<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c023L07" type="column" n="L07">於胸腹<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>橫開之寸法依<hi rend="small">ルトハ㆑</hi>之<hi rend="small">ニ</hi>也矣</ab>
+<ab xml:id="c023L08" type="column" n="L08">○八經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>肩<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆑</hi>肘<hi rend="small">チニ</hi>一尺七寸張氏云<hi rend="small">フ</hi>肩<hi rend="small">トハ</hi>者肩端<hi rend="small">ナリ</hi>也愚</ab>
+<ab xml:id="c023L09" type="column" n="L09">按<hi rend="small">スルニ</hi>肩端<hi rend="small">ハ</hi>自<hi rend="small">リ㆓</hi>肩髃<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>肘<hi rend="small"><unclear>チ</unclear></hi>曲池<hi rend="small">ニ㆒</hi>爲<hi rend="small">スル㆓</hi>一尺七寸<hi rend="small">ト㆒</hi>歟<hi rend="small">カナリ</hi>也是<hi rend="small">レモ</hi></ab>
+<ab xml:id="c023L10" type="column" n="L10">亦<hi rend="small">タ</hi>非也近年世醫多<hi rend="small">クハ</hi>宗<hi rend="small">トシ㆑</hi>之<hi rend="small">ヲ</hi>是<hi rend="small">トス㆑</hi>之<hi rend="small">ヲ</hi>且<hi rend="small">ツ</hi>樓英<hi rend="small">カ</hi>說共<hi rend="small">ニ</hi>合<hi rend="small">テ</hi></ab>
 <pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/23"/>
-<ab xml:id="c024R01" type="column" n="R01">而施<hi rend="small">スルコト㆓</hi>於世<hi rend="small">ニ㆒</hi>如<hi rend="small">シ㆑</hi>此<hi rend="small">ノ</hi>則<hi rend="small">チ</hi>可<hi rend="small">シ㆑</hi>謂<hi rend="small">ツ㆔</hi>以<hi rend="small">テ㆑</hi>誤<hi rend="small">リヲ</hi>傳<hi rend="small">フ㆓</hi>誤<hi rend="small">リヲ㆒</hi>矣一人誤<hi rend="small">テ</hi>而</ab>
-<ab xml:id="c024R02" type="column" n="R02">衆人誤<hi rend="small">ル</hi>焉可<hi rend="small">キ㆑</hi>嘆<hi rend="small">ス</hi>之甚<hi rend="small">キナリ</hi>也夫<hi rend="small">レ</hi>以<hi rend="small">レミニ㆓</hi>骨度篇<hi rend="small">ニ</hi>所<hi rend="small">㆑</hi>說<hi rend="small">ク</hi>人<hi rend="small">ノ</hi>長<hi rend="small">ケ</hi></ab>
-<ab xml:id="c024R03" type="column" n="R03">七尺五寸<hi rend="small">トハ</hi>者横直等<hi rend="small">シキヲ</hi>謂<hi rend="small">ヒナリ</hi>也如<hi rend="small">ク㆓</hi>張氏<hi rend="small">ノ</hi>之說<hi rend="small">㆒</hi>自<hi rend="small">リ㆓</hi>肩端</ab>
-<ab xml:id="c024R04" type="column" n="R04">量<hi rend="small">ル</hi>時<hi rend="small">ハ</hi>則中<hi rend="small">カラン㆓</hi>乎脊骨<hi rend="small">ニ㆒</hi>而相<hi rend="small">ヒ</hi>捨<hi rend="small">テテ㆓</hi>兩肩<hi rend="small">ノ</hi>之間<hi rend="small">ヲ㆒</hi>惡<hi rend="small">ンソ</hi>合<hi rend="small">センヤ㆓</hi>骨度<hi rend="small">ニ㆒</hi></ab>
-<ab xml:id="c024R05" type="column" n="R05">可<hi rend="small">シ㆑</hi>謂<hi rend="small">ツ㆓</hi>張氏千慮<hi rend="small">ノ</hi>之失<hi rend="small">ト㆒</hi>也仆輩既<hi rend="small">ニ</hi>如<hi rend="small">シ㆑</hi>此<hi rend="small">ノ</hi>況<hi rend="small">ヤ</hi>後學<hi rend="small">ヲ</hi>乎</ab>
-<ab xml:id="c024R06" type="column" n="R06">○九按<hi rend="small">ルニ</hi>肩<hi rend="small">ヨリ</hi>至<hi rend="small">テ㆑</hi>肘<hi rend="small">ニ</hi>一尺七寸度<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>者<hi rend="small">ハ</hi>舉<hi rend="small">テ㆑</hi>臂<hi rend="small">ヲ</hi>伸<hi rend="small">テ㆓</hi>手<hi rend="small">ヲ</hi>於左右<hi rend="small">ニ㆒</hi></ab>
-<ab xml:id="c024R07" type="column" n="R07">而自<hi rend="small">リ㆓</hi>大推<hi rend="small">ノ</hi>下<hi rend="small">タ</hi>脊中<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>肘<hi rend="small">ノ</hi>尖<hi rend="small">ニ㆒</hi>可<hi rend="small">キ㆑</hi>爲<hi rend="small">㆓</hi>一尺七寸<hi rend="small">ト㆒</hi>也<hi rend="small">ナリ</hi>今<hi rend="small">ノ</hi></ab>
+<ab xml:id="c024R01" type="column" n="R01">而施<hi rend="small">スコト㆓</hi>於世<hi rend="small">ニ㆒</hi>如<hi rend="small">シ㆑</hi>此<hi rend="small">ク</hi>則<hi rend="small">チ</hi>可<hi rend="small">シ㆑</hi>謂<hi rend="small">ツ</hi>以<hi rend="small">テ㆑</hi>誤<hi rend="small">リヲ</hi>傳<hi rend="small">フ</hi>誤<hi rend="small">リヲ㆒</hi>矣一人誤<hi rend="small">テ</hi>而</ab>
+<ab xml:id="c024R02" type="column" n="R02">衆人誤<hi rend="small">ル</hi>焉可<hi rend="small">キ㆑</hi>嘆<hi rend="small">ス</hi>之甚<hi rend="small">キナリ</hi>也夫<hi rend="small">レ</hi>以<hi rend="small">ミルニ㆓</hi>骨度篇<hi rend="small">ニ</hi>所<hi rend="small">㆑</hi>說<hi rend="small">ク</hi>人<hi rend="small">ノ</hi>長<hi rend="small">ケ</hi></ab>
+<ab xml:id="c024R03" type="column" n="R03">七尺五寸<hi rend="small">トハ</hi>者橫直等<hi rend="small">シキ</hi>謂<hi rend="small">ヒナリ</hi>也如<hi rend="small">ク㆓</hi>張氏<hi rend="small">ノ</hi>之說<hi rend="small">㆒</hi>自<hi rend="small">リ㆓</hi>肩端<hi rend="small">㆒</hi></ab>
+<ab xml:id="c024R04" type="column" n="R04">量<hi rend="small">ルキハ</hi>則中<hi rend="small">カ<unclear>ミ</unclear>㆓</hi>乎脊骨<hi rend="small">ヲ㆒</hi>而相<hi rend="small">ヒ</hi>捨<hi rend="small">テ㆓</hi>兩肩<hi rend="small">ノ</hi>之間<hi rend="small"><unclear>タ</unclear>ヲ㆒</hi>惡<hi rend="small">ンソ</hi>合<hi rend="small">センヤ㆓</hi>骨度<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c024R05" type="column" n="R05">可<hi rend="small">シ㆑</hi>謂<hi rend="small">ツ㆓</hi>張氏千慮<hi rend="small">ノ</hi>之失<hi rend="small">ト㆒</hi>也<unclear>介</unclear>賓既<hi rend="small">ニ</hi>如<hi rend="small">シ㆑</hi>此<hi rend="small">ノ</hi>況<hi rend="small">ヤ</hi>後學<hi rend="small">ヲ</hi>乎</ab>
+<ab xml:id="c024R06" type="column" n="R06">○九按<hi rend="small">ルニ</hi>肩<hi rend="small">ヨリ</hi>至<hi rend="small">テ㆑</hi>肘<hi rend="small">チニ</hi>一尺七寸度<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>者<hi rend="small">ハ</hi>擧<hi rend="small">テ㆑</hi>臂<hi rend="small">ヲ</hi>伸<hi rend="small">テ㆓</hi>手<hi rend="small">ヲ</hi>於左右<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c024R07" type="column" n="R07">而自<hi rend="small">リ㆓</hi>大推<hi rend="small">ノ</hi>下<hi rend="small">タ</hi>脊中<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>肘<hi rend="small">ノ</hi>尖<hi rend="small">リニ㆒</hi>可<hi rend="small">キ㆑</hi>爲<hi rend="small">㆓</hi>一尺七寸<hi rend="small">ト㆒</hi>也<hi rend="small">ナリ</hi>今<hi rend="small">ノ</hi></ab>
 <ab xml:id="c024R08" type="column" n="R08">人肩端肩髃<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>曲池<hi rend="small">ニ㆒</hi>爲<hi rend="small">ル㆓</hi>一尺七寸<hi rend="small">ト㆒</hi>者<hi rend="small">ハ</hi>繆也</ab>
-<ab xml:id="c024R09" type="column" n="R09">○十經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>中指<hi rend="small">ノ</hi>本節<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆑</hi>末<hi rend="small">ニ</hi>四寸半也愚私<hi rend="small">カニ</hi>按<hi rend="small">ルニ</hi>半<hi rend="small">ノ</hi>之下</ab>
+<ab xml:id="c024R09" type="column" n="R09">○十經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>中指本節<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆑</hi>末<hi rend="small">ニ</hi>四寸半也愚私<hi rend="small">カニ</hi>按<hi rend="small">ルニ</hi>半<hi rend="small">ノ</hi>之<unclear>一</unclear></ab>
 <ab xml:id="c024R10" type="column" n="R10">字衍文削<hi rend="small">リ</hi>去<hi rend="small">テ</hi>可也不<hi rend="small">レハ㆑</hi>然<hi rend="small">ラ</hi>不<hi rend="small">㆑</hi>合<hi rend="small">セ㆓</hi>于骨度<hi rend="small">ニ㆒</hi>也尚口授</ab>
-<ab xml:id="c024L01" type="column" n="L01">○十一胃經下行<hi rend="small">スル㆑</hi>腹<hi rend="small">ヲ</hi>者<hi rend="small">ノ</hi>考<hi rend="small">ルニ㆑</hi>之<hi rend="small">ヲ</hi>於<hi rend="small">㆓</hi>經<hi rend="small">ニ㆒</hi>氣府論<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>挾<hi rend="small">ミ㆓</hi>鳩尾<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c024L01" type="column" n="L01">○十一胃經下行<hi rend="small">スル㆑</hi>腹<hi rend="small">ヲ</hi>者<hi rend="small">ノ</hi>考<hi rend="small">ルニ㆓</hi>之<hi rend="small">ヲ</hi>於經<hi rend="small">ニ㆒</hi>氣府論<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>挾<hi rend="small">ミ㆓</hi>鳩尾<hi rend="small">ノ</hi>之</ab>
 <ab xml:id="c024L02" type="column" n="L02">外<hi rend="small">ヲ㆒</hi>當<hi rend="small">リ㆓</hi>乳下三寸<hi rend="small">ニ㆒</hi>挾<hi rend="small">ミ㆓</hi>胃脘<hi rend="small">ヲ㆒</hi>各々五<hi rend="small">ツ</hi>挾<hi rend="small">ミ㆑</hi>臍<hi rend="small">ヲ</hi>廣<hi rend="small">サ</hi>三寸各々三<hi rend="small">ツ</hi></ab>
-<ab xml:id="c024L03" type="column" n="L03">下<hi rend="small">ルコト㆑</hi>臍<hi rend="small">ヲ</hi>二寸挾<hi rend="small">ミ㆑</hi>之<hi rend="small">ヲ</hi>各々三<hi rend="small">ツ</hi>云云經文浩浩乎<hi rend="small">トシテ</hi>如<hi rend="small">シ㆑</hi>望<hi rend="small">ムカ㆑</hi>洋<hi rend="small">ヲ</hi></ab>
-<ab xml:id="c024L04" type="column" n="L04">因<hi rend="small">テ</hi>而諸說<hi rend="small">モ</hi>亦<hi rend="small">タ</hi>不<hi rend="small">㆑</hi>同<hi rend="small">シ</hi>也甲乙經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>腹自<hi rend="small">リ㆓</hi>不容<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>氣</ab>
-<ab xml:id="c024L05" type="column" n="L05">衝<hi rend="small">ニ㆒</hi>二十四穴挾<hi rend="small">ムコト㆓</hi>幽門<hi rend="small">ヲ㆒</hi>兩旁各々一寸五分張氏從<hi rend="small">フ</hi></ab>
+<ab xml:id="c024L03" type="column" n="L03">下<hi rend="small">ルコト㆑</hi>臍<hi rend="small">ヲ</hi>二寸挾<hi rend="small">ミ㆑</hi>之<hi rend="small">ヲ</hi>各々三<hi rend="small">ツ</hi>云云經文浩浩乎<hi rend="small">コト<unclear>シ</unclear></hi>如<hi rend="small">シ㆑</hi>望<hi rend="small">ムカ㆑</hi>洋<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c024L04" type="column" n="L04">因<hi rend="small">ツテ</hi>而諸說<hi rend="small">モ</hi>亦<hi rend="small">タ</hi>不<hi rend="small">㆑</hi>同<hi rend="small"><unclear>ラ</unclear></hi>也甲乙經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>腹自<hi rend="small">リ㆓</hi>不容<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>氣</ab>
+<ab xml:id="c024L05" type="column" n="L05">衝<hi rend="small">ニ㆒</hi>二十四穴挾<hi rend="small">ミ㆓</hi>幽門<hi rend="small">ヲ㆒</hi>兩旁各々一寸五分張氏從<hi rend="small">フ</hi></ab>
 <ab xml:id="c024L06" type="column" n="L06"><hi rend="small">㆑</hi>之<hi rend="small">ニ</hi>發揮註<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>自<hi rend="small">リ㆓</hi>不容<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>滑肉門<hi rend="small">ニ㆒</hi>去<hi rend="small">ルコト㆓</hi>中行<hi rend="small">ヲ㆒</hi>各々三寸</ab>
 <ab xml:id="c024L07" type="column" n="L07">自<hi rend="small">リ㆓</hi>天樞<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>氣來<hi rend="small">ニ㆒</hi>去<hi rend="small">ルコト㆓</hi>中行<hi rend="small">ヲ㆒</hi>各々二寸馬氏從<hi rend="small">フ㆑</hi>之<hi rend="small">ニ</hi>高武<hi rend="small">モ</hi></ab>
 <ab xml:id="c024L08" type="column" n="L08">亦<hi rend="small">タ</hi>同<hi rend="small">シ㆑</hi>之<hi rend="small">ニ</hi>李梴<hi rend="small">ハ</hi>異<hi rend="small">ナリ</hi>焉愚今去<hi rend="small">ルコト㆓</hi>中行<hi rend="small">ヲ㆒</hi>以<hi rend="small">テ㆓</hi>二寸<hi rend="small">ヲ㆒</hi>爲<hi rend="small">㆑</hi>是<hi rend="small">ト</hi>也</ab>
-<ab xml:id="c024L09" type="column" n="L09">按<hi rend="small">ル</hi>不容<hi rend="small">ハ</hi>非<hi rend="small">ルナリ㆓</hi>幽門<hi rend="small">ノ</hi>旁<hi rend="small">ラニ㆒</hi>也先輩謂<hi rend="small">フ㆓</hi>幽門<hi rend="small">ノ</hi>旁<hi rend="small">ハ</hi>對<hi rend="small">スト㆓</hi>巨闕<hi rend="small">ニ㆒</hi>者<hi rend="small">ハ</hi></ab>
-<ab xml:id="c024L10" type="column" n="L10">非也不<hi rend="small">ル㆑</hi>合<hi rend="small">セ㆓</hi>於骨度<hi rend="small">ニ㆒</hi>也骨度<hi rend="small">ノ</hi>之法自<hi rend="small">㆓</hi>髃骬<hi rend="small">ノ</hi>之端<hi rend="small">シ㆒</hi>至<hi rend="small">リ㆓</hi></ab>
+<ab xml:id="c024L09" type="column" n="L09">按<hi rend="small">ル</hi>不容<hi rend="small">ハ</hi>非<hi rend="small">ルナリ㆓</hi>幽門<hi rend="small">ノ</hi>旁<hi rend="small">ラニ㆒</hi>也先輩謂<hi rend="small">フ㆔</hi>幽門<hi rend="small">ノ</hi>旁<hi rend="small">ハラ</hi>對<hi rend="small">スト㆓</hi>巨闕<hi rend="small">ニ㆒</hi>者<hi rend="small">ハ</hi></ab>
+<ab xml:id="c024L10" type="column" n="L10">非也不<hi rend="small">ル㆑</hi>合<hi rend="small">セ㆓</hi>於骨度<hi rend="small">ニ㆒</hi>也骨度<hi rend="small">ノ</hi>之法自<hi rend="small">㆓</hi><unclear>𩩲</unclear>骬<hi rend="small">ノ</hi>之端<hi rend="small">シ㆒</hi>至<hi rend="small">リ㆓</hi></ab>
 <pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/24"/>
-<ab xml:id="c025R01" type="column" n="R01">臍中<hi rend="small">ニ㆒</hi>八寸用<hi rend="small">フ㆑</hi>竪<hi rend="small">ヲニ</hi>兩乳<hi rend="small">ノ</hi>之間<hi rend="small">タ</hi>八寸用<hi rend="small">フルナリ㆑</hi>横<hi rend="small">ニ</hi>也人<hi rend="small">ト</hi>無<hi rend="small">キ㆓</hi>髃</ab>
+<ab xml:id="c025R01" type="column" n="R01">臍中<hi rend="small">ニ㆒</hi>八寸用<hi rend="small">フ㆑</hi>竪<hi rend="small"><unclear>テ</unclear>ニ</hi>兩乳<hi rend="small">ノ</hi>之間<hi rend="small">タ</hi>八寸用<hi rend="small">フルナリ㆑</hi>橫<hi rend="small">ニ</hi>也人<hi rend="small">ト</hi>無<hi rend="small">キ㆓</hi><unclear>𩩲</unclear></ab>
 <ab xml:id="c025R02" type="column" n="R02">骬<hi rend="small">㆒</hi>者<hi rend="small">ハ</hi>岐骨<hi rend="small">ヨリ</hi>至<hi rend="small">リ㆓</hi>臍中<hi rend="small">ニ㆒</hi>作<hi rend="small">シ㆓</hi>九寸<hi rend="small">ト㆒</hi>而可<hi rend="small">キ㆑</hi>度<hi rend="small">ル</hi>也以<hi rend="small">テ㆓</hi>此<hi rend="small">ノ</hi>法<hi rend="small">ヲ㆒</hi>巨</ab>
-<ab xml:id="c025R03" type="column" n="R03">闕<hi rend="small">ハ</hi>爲<hi rend="small">㆓</hi>臍上六寸五分<hi rend="small">ト㆒</hi>幽門<hi rend="small">ハ</hi>者巨闕<hi rend="small">ノ</hi>旁<hi rend="small">ラニテ</hi>不容<hi rend="small">ハ</hi>者可<hi rend="small">シ</hi></ab>
-<ab xml:id="c025R04" type="column" n="R04"><hi rend="small">㆑</hi>爲<hi rend="small">㆓</hi>天樞<hi rend="small">ノ</hi>上<hi rend="small">ニ</hi>六寸<hi rend="small">ト㆒</hi>矣胃經下行<hi rend="small">スル㆑</hi>腹<hi rend="small">ヲ</hi>者<hi rend="small">ノ</hi>自<hi rend="small">㆓</hi>不容<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>歸</ab>
+<ab xml:id="c025R03" type="column" n="R03">闕<hi rend="small">ハ</hi>爲<hi rend="small">㆓</hi>臍上六寸五分<hi rend="small">ト㆒</hi>幽門<hi rend="small">ハ</hi>者巨闕<hi rend="small">ノ</hi>旁<hi rend="small">ハラ</hi>不容<hi rend="small">ハ</hi>者可<hi rend="small">シ</hi></ab>
+<ab xml:id="c025R04" type="column" n="R04"><hi rend="small">㆑</hi>爲<hi rend="small">㆓</hi>天樞<hi rend="small">ノ</hi>上<hi rend="small">ミ</hi>六寸<hi rend="small">ト㆒</hi>矣胃經下行<hi rend="small">スル㆑</hi>腹<hi rend="small">ヲ</hi>者<hi rend="small">ノ</hi>自<hi rend="small">㆓</hi>不容<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>歸</ab>
 <ab xml:id="c025R05" type="column" n="R05">來<hi rend="small">ニ㆒</hi>去<hi rend="small">ルコト㆓</hi>任中<hi rend="small">ヲ㆒</hi>各々二寸也</ab>
-<ab xml:id="c025R06" type="column" n="R06">○十四經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>日月<hi rend="small">ハ</hi>期門<hi rend="small">ノ</hi>下<hi rend="small">タ</hi>五分愚按<hi rend="small">スルニ</hi>非也當<hi rend="small">ニシテ</hi>爲<hi rend="small">㆓</hi>一</ab>
+<ab xml:id="c025R06" type="column" n="R06">○十四經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>日月<hi rend="small">ハ</hi>期門<hi rend="small">ノ</hi>下<hi rend="small">タ</hi>五分愚按<hi rend="small">スルニ</hi>非也當<hi rend="small">ニシ㆑</hi>爲<hi rend="small">㆓</hi>一</ab>
 <ab xml:id="c025R07" type="column" n="R07">寸五分<hi rend="small">ト㆒</hi>　○温溜<hi rend="small">ノ</hi>穴口傳</ab>
 <ab xml:id="c025R08" type="column" n="R08">○小腸經肩貞臑兪天宗秉風曲垣經行穴處<hi rend="small">口｜傳</hi></ab>
 <ab xml:id="c025R09" type="column" n="R09">○髀關<hi rend="small">ノ</hi>二穴口傳　此四章著<hi rend="small">ス㆓</hi>于兪穴辨解<hi rend="small">ニ㆒</hi></ab>
-<ab xml:id="c025R10" type="column" n="R10">○十二督脈<hi rend="small">ノ</hi>之穴處張景岳定<hi rend="small">ル㆓</hi>於脊節<hi rend="small">ノ</hi>之高處<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>非也</ab>
-<ab xml:id="c025L01" type="column" n="L01">豈<hi rend="small">ニ</hi>然<hi rend="small">ランヤ</hi>乎按<hi rend="small">ルニ</hi>周身之兪穴者所<hi rend="small">ロ㆑</hi>爲<hi rend="small">ル㆓</hi>榮衛神氣<hi rend="small">ノ</hi>之遊</ab>
-<ab xml:id="c025L02" type="column" n="L02">行交會<hi rend="small">㆒</hi>而皆<hi rend="small">ナ</hi>孔隙也故<hi rend="small">ニ</hi>處在或<hi rend="small">ハ</hi>大骨<hi rend="small">ノ</hi>之際<hi rend="small">ト</hi>小骨</ab>
+<ab xml:id="c025R10" type="column" n="R10">○十二督脉<hi rend="small">ノ</hi>之穴處張景岳定<hi rend="small">ル㆓</hi>於脊節<hi rend="small">ノ</hi>之高處<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>非也</ab>
+<ab xml:id="c025L01" type="column" n="L01">豈<hi rend="small">ニ</hi>然<hi rend="small">ランヤ</hi>乎按<hi rend="small">ルニ</hi>周身之兪穴者所<hi rend="small"><unclear>ニノ</unclear>㆑</hi>爲<hi rend="small">ル㆓</hi>榮衛神氣<hi rend="small">ノ</hi>之遊</ab>
+<ab xml:id="c025L02" type="column" n="L02">行交會<hi rend="small">㆒</hi>而皆<hi rend="small">ナ</hi>孔隙也故<hi rend="small">ニ</hi>處在或<hi rend="small">ハ</hi>大骨<hi rend="small">ノ</hi>之際<hi rend="small">ヒ</hi>小骨</ab>
 <ab xml:id="c025L03" type="column" n="L03">之下<hi rend="small">タ</hi>大筋<hi rend="small">ノ</hi>之下<hi rend="small">タ</hi>小筋<hi rend="small">ノ</hi>之上或<hi rend="small">ハ</hi>骨際陷中空隙也</ab>
-<ab xml:id="c025L04" type="column" n="L04">一<hi rend="small">モ</hi>不<hi rend="small">㆑</hi>在<hi rend="small">ラ㆓</hi>尖角<hi rend="small">ノ</hi>之骨上<hi rend="small">㆒</hi>所<hi rend="small">㆑</hi>無<hi rend="small">キ㆓</hi>孔隙<hi rend="small">㆒</hi>故<hi rend="small">ニ</hi>曰<hi rend="small">ク㆓</hi>孔穴<hi rend="small">ト㆒</hi>焉如<hi rend="small">ク㆓</hi></ab>
-<ab xml:id="c025L05" type="column" n="L05">張氏<hi rend="small">ノ</hi>之說<hi rend="small">㆒</hi>豈<hi rend="small">ニ</hi>節上所<hi rend="small">ロノ㆑</hi>無<hi rend="small">キ㆓</hi>孔隙<hi rend="small">㆒</hi>而榮衛神氣<hi rend="small">ノ</hi>之會<hi rend="small">スル</hi></ab>
-<ab xml:id="c025L06" type="column" n="L06">者<hi rend="small">アランヤ</hi>也哉須<hi rend="small">ク㆑</hi>爲<hi rend="small">㆓</hi>千慮<hi rend="small">ノ</hi>之失<hi rend="small">ト㆒</hi>矣余斷然<hi rend="small">トシテ</hi>而不<hi rend="small">㆑</hi>從學者</ab>
+<ab xml:id="c025L04" type="column" n="L04">一<hi rend="small">モ</hi>不<hi rend="small">㆑</hi>在<hi rend="small">ラ㆓</hi>尖角<hi rend="small">ノ</hi>之骨上所<hi rend="small"><unclear>ニ</unclear>㆑</hi>無<hi rend="small">キ㆓</hi>孔隙<hi rend="small">㆒</hi>故<hi rend="small">ニ</hi>曰<hi rend="small">ク㆓</hi>孔穴<hi rend="small">ト㆒</hi>焉如<hi rend="small">ク㆓</hi></ab>
+<ab xml:id="c025L05" type="column" n="L05">張氏<hi rend="small">ノ</hi>之說<hi rend="small">㆒</hi>豈<hi rend="small">ニ</hi>節上所<hi rend="small"><unclear>ニテ</unclear>㆑</hi>無<hi rend="small">キ㆓</hi>孔隙<hi rend="small">㆒</hi>而榮衛神氣<hi rend="small">ノ</hi>之會<hi rend="small">スル</hi></ab>
+<ab xml:id="c025L06" type="column" n="L06">者<hi rend="small">ナランヤ</hi>也哉須<hi rend="small">ク<unclear>シ</unclear>㆑</hi>爲<hi rend="small">㆓</hi>千慮<hi rend="small">ノ</hi>之失<hi rend="small">ト㆒</hi>矣余斷然<hi rend="small">トシテ</hi>而不<hi rend="small">㆑</hi>從學者</ab>
 <ab xml:id="c025L07" type="column" n="L07">察<hi rend="small">セヨ</hi>焉滑氏取<hi rend="small">ル㆓</hi>於脊骨<hi rend="small">ノ</hi>之低處<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>是也</ab>
 <ab xml:id="c025L08" type="column" n="L08">○十三背兪寸方辨不同</ab>
 <ab xml:id="c025L09" type="column" n="L09">膀胱經背<hi rend="small">ノ</hi>二行滑伯仁曰<hi rend="small">ク</hi>相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト㆓</hi>脊中<hi rend="small">ヲ㆒</hi>爲<hi rend="small">㆓</hi>一寸半<hi rend="small">ト㆒</hi></ab>
-<ab xml:id="c025L10" type="column" n="L10">三行<hi rend="small">ハ</hi>相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト㆓</hi>脊中<hi rend="small">ヲ㆒</hi>爲<hi rend="small">ル㆓</hi>三寸<hi rend="small">ト㆒</hi>也張介賓<hi rend="small">ノ</hi>曰<hi rend="small">ク</hi>在<hi rend="small">テハ㆓</hi>二行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシ</hi></ab>
+<ab xml:id="c025L10" type="column" n="L10">三行<hi rend="small">ハ</hi>相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト㆓</hi>脊中<hi rend="small">ヲ㆒</hi>爲<hi rend="small">ル㆓</hi>三寸<hi rend="small">ト㆒</hi>也張介賓<hi rend="small">ノ</hi>曰<hi rend="small">ク</hi>在<hi rend="small">テハ㆓</hi>二行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシ<unclear>㆑</unclear></hi></ab>
 <pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/25"/>
-<ab xml:id="c026R01" type="column" n="R01"><hi rend="small">㆑</hi>爲<hi rend="small">㆓</hi>二寸<hi rend="small">ト㆒</hi>在<hi rend="small">テハ㆓</hi>三行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシテ㆑</hi>爲<hi rend="small">㆓</hi>三寸半<hi rend="small">ト㆒</hi>云也二氏<hi rend="small">ノ</hi>之說各々</ab>
-<ab xml:id="c026R02" type="column" n="R02">不<hi rend="small">㆑</hi>同<hi rend="small">カラ</hi>蓋<hi rend="small">シ</hi>滑氏<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>是<hi rend="small">ト</hi>張氏<hi rend="small">ヲ</hi>爲<hi rend="small">ス㆑</hi>非<hi rend="small">ト</hi>雖<hi rend="small">モ㆓</hi>近世<hi rend="small">ノ</hi>之人謂<hi rend="small">ト㆓</hi>滑</ab>
-<ab xml:id="c026R03" type="column" n="R03">氏<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>是<hi rend="small">ト</hi>或<hi rend="small">ハ</hi>張氏<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>非<hi rend="small">ト㆒</hi>而未<hi rend="small">タ㆑</hi>知<hi rend="small">ラ㆓</hi>其<hi rend="small">ノ</hi>是非<hi rend="small">ノ</hi>之本源<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi></ab>
-<ab xml:id="c026R04" type="column" n="R04">多<hi rend="small">シ</hi>焉知<hi rend="small">テ㆓</hi>其<hi rend="small">ノ</hi>本源<hi rend="small">ヲ㆒</hi>而<hi rend="small">シテ</hi>後<hi rend="small">チ</hi>可<hi rend="small">シ㆑</hi>謂<hi rend="small">フ㆓</hi>是非<hi rend="small">ヲ㆒</hi>也夫<hi rend="small">レ</hi>惟<hi rend="small">ルニ㆓</hi>背<hi rend="small">ノ</hi>二行</ab>
+<ab xml:id="c026R01" type="column" n="R01"><hi rend="small">㆑</hi>爲<hi rend="small">㆓</hi>二寸<hi rend="small">ト㆒</hi>在<hi rend="small">テハ㆓</hi>三行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシ㆑</hi>爲<hi rend="small">㆓</hi>三寸半<hi rend="small">ト㆒</hi>云也二氏<hi rend="small">ノ</hi>之說各々</ab>
+<ab xml:id="c026R02" type="column" n="R02">不<hi rend="small">㆑</hi>同<hi rend="small">カラ</hi>蓋<hi rend="small">シ</hi>滑氏<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>是<hi rend="small">ト</hi>張氏<hi rend="small">ヲ</hi>爲<hi rend="small">ス㆑</hi>非<hi rend="small">ト</hi>雖<hi rend="small">㆔</hi>近世<hi rend="small">ノ</hi>之人謂<hi rend="small">ト㆓</hi>滑</ab>
+<ab xml:id="c026R03" type="column" n="R03">氏<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>是<hi rend="small">ト</hi>或<hi rend="small">ハ</hi>張氏<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>非<hi rend="small">ト㆒</hi>而未<hi rend="small">タル㆑</hi>知<hi rend="small">ラ㆓</hi>其<hi rend="small">ノ</hi>是非<hi rend="small">ノ</hi>之本源<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi></ab>
+<ab xml:id="c026R04" type="column" n="R04">多<hi rend="small">シ</hi>焉知<hi rend="small">テ㆓</hi>其<hi rend="small">ノ</hi>本源<hi rend="small">ヲ㆒</hi>而<hi rend="small">シテ</hi>後<hi rend="small">チ</hi>可<hi rend="small">シ㆑</hi>謂<hi rend="small">フ㆓</hi>是非<hi rend="small">ヲ㆒</hi>也夫<hi rend="small">レ</hi>惟<hi rend="small">ミルニ</hi>背<hi rend="small">ノ</hi>二行</ab>
 <ab xml:id="c026R05" type="column" n="R05">五藏<hi rend="small">ノ</hi>兪穴<hi rend="small">ハ</hi>者出<hi rend="small">タリ㆓</hi>于背兪形志<hi rend="small">ノ</hi>之二篇<hi rend="small">ニ㆒</hi>矣伯仁觀<hi rend="small">ルコト㆓</hi></ab>
 <ab xml:id="c026R06" type="column" n="R06">經旨<hi rend="small">ヲ㆒</hi>也<hi rend="small">ヤ</hi>詳<hi rend="small">ニシテ</hi>而正<hi rend="small">シ</hi>矣誠<hi rend="small">ニ</hi>爲<hi rend="small">リ㆓</hi>經絡<hi rend="small">ノ</hi>之達人<hi rend="small">㆒</hi>矣雖<hi rend="small">ト㆑</hi>不<hi rend="small">㆑</hi>見<hi rend="small">㆓</hi></ab>
-<ab xml:id="c026R07" type="column" n="R07">其<hi rend="small">ノ</hi>人<hi rend="small">ヲ㆒</hi>視<hi rend="small">レハ㆓</hi>十四經發揮<hi rend="small">ヲ㆒</hi>則思<hi rend="small">ヒ</hi>過<hi rend="small">ケリ㆑</hi>半<hi rend="small">ハニ</hi>矣介賓<hi rend="small">ハ</hi>者天性</ab>
-<ab xml:id="c026R08" type="column" n="R08">聰明<hi rend="small">ニシテ</hi>無<hi rend="small">シ㆑</hi>不<hi rend="small">ルコト㆑</hi>通<hi rend="small">セ㆓</hi>于諸家<hi rend="small">ニ㆒</hi>而<hi rend="small">シテ</hi>博識精敏也註<hi rend="small">スルコト㆓</hi>于内經<hi rend="small">ニ㆒</hi></ab>
-<ab xml:id="c026R09" type="column" n="R09">也啓<hi rend="small">ヒテ㆓</hi>蘊奧<hi rend="small">ヲ㆒</hi>而大<hi rend="small">ヒニ</hi>有<hi rend="small">ル㆑</hi>助<hi rend="small">ケ㆓</hi>于醫家<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>也我<hi rend="small">レ</hi>視<hi rend="small">レハ㆓</hi>其<hi rend="small">ノ</hi>類經<hi rend="small">ヲ㆒</hi></ab>
-<ab xml:id="c026R10" type="column" n="R10">則起<hi rend="small">ツテ</hi>而再拜稽首<hi rend="small">シ</hi>而讀<hi rend="small">ム</hi>焉嗟乎非常<hi rend="small">ノ</hi>之人可<hi rend="small">キ㆓</hi>以<hi rend="small">テ</hi></ab>
-<ab xml:id="c026L01" type="column" n="L01">讚<hi rend="small">ス㆒</hi>焉可<hi rend="small">シ㆓</hi>以<hi rend="small">テ</hi>賞<hi rend="small">ス㆒</hi>焉然<hi rend="small">ルニ</hi>於<hi rend="small">ケル㆓</hi>背兪<hi rend="small">ノ</hi>之寸法<hi rend="small">ニヤ㆒</hi>也誤<hi rend="small">ル</hi>者<hi rend="small">ハ</hi>何<hi rend="small">ソヤ</hi>乎</ab>
+<ab xml:id="c026R07" type="column" n="R07">其<hi rend="small">ノ</hi>人<hi rend="small">ヲ㆒</hi>視<hi rend="small">レハ㆓</hi>十四經發揮<hi rend="small">ヲ㆒</hi>則思<hi rend="small">ヒ</hi>過<hi rend="small">タリ㆑</hi>半<hi rend="small">ハニ</hi>矣介賓<hi rend="small">ハ</hi>者天性</ab>
+<ab xml:id="c026R08" type="column" n="R08">聰明<hi rend="small">ニシテ</hi>無<hi rend="small">シ㆑</hi>不<hi rend="small">ルコト㆑</hi>通<hi rend="small">セ㆓</hi>于諸家<hi rend="small">ニ㆒</hi>而<hi rend="small"><unclear>メ</unclear></hi>博識精敏也註<hi rend="small">スル<unclear>ニ</unclear>㆓</hi>于内經<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c026R09" type="column" n="R09">也啓<hi rend="small">ヒテ㆓</hi>蘊奧<hi rend="small">ヲ㆒</hi>而大<hi rend="small">ヒニ</hi>有<hi rend="small">ル㆑</hi>助<hi rend="small">ケ㆓</hi>于醫家<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>也我<hi rend="small">レ</hi>視<hi rend="small"><unclear>ス</unclear>ハ㆓</hi>其<hi rend="small">ノ</hi>類經<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026R10" type="column" n="R10">則起<hi rend="small">ツテ</hi>而再拜稽首<hi rend="small">シ</hi>而讀<hi rend="small">ム</hi>焉嗟呼非常<hi rend="small">ノ</hi>之人可<hi rend="small">キ㆓</hi>以<hi rend="small">テ</hi></ab>
+<ab xml:id="c026L01" type="column" n="L01">讚<hi rend="small">ス㆒</hi>焉可<hi rend="small">シ㆓</hi>以<hi rend="small">テ</hi>賞<hi rend="small">ス㆒</hi>焉然<hi rend="small">ルニ</hi>於<hi rend="small">ケル㆓</hi>背兪<hi rend="small">ノ</hi>之寸法<hi rend="small">ニヤ㆒</hi>也誤<hi rend="small">ル</hi>者<hi rend="small">ノ</hi>何<hi rend="small">ソヤ</hi>乎</ab>
 <ab xml:id="c026L02" type="column" n="L02">也蓋<hi rend="small">シ</hi>千慮<hi rend="small">ノ</hi>之一失也</ab>
 <ab xml:id="c026L03" type="column" n="L03">靈樞背腧篇末章<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>腎腧<hi rend="small">ハ</hi>在<hi rend="small">リ㆓</hi>十四焦<hi rend="small">ノ</hi>之間<hi rend="small">タニ㆒</hi>皆<hi rend="small">ナ</hi>俠<hi rend="small">ミ</hi></ab>
-<ab xml:id="c026L04" type="column" n="L04"><hi rend="small">㆑</hi>脊<hi rend="small">ヲ</hi>相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト</hi>三寸所<hi rend="small">ト</hi>云云類註<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>此<hi rend="small">レ</hi>自<hi rend="small">㆓</hi>大腧<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>腎腧<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c026L04" type="column" n="L04"><hi rend="small">㆑</hi>脊<hi rend="small">ヲ</hi>相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト</hi>三寸所<hi rend="small">ト</hi>云云類註<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>此<hi rend="small">レ</hi>自<hi rend="small">㆓</hi>本腧<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>腎腧<hi rend="small">ニ㆒</hi></ab>
 <ab xml:id="c026L05" type="column" n="L05">左右各々相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト㆓</hi>脊中<hi rend="small">ヲ㆒</hi>一寸五分故<hi rend="small">ニ</hi>云<hi rend="small">フ</hi>俠<hi rend="small">ミ㆑</hi>脊<hi rend="small">ヲ</hi>相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト</hi>三</ab>
 <ab xml:id="c026L06" type="column" n="L06">寸<hi rend="small">ノ</hi>所<hi rend="small">ト</hi>也此<hi rend="small">ノ</hi>註得<hi rend="small">テ㆓</hi>經旨<hi rend="small">ヲ㆒</hi>而正<hi rend="small">シ</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>改<hi rend="small">ム</hi>焉然<hi rend="small">ルニ</hi>又圖翼<hi rend="small">ニ</hi></ab>
-<ab xml:id="c026L07" type="column" n="L07">曰<hi rend="small">ク</hi>在<hi rend="small">テハ㆓</hi>二行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシテ㆑</hi>爲<hi rend="small">㆓</hi>二寸<hi rend="small">ト㆒</hi>在<hi rend="small">テハ㆓</hi>三行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシテ㆑</hi>爲<hi rend="small">㆓</hi>三寸半<hi rend="small">ト㆒</hi>云<hi rend="small">フ</hi>言</ab>
-<ab xml:id="c026L08" type="column" n="L08">出<hi rend="small">テ㆓</hi>於一口<hi rend="small">ヨリ㆒</hi>而齟齬<hi rend="small">スル</hi>如<hi rend="small">キハ㆑</hi>此<hi rend="small">ノ</hi>可<hi rend="small">シ㆑</hi>謂<hi rend="small">ツ㆓</hi>甚<hi rend="small">シク</hi>錯誤<hi rend="small">スト㆒</hi>焉所以<hi rend="small">ノ㆑</hi>然<hi rend="small">ル</hi></ab>
+<ab xml:id="c026L07" type="column" n="L07">曰<hi rend="small">ク</hi>在<hi rend="small">テハ㆓</hi>二行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシ㆑</hi>爲<hi rend="small">㆓</hi>二寸<hi rend="small">ト㆒</hi>在<hi rend="small">テハ㆓</hi>三行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシ㆑</hi>爲<hi rend="small">㆓</hi>三寸半<hi rend="small">ト㆒</hi>云<hi rend="small">フ</hi>言<hi rend="small">ト</hi></ab>
+<ab xml:id="c026L08" type="column" n="L08">出<hi rend="small">テ㆓</hi>於一口<hi rend="small">ヨリ㆒</hi>而齟齬<hi rend="small">ス</hi>如<hi rend="small">キハ㆑</hi>此<hi rend="small">ノ</hi>可<hi rend="small">シ㆑</hi>謂<hi rend="small">ツ㆓</hi>甚<hi rend="small">タ</hi>錯誤<hi rend="small">スト㆒</hi>焉所以<hi rend="small">ノ㆑</hi>然<hi rend="small">ル</hi></ab>
 <ab xml:id="c026L09" type="column" n="L09">者<hi rend="small">ノ</hi>顧<hi rend="small">フニ</hi>形志篇草度<hi rend="small">ノ</hi>之法觀<hi rend="small">ルコト㆓</hi>經意<hi rend="small">ヲ㆒</hi>也差<hi rend="small">ヘリ</hi>矣姑<hi rend="small">ラク</hi>舉<hi rend="small">テ㆓</hi>草</ab>
-<ab xml:id="c026L10" type="column" n="L10">度<hi rend="small">ノ</hi>之經文<hi rend="small">ヲ㆒</hi>並<hi rend="small">ニ</hi>以<hi rend="small">テ㆓</hi>張氏註文<hi rend="small">ヲ㆒</hi>謂<hi rend="small">ハン㆓</hi>其<hi rend="small">ノ</hi>所<hi rend="small">ノ㆑</hi>差<hi rend="small">フ</hi>乎經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>欲<hi rend="small">セハ</hi></ab>
+<ab xml:id="c026L10" type="column" n="L10">度<hi rend="small">ノ</hi>之經文<hi rend="small">ヲ㆒</hi>並<hi rend="small">ニ</hi>以<hi rend="small">テ㆓</hi>張氏註文<hi rend="small">ヲ㆒</hi>謂<hi rend="small">ハン㆓</hi>其<hi rend="small">ノ</hi>所<hi rend="small">ノ㆑</hi>差<hi rend="small">フ</hi>乎<hi rend="small">カ</hi>經<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>欲<hi rend="small">セハ</hi></ab>
 <pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/26"/>
-<ab xml:id="c027R01" type="column" n="R01"><hi rend="small">㆑</hi>知<hi rend="small">コト㆓</hi>背兪<hi rend="small">ヲ㆒</hi>先<hi rend="small">ツ</hi>度<hi rend="small">リ㆓</hi>其<hi rend="small">ノ</hi>兩乳<hi rend="small">ノ</hi>間<hi rend="small">ヲ㆒</hi>中<hi rend="small">ニ</hi>折<hi rend="small">リ㆑</hi>之<hi rend="small">ヲ</hi>更<hi rend="small">ラニ</hi>以<hi rend="small">テ㆓</hi>他<hi rend="small">ノ</hi>草<hi rend="small">ヲ㆒</hi>度<hi rend="small">リ</hi>去<hi rend="small">リ</hi></ab>
-<ab xml:id="c027R02" type="column" n="R02"><hi rend="small">㆑</hi>半<hi rend="small">ヲ</hi>已<hi rend="small">ニシテ</hi>即<hi rend="small">チ</hi>以<hi rend="small">テ㆓</hi>兩隅<hi rend="small">ヲ㆒</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">ス</hi>也類註<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>先<hi rend="small">ツ</hi>以<hi rend="small">テ㆑</hi>草<hi rend="small">ヲ</hi>横<hi rend="small">ニ</hi>量<hi rend="small">リ㆓</hi>兩</ab>
-<ab xml:id="c027R03" type="column" n="R03">乳<hi rend="small">ノ</hi>之間<hi rend="small">ヲ㆒</hi>中半<hi rend="small">ヨリ</hi>摺<hi rend="small">リ</hi>折<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>又<hi rend="small">タ</hi>別<hi rend="small">ニ</hi>以<hi rend="small">テ㆓</hi>一草<hi rend="small">ヲ㆒</hi>比<hi rend="small">クラヘテ㆓</hi>前草<hi rend="small">ニ㆒</hi>而去<hi rend="small">リ㆓</hi></ab>
-<ab xml:id="c027R04" type="column" n="R04">其<hi rend="small">ノ</hi>半<hi rend="small">ハヲ㆒</hi>取<hi rend="small">リ㆘</hi>齊<hi rend="small">シキナル㆓</hi>中折<hi rend="small">ニ㆒</hi>之數<hi rend="small">ヲ㆖</hi>乃<hi rend="small">チ</hi>竪<hi rend="small">テ㆓</hi>立<hi rend="small">テ</hi>長草<hi rend="small">ヲ㆒</hi>横<hi rend="small">ニ</hi>置<hi rend="small">キ㆓</hi>短草<hi rend="small">ヲ</hi>於</ab>
-<ab xml:id="c027R05" type="column" n="R05">下<hi rend="small">モニ㆒</hi>兩頭相<hi rend="small">ヒ</hi>柱<hi rend="small">メ</hi>象<hi rend="small">トル㆓</hi>△三隅<hi rend="small">ニ㆒</hi>乃<hi rend="small">チ</hi>舉<hi rend="small">テ㆓</hi>此<hi rend="small">ノ</hi>草<hi rend="small">ヲ㆒</hi>以<hi rend="small">テ</hi>量<hi rend="small">リ㆓</hi>其<hi rend="small">ノ</hi>背<hi rend="small">ヲ㆒</hi>令<hi rend="small">メ㆓</hi></ab>
+<ab xml:id="c027R01" type="column" n="R01"><hi rend="small">㆑</hi>知<hi rend="small"><unclear>ラント</unclear>㆓</hi>背兪<hi rend="small">ヲ㆒</hi>先<hi rend="small">ツ</hi>度<hi rend="small">リ㆓</hi>其<hi rend="small">ノ</hi>兩乳<hi rend="small">ノ</hi>間<hi rend="small">ヲ㆒</hi>中<hi rend="small">ニ</hi>折<hi rend="small">リ㆑</hi>之<hi rend="small">ヲ</hi>更<hi rend="small">ラニ</hi>以<hi rend="small">テ㆓</hi>他<hi rend="small">ノ</hi>草<hi rend="small">ヲ㆒</hi>度<hi rend="small">リ</hi>去<hi rend="small">リ</hi></ab>
+<ab xml:id="c027R02" type="column" n="R02"><hi rend="small">㆑</hi>半<hi rend="small">ヲ</hi>已<hi rend="small"><unclear>ヲ</unclear>ツテ</hi>即<hi rend="small">チ</hi>以<hi rend="small">テ㆓</hi>兩隅<hi rend="small">ヲ㆒</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">ス</hi>也類註<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>先<hi rend="small">ツ</hi>以<hi rend="small">テ㆑</hi>草<hi rend="small">ヲ</hi>橫<hi rend="small">ニ</hi>量<hi rend="small">リ㆓</hi>兩</ab>
+<ab xml:id="c027R03" type="column" n="R03">乳<hi rend="small">ノ</hi>之間<hi rend="small">ヲ㆒</hi>中半<hi rend="small">ニ</hi>摺<hi rend="small">ヲリ</hi>折<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>又<hi rend="small">タ</hi>別<hi rend="small">ニ</hi>以<hi rend="small">テ㆓</hi>一草<hi rend="small">ヲ㆒</hi>比<hi rend="small"><unclear>クラ</unclear>ヘテ㆓</hi>前草<hi rend="small">ニ㆒</hi>而去<hi rend="small">リ㆓</hi></ab>
+<ab xml:id="c027R04" type="column" n="R04">其<hi rend="small">ノ</hi>半<hi rend="small">ハヲ㆒</hi>取<hi rend="small">リ㆘</hi>齊<hi rend="small"><unclear>フ</unclear>スル㆓</hi>中折<hi rend="small">ニ㆒</hi>之數<hi rend="small">ヲ㆖</hi>乃<hi rend="small">チ</hi>竪<hi rend="small">テニ</hi>立<hi rend="small">テ㆓</hi>長草<hi rend="small">ヲ㆒</hi>橫<hi rend="small">ニ</hi>置<hi rend="small">キ㆓</hi>短草<hi rend="small">ヲ</hi>於</ab>
+<ab xml:id="c027R05" type="column" n="R05">下<hi rend="small">モニ㆒</hi>兩頭相<hi rend="small">ヒ</hi>柱<hi rend="small">メ</hi>象<hi rend="small">トル㆓</hi>△三隅<hi rend="small">ニ㆒</hi>乃<hi rend="small">チ</hi>舉<hi rend="small">テ㆓</hi>此<hi rend="small">ノ</hi>草<hi rend="small">ヲ㆒</hi>以<hi rend="small">テ</hi>量<hi rend="small">リ㆓</hi>其<hi rend="small">ノ</hi><unclear>背</unclear><hi rend="small">ヲ㆒</hi>令<hi rend="small">メ㆓</hi></ab>
 <ab xml:id="c027R06" type="column" n="R06">一隅<hi rend="small">ヲシテ</hi>居<hi rend="small">ラ㆑</hi>上<hi rend="small">ニ</hi>齊<hi rend="small">フス㆓</hi>脊中<hi rend="small">ノ</hi>之大推<hi rend="small">ニ㆒</hi>其<hi rend="small">ノ</hi>在<hi rend="small">ル㆑</hi>下<hi rend="small">モニ</hi>兩隅當<hi rend="small">ル㆓</hi>三推<hi rend="small">ノ</hi></ab>
 <ab xml:id="c027R07" type="column" n="R07">之間<hi rend="small">ニ㆒</hi>即<hi rend="small">チ</hi>肺<hi rend="small">ノ</hi>兪也<hi rend="small">ト</hi>云<hi rend="small">フ</hi>愚按<hi rend="small">ルニ</hi>兩乳<hi rend="small">ノ</hi>之間<hi rend="small">ヲ</hi>爲<hi rend="small">ル㆓</hi>八寸<hi rend="small">ト㆒</hi>也</ab>
-<ab xml:id="c027R08" type="column" n="R08">經文先<hi rend="small">ツ</hi>度<hi rend="small">リ㆓</hi>其<hi rend="small">ノ</hi>兩乳<hi rend="small">ノ</hi>之間<hi rend="small">ヲ㆒</hi>中<hi rend="small">ニ</hi>折<hi rend="small">サハ㆑</hi>之<hi rend="small">ヲ</hi>則一偏四寸也</ab>
-<ab xml:id="c027R09" type="column" n="R09">更<hi rend="small">ラニ</hi>以<hi rend="small">テ㆓</hi>他<hi rend="small">ノ</hi>草<hi rend="small">ヲ㆒</hi>度<hi rend="small">レトハ</hi>者以<hi rend="small">テ㆓</hi>另<hi rend="small">ノ</hi>草<hi rend="small">ヲ㆒</hi>度<hi rend="small">ル㆓</hi>中折<hi rend="small">リ</hi>之一偏<hi rend="small">ヲ㆒</hi>也是<hi rend="small">レ</hi>四</ab>
-<ab xml:id="c027R10" type="column" n="R10">寸也去<hi rend="small">ルトハ㆑</hi>半<hi rend="small">ハヲ</hi>則二寸也是<hi rend="small">レ</hi>經旨也張氏所<hi rend="small">ノ㆑</hi>爲<hi rend="small">ル</hi>者異<hi rend="small">ナリ</hi></ab>
-<ab xml:id="c027L01" type="column" n="L01"><hi rend="small">㆑</hi>之<hi rend="small">ニ</hi>先<hi rend="small">ツ</hi>量<hi rend="small">リ㆓</hi>兩乳<hi rend="small">ノ</hi>之間<hi rend="small">ヲ㆒</hi>中<hi rend="small">ニ</hi>折<hi rend="small">テ</hi>而又另<hi rend="small">ニ</hi>以<hi rend="small">テ㆓</hi>一草<hi rend="small">ヲ㆒</hi>比<hi rend="small">フ㆓</hi>前度</ab>
+<ab xml:id="c027R08" type="column" n="R08">經文先<hi rend="small">ツ</hi>度<hi rend="small">リ㆓</hi>其<hi rend="small">ノ</hi>兩乳<hi rend="small">ノ</hi>之間<hi rend="small">ヲ㆒</hi>中<hi rend="small">ニ</hi>折<hi rend="small">レ<unclear>キ</unclear>ハ㆑</hi>之<hi rend="small">ヲ</hi>則一偏四寸也</ab>
+<ab xml:id="c027R09" type="column" n="R09">更<hi rend="small">ラニ</hi>以<hi rend="small">テ㆓</hi>他<hi rend="small">ノ</hi>草<hi rend="small">ヲ㆒</hi>度<hi rend="small">レトハ</hi>者以<hi rend="small">テ㆓</hi>另<hi rend="small">ノ</hi>草<hi rend="small">ヲ㆒</hi>度<hi rend="small">ル㆓</hi>中折<hi rend="small">ノ</hi>之一偏<hi rend="small">ヲ㆒</hi>也是<hi rend="small">レ</hi>四</ab>
+<ab xml:id="c027R10" type="column" n="R10">寸也去<hi rend="small"><unclear>ス</unclear>ハ㆑</hi>半<hi rend="small">ハヲ</hi>則二寸也是<hi rend="small">レ</hi>經旨也張氏所<hi rend="small">ノ㆑</hi>爲<hi rend="small">ル</hi>者異<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c027L01" type="column" n="L01"><hi rend="small">㆑</hi>之<hi rend="small">ニ</hi>先<hi rend="small">ツ</hi>量<hi rend="small">リ㆓</hi>兩乳<hi rend="small">ノ</hi>之間<hi rend="small">ヲ㆒</hi>中<hi rend="small">ニ</hi>折<hi rend="small">テ</hi>而又另<hi rend="small">ツニ</hi><hi rend="small">ニ</hi>以<hi rend="small">テ㆓</hi>一草<hi rend="small">ヲ㆒</hi>比<hi rend="small"><unclear>テ</unclear>㆓</hi>前度</ab>
 <ab xml:id="c027L02" type="column" n="L02">八寸<hi rend="small">ノ</hi>之草<hi rend="small">ニ㆒</hi>去<hi rend="small">ル㆑</hi>半<hi rend="small">ハヲ</hi>此<hi rend="small">ノ</hi>草四寸也以<hi rend="small">テ㆓</hi>四寸<hi rend="small">ノ</hi>之另草<hi rend="small">ヲ㆒</hi>加<hi rend="small">テ㆓</hi></ab>
 <ab xml:id="c027L03" type="column" n="L03">八寸中折<hi rend="small">ノ</hi>之兩端<hi rend="small">ニ㆒</hi>兩頭相<hi rend="small">ヒ</hi>柱<hi rend="small">シ</hi>象<hi rend="small">ルト㆓</hi>△三隅<hi rend="small">ニ㆒</hi>云<hi rend="small">フ</hi>非<hi rend="small">ス㆓</hi>是<hi rend="small">レ</hi></ab>
-<ab xml:id="c027L04" type="column" n="L04">經旨<hi rend="small">ニ㆒</hi>無<hi rend="small">シ㆑</hi>以<hi rend="small">テ</hi>兩隅相<hi rend="small">ヒ</hi>柱<hi rend="small">スルノ</hi>之義矣可<hi rend="small">シ㆑</hi>謂<hi rend="small">ツ</hi>以<hi rend="small">テ㆓</hi>四寸<hi rend="small">ノ</hi>之草<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c027L04" type="column" n="L04">經旨<hi rend="small">ニ㆒</hi>無<hi rend="small">シ㆓</hi>以<hi rend="small">テ</hi>兩隅相<hi rend="small">ヒ</hi>柱<hi rend="small">スルノ</hi>之義<hi rend="small">㆒</hi>矣可<hi rend="small">シ㆑</hi>謂<hi rend="small">ツ</hi>以<hi rend="small">テ㆓</hi>四寸<hi rend="small">ノ</hi>之草<hi rend="small">ヲ㆒</hi></ab>
 <ab xml:id="c027L05" type="column" n="L05">加<hi rend="small">フト㆓</hi>八寸中折<hi rend="small">ノ</hi>之兩端<hi rend="small">ニ㆒</hi>也即<hi rend="small">チ</hi>成<hi rend="small">ス㆓</hi>三面等<hi rend="small">シキ</hi>四寸<hi rend="small">ノ</hi>之象<hi rend="small">ヲ㆒</hi></ab>
-<ab xml:id="c027L06" type="column" n="L06">以<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>量<hi rend="small">ル㆓</hi>背<hi rend="small">ノ</hi>之兪穴<hi rend="small">ヲ㆒</hi>故<hi rend="small">ニ</hi>兩穴相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト</hi>四寸也背兪往<hi rend="small">トハ</hi></ab>
-<ab xml:id="c027L07" type="column" n="L07">自<hi rend="small">リ㆓</hi>大腧<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>腎兪<hi rend="small">ニ㆒</hi></ab>
-<ab xml:id="c027L08" type="column" n="L08">左右各々相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト㆓</hi>脊中<hi rend="small">ヲ㆒</hi>一寸五分故<hi rend="small">ニ</hi>云<hi rend="small">フ</hi>俠<hi rend="small">シテ㆑</hi>脊<hi rend="small">ヲ</hi>三寸<hi rend="small">ノ</hi>所<hi rend="small">ト</hi></ab>
-<ab xml:id="c027L09" type="column" n="L09">云<hi rend="small">フ</hi>矣於<hi rend="small">テ㆓</hi>形志篇<hi rend="small">ニ㆒</hi>又爲<hi rend="small">㆓</hi>四寸<hi rend="small">ト㆒</hi>如<hi rend="small">キハ㆑</hi>斯<hi rend="small">ノ</hi>豈不<hi rend="small">ンヤ㆑</hi>爲<hi rend="small">㆓</hi>錯誤<hi rend="small">ト㆒</hi>乎</ab>
-<ab xml:id="c027L10" type="column" n="L10">熟<hi rend="small">ト</hi>按<hi rend="small">ルニ</hi>張氏背兪篇<hi rend="small">ノ</hi>之註說<hi rend="small">キ</hi>得<hi rend="small">テ</hi>而正<hi rend="small">シ</hi>矣確乎<hi rend="small">トシテ</hi>而不</ab>
+<ab xml:id="c027L06" type="column" n="L06">以<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>量<hi rend="small">ル㆓</hi>背<hi rend="small">ノ</hi>之兪穴<hi rend="small">ヲ㆒</hi>故<hi rend="small">ニ</hi>兩穴相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト</hi>四寸也背兪徃<hi rend="small">ト<unclear>シ</unclear></hi></ab>
+<ab xml:id="c027L07" type="column" n="L07">而無<hi rend="small">シ㆑</hi>不<hi rend="small">ルハ㆑</hi>爲<hi rend="small">ラ㆓</hi>二寸<hi rend="small">ト㆒</hi>矣背兪篇<hi rend="small">ノ</hi>註<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>自<hi rend="small">㆓</hi>大腧<hi rend="small">㆒</hi>至<hi rend="small">リ㆓</hi>腎兪<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c027L08" type="column" n="L08">左右各々相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト㆓</hi>脊中<hi rend="small">ヲ㆒</hi>一寸五分故<hi rend="small">ニ</hi>云<hi rend="small">ク</hi>俠<hi rend="small"><unclear>シ</unclear>テ㆑</hi>脊<hi rend="small">ヲ</hi>三寸<hi rend="small">ノ</hi>所<hi rend="small">ト</hi></ab>
+<ab xml:id="c027L09" type="column" n="L09">云<hi rend="small">フ</hi>矣於<hi rend="small">テ㆓</hi>形志篇<hi rend="small">ニ㆒</hi>又爲<hi rend="small">㆓</hi>四寸<hi rend="small">ト㆒</hi>如<hi rend="small">キハ㆑</hi>斯<hi rend="small">ノ</hi>豈<hi rend="small">ニ</hi>不<hi rend="small">シ㆑</hi>爲<hi rend="small">㆓</hi>錯誤<hi rend="small">セ<unclear>ンヤ</unclear>㆒</hi>乎</ab>
+<ab xml:id="c027L10" type="column" n="L10">熟<hi rend="small"><unclear>ト</unclear></hi>按<hi rend="small">ルニ</hi>張氏背兪篇<hi rend="small">ノ</hi>之註說<hi rend="small">キ</hi>得<hi rend="small">テ</hi>而正<hi rend="small">シ</hi>矣確乎<hi rend="small">トシテ</hi>而不</ab>
 <pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/27"/>
-<ab xml:id="c028R01" type="column" n="R01"><hi rend="small">㆑</hi>可<hi rend="small">ラ㆑</hi>易<hi rend="small">フ</hi>焉然<hi rend="small">ルニ</hi>雖<hi rend="small">モ㆓</hi>草度<hi rend="small">ノ</hi>之法誤<hi rend="small">ルト㆒</hi>不<hi rend="small">㆓</hi>自<hi rend="small">ラ</hi>覺<hi rend="small">ヘ㆒</hi>却<hi rend="small">ツテ</hi>而以<hi rend="small">テ㆓</hi>背兪</ab>
-<ab xml:id="c028R02" type="column" n="R02">篇<hi rend="small">ノ</hi>之註正<hi rend="small">キヲ㆒</hi>自<hi rend="small">リ</hi>己<hi rend="small">レ</hi>爲<hi rend="small">ル㆑</hi>非<hi rend="small">ト</hi>者<hi rend="small">ノ</hi>歟<hi rend="small">カ</hi>也斯<hi rend="small">ノ</hi>以<hi rend="small">テ</hi>改<hi rend="small">テ</hi>而巧<hi rend="small">ニシテ㆑</hi>言<hi rend="small">ヲ</hi>穿<hi rend="small">リ㆓</hi></ab>
-<ab xml:id="c028R03" type="column" n="R03">脊骨<hi rend="small">ヲ㆒</hi>圖翼<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>脊骨内外<hi rend="small">ノ</hi>闊<hi rend="small">サ</hi>一寸凡<hi rend="small">テ</hi>云<hi rend="small">フ</hi>第二行俠<hi rend="small">ミ㆑</hi>脊<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c028R01" type="column" n="R01"><hi rend="small">㆑</hi>可<hi rend="small">ラ㆑</hi>易<hi rend="small">フ</hi>焉然<hi rend="small"><unclear>メ</unclear></hi>雖<hi rend="small">㆓</hi>草度<hi rend="small">ノ</hi>之法誤<hi rend="small">ルト㆒</hi>不<hi rend="small">㆓</hi>自<hi rend="small">ミ</hi>覺<hi rend="small">ヘ㆒</hi>却<hi rend="small">ツテ</hi>而以<hi rend="small">テ㆓</hi>背兪</ab>
+<ab xml:id="c028R02" type="column" n="R02">篇<hi rend="small">ノ</hi>之註正<hi rend="small">キヲ㆒</hi>自<hi rend="small">リ㆑</hi>己<hi rend="small">レ</hi>爲<hi rend="small">ル㆑</hi>非<hi rend="small">ト</hi>者<hi rend="small">ノ</hi>歟<hi rend="small">カ</hi>也斯<hi rend="small"><unclear>ク</unclear></hi>以<hi rend="small">テ</hi>改<hi rend="small">テ</hi>而巧<hi rend="small">ニシ㆑</hi>言<hi rend="small">ヲ</hi>穿<hi rend="small">ツ㆓</hi></ab>
+<ab xml:id="c028R03" type="column" n="R03">脊骨<hi rend="small">ヲ㆒</hi>圖翼<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>脊骨内<hi rend="small">チノ</hi>濶<hi rend="small">サ</hi>一寸凡<hi rend="small">テ</hi>云<hi rend="small">フ</hi>第二行俠<hi rend="small">ミ㆑</hi>脊<hi rend="small">ヲ</hi></ab>
 <ab xml:id="c028R04" type="column" n="R04">一寸半三行俠<hi rend="small">ミ㆑</hi>脊<hi rend="small">ヲ</hi>三寸<hi rend="small">ト</hi>云者<hi rend="small">ハ</hi>皆除<hi rend="small">キ㆓</hi>脊一寸<hi rend="small">ヲ㆒</hi>外<hi rend="small">カ</hi>淨<hi rend="small">ク</hi>以<hi rend="small">テ㆓</hi></ab>
-<ab xml:id="c028R05" type="column" n="R05">寸半三寸<hi rend="small">ヲ㆒</hi>論<hi rend="small">ス</hi>故<hi rend="small">ニ</hi>在<hi rend="small">テハ㆓</hi>二行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシテ㆑</hi>爲<hi rend="small">㆓</hi>二寸<hi rend="small">ト㆒</hi>在<hi rend="small">テハ㆓</hi>三行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシテ㆑</hi>爲<hi rend="small">㆓</hi></ab>
-<ab xml:id="c028R06" type="column" n="R06">三寸半<hi rend="small">ト㆒</hi>云前後其<hi rend="small">ノ</hi>言出<hi rend="small">テ㆓</hi>於一口<hi rend="small">ヨリ㆒</hi>而齟齬<hi rend="small">ス</hi>差謬無</ab>
+<ab xml:id="c028R05" type="column" n="R05">寸半三寸<hi rend="small">ヲ㆒</hi>論<hi rend="small">ス</hi>故<hi rend="small">ニ</hi>在<hi rend="small">テハ㆓</hi>二行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシ㆑</hi>爲<hi rend="small">㆓</hi>二寸<hi rend="small">ト㆒</hi>在<hi rend="small">テハ㆓</hi>三行<hi rend="small">ニ㆒</hi>當<hi rend="small">ニシ㆑</hi>爲<hi rend="small">㆓</hi></ab>
+<ab xml:id="c028R06" type="column" n="R06">三寸半<hi rend="small">ト㆒</hi>云前後其<hi rend="small">ノ</hi>言<hi rend="small">ト</hi>出<hi rend="small">テ㆓</hi>於一口<hi rend="small">ヨリ㆒</hi>而齟齬<hi rend="small">ス</hi>差謬無</ab>
 <ab xml:id="c028R07" type="column" n="R07"><hi rend="small">㆑</hi>甚<hi rend="small">キハ㆓</hi>於此<hi rend="small">ヨリ㆒</hi>矣張氏先<hi rend="small">ツ</hi>誤<hi rend="small">ル㆓</hi>草度<hi rend="small">ノ</hi>之法<hi rend="small">ヲ㆒</hi>也經文更<hi rend="small">ラニ</hi>以<hi rend="small">テ㆓</hi>他<hi rend="small">ノ</hi></ab>
 <ab xml:id="c028R08" type="column" n="R08">草<hi rend="small">ヲ㆒</hi>度<hi rend="small">リ</hi>去<hi rend="small">リ㆑</hi>半<hi rend="small">ハヲ</hi>已<hi rend="small">ルト</hi>云<hi rend="small">フ</hi>此<hi rend="small">ノ</hi>中<hi rend="small">ニ</hi>有<hi rend="small">テ㆓</hi>蘊奧<hi rend="small">㆒</hi>而義存<hi rend="small">ス</hi>焉張氏不</ab>
-<ab xml:id="c028R09" type="column" n="R09"><hi rend="small">㆑</hi>考<hi rend="small">ヘ㆓</hi>索<hi rend="small">メ</hi>之<hi rend="small">ヲ㆒</hi>故<hi rend="small">ニ</hi>所<hi rend="small">ノ㆑</hi>爲<hi rend="small">ス</hi>之法象成<hi rend="small">ル㆓</hi>四寸三面<hi rend="small">ノ</hi>之象<hi rend="small">ト㆒</hi>故<hi rend="small">ニ</hi>背<hi rend="small">ノ</hi></ab>
+<ab xml:id="c028R09" type="column" n="R09"><hi rend="small">㆑</hi>考<hi rend="small">ヘ㆓</hi>索<hi rend="small">メ</hi>之<hi rend="small">ヲ㆒</hi>故<hi rend="small">ニ</hi>所<hi rend="small">ノ㆑</hi>爲<hi rend="small">ハ</hi>之法象成<hi rend="small">ル㆓</hi>四寸三面<hi rend="small">ノ</hi>之象<hi rend="small">ト㆒</hi>故<hi rend="small">ニ</hi>背<hi rend="small">ノ</hi></ab>
 <ab xml:id="c028R10" type="column" n="R10">之兪穴兩穴相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト</hi>爲<hi rend="small">ナル㆓</hi>四寸<hi rend="small">ト㆒</hi>也齊<hi rend="small">フシ㆓</hi>之<hi rend="small">ヲ</hi>於大推<hi rend="small">ニ㆒</hi>自<hi rend="small">㆓</hi>肺</ab>
-<ab xml:id="c028L01" type="column" n="L01">兪<hi rend="small">㆒</hi>至<hi rend="small">テ㆓</hi>脾兪<hi rend="small">ニ㆒</hi>下寸<hi rend="small">ハ</hi>四度<hi rend="small">ヲ㆒</hi>則當<hi rend="small">テ㆓</hi>于十三四推<hi rend="small">ニ㆒</hi>而各々不<hi rend="small">㆓</hi>當</ab>
+<ab xml:id="c028L01" type="column" n="L01">兪<hi rend="small">㆒</hi>至<hi rend="small">テ㆓</hi>脾兪<hi rend="small">ニ㆒</hi>下<hi rend="small"><unclear>ス</unclear>ハ㆓</hi>四度<hi rend="small">ヲ㆒</hi>則當<hi rend="small">テ㆓</hi>于十三四推<hi rend="small">ニ㆒</hi>而各々不<hi rend="small">㆑</hi>當<hi rend="small"><unclear>ラ</unclear>㆓</hi></ab>
 <ab xml:id="c028L02" type="column" n="L02">于本位<hi rend="small">ニ㆒</hi>豈<hi rend="small">ニ</hi>是<hi rend="small">レ</hi>不<hi rend="small">ンヤ㆑</hi>爲<hi rend="small">㆑</hi>誤<hi rend="small">ト</hi>乎學者以<hi rend="small">テ㆓</hi>張氏所<hi rend="small">ノ㆑</hi>爲<hi rend="small">ル</hi>法象<hi rend="small">ヲ㆒</hi></ab>
 <ab xml:id="c028L03" type="column" n="L03">量<hi rend="small">テ㆓</hi>背<hi rend="small">ノ</hi>之兪穴<hi rend="small">ヲ㆒</hi>試<hi rend="small">ミニ</hi>可<hi rend="small">シ㆑</hi>知<hi rend="small">ル</hi>焉</ab>
-<ab xml:id="c028L04" type="column" n="L04">○十四或<hi rend="small">ノ</hi>曰<hi rend="small">ク</hi>居<hi rend="small">テ㆓</hi>古人<hi rend="small">ノ</hi>之位<hi rend="small">ニ㆒</hi>做<hi rend="small">ス㆓</hi>古人<hi rend="small">ノ</hi>之事<hi rend="small">ヲ㆒</hi>難<hi rend="small">シ</hi>矣後人議<hi rend="small">スルコト㆓</hi>前</ab>
+<ab xml:id="c028L04" type="column" n="L04">○十四或<hi rend="small">ノ</hi>曰<hi rend="small">ク</hi>居<hi rend="small">テ㆓</hi>古人<hi rend="small">ノ</hi>之位<hi rend="small">ニ㆒</hi>做<hi rend="small">スコト㆓</hi>古人<hi rend="small">ノ</hi>之事<hi rend="small">ヲ㆒</hi>難<hi rend="small">シ</hi>矣後人議<hi rend="small">スルコト㆓</hi>前</ab>
 <ab xml:id="c028L05" type="column" n="L05">人<hi rend="small">ヲ㆒</hi>易<hi rend="small">シト</hi>焉吾子以<hi rend="small">テ㆓</hi>張氏<hi rend="small">カ</hi>之說<hi rend="small">ニ</hi>數々爲<hi rend="small">ル㆑</hi>誤<hi rend="small">リト㆒</hi>者<hi rend="small">ノ</hi>恐<hi rend="small">クハ</hi>不可也</ab>
-<ab xml:id="c028L06" type="column" n="L06">張氏<hi rend="small">ハ</hi>爲<hi rend="small">リ㆓</hi>天下<hi rend="small">ノ</hi>顯名<hi rend="small">㆒</hi>豈<hi rend="small">ニ</hi>得<hi rend="small">テ</hi>爲<hi rend="small">㆑</hi>議<hi rend="small">スルコト㆑</hi>之<hi rend="small">ヲ</hi>乎<hi rend="small">ヤ</hi>予應<hi rend="small">テ㆑</hi>之<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>凡<hi rend="small">ソ</hi></ab>
+<ab xml:id="c028L06" type="column" n="L06">張氏<hi rend="small">ハ</hi>爲<hi rend="small">リ㆓</hi>天下<hi rend="small">ノ</hi>顯名<hi rend="small">㆒</hi>豈<hi rend="small">ニ</hi>得<hi rend="small">テ</hi>爲<hi rend="small"><unclear>シ</unclear>㆑</hi>議<hi rend="small"><unclear>ウ</unclear>㆑</hi>之<hi rend="small">ヲ</hi>乎<hi rend="small">ヤ</hi>予應<hi rend="small">テ㆑</hi>之<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>凡<hi rend="small">ソ</hi></ab>
 <ab xml:id="c028L07" type="column" n="L07">是<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>是<hi rend="small">ト</hi>非<hi rend="small">ヲ</hi>爲<hi rend="small">ルハ㆑</hi>非<hi rend="small">ト</hi>天下<hi rend="small">ノ</hi>之通論也張氏<hi rend="small">ノ</hi>之功固<hi rend="small">ヨリ</hi>不</ab>
 <ab xml:id="c028L08" type="column" n="L08"><hi rend="small">㆑</hi>可<hi rend="small">ラ㆑</hi>奪<hi rend="small">フ</hi>焉然<hi rend="small">ニ</hi>其<hi rend="small">ノ</hi>間<hi rend="small">ニ</hi>有<hi rend="small">リ㆓</hi>不<hi rend="small">ル㆑</hi>合<hi rend="small">ハ㆑</hi>經旨<hi rend="small">ニ</hi>者<hi rend="small">ノ㆒</hi>故<hi rend="small">ニ</hi>予辨論<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>舉<hi rend="small">テ</hi></ab>
-<ab xml:id="c028L09" type="column" n="L09"><hi rend="small">㆑</hi>一<hi rend="small">ヲ</hi>廢<hi rend="small">スルハ㆑</hi>百<hi rend="small">ヲ</hi>古人所<hi rend="small">ロ㆑</hi>惡<hi rend="small">ム</hi>何<hi rend="small">ソ</hi>妄意<hi rend="small">ニ</hi>誹議<hi rend="small">センヤ</hi>乎</ab>
-<ab xml:id="c028L10" type="column" n="L10">○或問吾子數々謂<hi rend="small">フ㆘</hi>背兪之寸方古人不<hi rend="small">ト㆑</hi>云<hi rend="small">ハ㆓</hi>適當<hi rend="small">ヲ㆒</hi>故<hi rend="small">ニ</hi></ab>
+<ab xml:id="c028L09" type="column" n="L09"><hi rend="small">㆑</hi>一<hi rend="small">ヲ</hi>廢<hi rend="small">スルハ㆑</hi>百<hi rend="small">ヲ</hi>古人<hi rend="small">ノ</hi>所<hi rend="small">ロ㆑</hi>惡<hi rend="small">ム</hi>何<hi rend="small">ソ</hi>妄意<hi rend="small">ニ</hi>誹議<hi rend="small">センヤ</hi>乎</ab>
+<ab xml:id="c028L10" type="column" n="L10">○或問吾子數々謂<hi rend="small">フ㆘</hi>背兪<hi rend="small">ノ</hi>之寸方古人不<hi rend="small">ト㆖㆑</hi>云<hi rend="small">ハ㆓</hi>適當<hi rend="small">ヲ㆒</hi>故<hi rend="small">ニ</hi></ab>
 <pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/28"/>
-<ab xml:id="c029R01" type="column" n="R01">紛紜<hi rend="small">ノ</hi>之說起<hi rend="small">レ</hi>焉吾子獨<hi rend="small">リ</hi>得<hi rend="small">テ㆓</hi>經旨<hi rend="small">ヲ㆒</hi>而知<hi rend="small">ル㆓</hi>其<hi rend="small">ノ</hi>適當<hi rend="small">ヲ㆒</hi>歟</ab>
-<ab xml:id="c029R02" type="column" n="R02">願<hi rend="small">ハクハ</hi>聞<hi rend="small">ン㆓</hi>其<hi rend="small">ノ</hi>說<hi rend="small">ヲ㆒</hi>焉予應<hi rend="small">テ㆑</hi>之<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>按<hi rend="small">ルニ</hi>皇甫氏王氏滑氏高</ab>
+<ab xml:id="c029R01" type="column" n="R01">紛紜<hi rend="small">ノ</hi>之說起<hi rend="small">レ</hi>焉吾子獨得<hi rend="small">テ㆓</hi>經旨<hi rend="small">ヲ㆒</hi>而知<hi rend="small">ル㆓</hi>其<hi rend="small">ノ</hi>適當<hi rend="small">ヲ㆒</hi>歟</ab>
+<ab xml:id="c029R02" type="column" n="R02">願<hi rend="small">クハ</hi>聞<hi rend="small">㆓</hi>其<hi rend="small">ノ</hi>說<hi rend="small">ヲ㆒</hi>焉予應<hi rend="small">テ㆑</hi>之<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>按<hi rend="small">ルニ</hi>皇甫氏王氏滑氏高</ab>
 <ab xml:id="c029R03" type="column" n="R03">武氏李氏馬氏皆曰<hi rend="small">ク</hi>相<hi rend="small">ヒ</hi>去<hi rend="small">ルコト㆓</hi>脊中<hi rend="small">ヲ㆒</hi>爲<hi rend="small">㆓</hi>一寸五分<hi rend="small">ト㆒</hi>矣</ab>
 <ab xml:id="c029R04" type="column" n="R04">夫<hi rend="small">レ</hi>惟<hi rend="small">ルニ</hi>背<hi rend="small">ノ</hi>之兪穴<hi rend="small">ハ</hi>也者醫<hi rend="small">ノ</hi>之先務也知<hi rend="small">テ㆓</hi>其<hi rend="small">ノ</hi>正路<hi rend="small">ヲ㆒</hi>而</ab>
-<ab xml:id="c029R05" type="column" n="R05">不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>不<hi rend="small">ルヘカラ㆑</hi>識<hi rend="small">ラ㆓</hi>其<hi rend="small">ノ</hi>所<hi rend="small">ヲ㆒</hi>在<hi rend="small">ル</hi>故<hi rend="small">ニ</hi>學者進<hi rend="small">ム㆑</hi>步<hi rend="small">ヲ</hi>一<hi rend="small">ヒ</hi>差<hi rend="small">ヘハ</hi>秦胡遂隔</ab>
-<ab xml:id="c029R06" type="column" n="R06">絶<hi rend="small">ス</hi>予是以<hi rend="small">テ</hi>辨明<hi rend="small">スルコト㆑</hi>之<hi rend="small">ヲ</hi>爾<hi rend="small">リ</hi></ab>
-<ab xml:id="c029R07" type="column" n="R07">○十五血氣形志篇讀<hi rend="small">ム㆓</hi>草度<hi rend="small">ノ</hi>之法<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>去<hi rend="small">ルノ㆑</hi>半<hi rend="small">ハヲ</hi>之下<hi rend="small">タニ</hi>加<hi rend="small">テ㆓</hi>于使<hi rend="small">ム㆓</hi></ab>
-<ab xml:id="c029R08" type="column" n="R08">之<hi rend="small">ヲシテ</hi>作<hi rend="small">サ㆑</hi>四方<hi rend="small">ト㆒</hi>此<hi rend="small">ノ</hi>五字<hi rend="small">ヲ㆖</hi>而可<hi rend="small">シ㆑</hi>視<hi rend="small">ル</hi>便<hi rend="small">チ</hi>可<hi rend="small">㆑</hi>知<hi rend="small">ル㆓</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">スル</hi>之義<hi rend="small">ヲ㆒</hi>也</ab>
-<ab xml:id="c029R09" type="column" n="R09">柱字<hi rend="small">ノ</hi>直腫與切<hi rend="small">シ</hi>音主掌也邪柱也蓋<hi rend="small">シ</hi>兩<hi rend="small">ノ</hi>邪柱</ab>
-<ab xml:id="c029R10" type="column" n="R10">相<hi rend="small">ヒ</hi>對<hi rend="small">スル</hi>時<hi rend="small">ハ</hi>則上<hi rend="small">ミ</hi>尖<hi rend="small">リ</hi>下<hi rend="small">モ</hi>廣<hi rend="small">シ</hi>如<hi rend="small">ク㆓</hi>鱗形<hi rend="small">ノ㆒</hi>似<hi rend="small">タリ㆓</hi>琴柱<hi rend="small">ニ㆒</hi>故<hi rend="small">ニ</hi>謂<hi rend="small">フ㆓</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">スト㆒</hi>也</ab>
-<ab xml:id="c029L01" type="column" n="L01">有<hi rend="small">テ㆓</hi>四方<hi rend="small">ノ</hi>之物<hi rend="small">ノ㆒</hi>而斜<hi rend="small">メニ</hi>隅<hi rend="small">ト</hi>與<hi rend="small">㆑</hi>隅等<hi rend="small">シク</hi>相<hi rend="small">ヒ</hi>合<hi rend="small">セテ</hi>作<hi rend="small">ル㆓</hi>三角之象<hi rend="small">ト</hi></ab>
+<ab xml:id="c029R05" type="column" n="R05">不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>不<hi rend="small"><unclear>シハル</unclear>㆑</hi>識<hi rend="small">ラ㆓</hi>其<hi rend="small">ノ</hi>所<hi rend="small">ヲ㆒㆑</hi>在<hi rend="small">ル</hi>故<hi rend="small">ニ</hi>學者進<hi rend="small"><unclear>リ</unclear>㆑</hi>步<hi rend="small">ヲ</hi>一<hi rend="small">ヒ</hi>差<hi rend="small">ヘハ</hi>秦胡遂隔</ab>
+<ab xml:id="c029R06" type="column" n="R06">絶<hi rend="small">ス</hi>予是以<hi rend="small">テ</hi>辨<hi rend="small">㆓</hi>明<hi rend="small">スルコト㆑</hi>之<hi rend="small">ヲ</hi>爾<hi rend="small">リ</hi></ab>
+<ab xml:id="c029R07" type="column" n="R07">○十五血氣形志篇讀<hi rend="small">ム㆓</hi>草度<hi rend="small">ノ</hi>之法<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>去<hi rend="small">ルノ㆑</hi>半<hi rend="small">ハヲ</hi>之下<hi rend="small">タニ</hi>加<hi rend="small">テ㆘</hi>于使<hi rend="small">ム㆓</hi></ab>
+<ab xml:id="c029R08" type="column" n="R08">之<hi rend="small">ヲ<unclear>メ</unclear></hi>作<hi rend="small">サ㆓</hi>四方<hi rend="small">ト㆒</hi>此<hi rend="small">ノ</hi>五字<hi rend="small">ヲ㆖</hi>而可<hi rend="small">シ㆑</hi>視<hi rend="small">ル</hi>便<hi rend="small">チ</hi>可<hi rend="small">㆑</hi>知<hi rend="small">ル㆓</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">スル</hi>之義<hi rend="small">ヲ㆒</hi>也</ab>
+<ab xml:id="c029R09" type="column" n="R09">柱字彙<hi rend="small">ニ</hi>腫與<hi rend="small">ノ</hi>切<hi rend="small">シ</hi>音<hi rend="small">ヘ</hi>主牚也牚<hi rend="small">ハ</hi>邪柱也蓋<hi rend="small">シ</hi>兩<hi rend="small">ノ</hi>邪柱</ab>
+<ab xml:id="c029R10" type="column" n="R10">相<hi rend="small">ヒ</hi>對<hi rend="small">スル寸ハ</hi>則上<hi rend="small">ミ</hi>尖<hi rend="small">リ</hi>下<hi rend="small">モ</hi>廣<hi rend="small">シ</hi>如<hi rend="small">リ㆓</hi>鱗形<hi rend="small">ノ㆒</hi>似<hi rend="small">タリ㆓</hi>琴柱<hi rend="small">ニ㆒</hi>故<hi rend="small">ニ</hi>謂<hi rend="small">フ㆓</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">スト㆒</hi>也</ab>
+<ab xml:id="c029L01" type="column" n="L01">有<hi rend="small">テ㆓</hi>四方<hi rend="small">ノ</hi>之物<hi rend="small">ノ㆒</hi>而斜<hi rend="small">メニ</hi>隅<hi rend="small">ト</hi>與<hi rend="small">㆑</hi>隅等<hi rend="small">シク</hi>相<hi rend="small">ヒ</hi>合<hi rend="small">セテ</hi>作<hi rend="small">ル㆓</hi>三角之象<hi rend="small">ト㆒</hi></ab>
 <ab xml:id="c029L02" type="column" n="L02">是<hi rend="small">ヲ</hi>謂<hi rend="small">フ㆓</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">スト㆒</hi>也經<hi rend="small">ニ</hi>先<hi rend="small">ツ</hi>度<hi rend="small">リ㆓</hi>其<hi rend="small">ノ</hi>兩乳<hi rend="small">ノ</hi>間<hi rend="small">ヲ㆒</hi>中<hi rend="small">ニ</hi>折<hi rend="small">リ㆑</hi>之<hi rend="small">ヲ</hi>更<hi rend="small">ラニ</hi>以<hi rend="small">テ㆓</hi>他<hi rend="small">ノ</hi></ab>
-<ab xml:id="c029L03" type="column" n="L03">草<hi rend="small">ヲ㆒</hi>度<hi rend="small">リ</hi>去<hi rend="small">リ㆑</hi>半<hi rend="small">ヲ</hi>使<hi rend="small">メ㆓</hi>之<hi rend="small">ヲ</hi>作<hi rend="small">サ㆑</hi>四方<hi rend="small">ト㆒</hi>已<hi rend="small">ハリ</hi>即<hi rend="small">チ</hi>以<hi rend="small">テ㆓</hi>兩隅<hi rend="small">ヲ㆒</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">スル</hi>也經</ab>
-<ab xml:id="c029L04" type="column" n="L04">文雖<hi rend="small">ト㆘</hi>無<hi rend="small">シ㆓</hi>于使<hi rend="small">ム㆓</hi>之<hi rend="small">ヲシテ</hi>作<hi rend="small">サ㆑</hi>四方<hi rend="small">ト㆒</hi>之五字<hi rend="small">㆖</hi>其<hi rend="small">ノ</hi>意含蓄<hi rend="small">セリ㆓</hi>于去<hi rend="small">リ</hi></ab>
+<ab xml:id="c029L03" type="column" n="L03">草<hi rend="small">ヲ㆒</hi>度<hi rend="small">リ</hi>去<hi rend="small">リ㆑</hi>半<hi rend="small">ハヲ</hi>使<hi rend="small">メ㆔</hi>之<hi rend="small">ヲ<unclear>メ</unclear></hi>作<hi rend="small">サ㆓</hi>四方<hi rend="small">ト㆒</hi>已<hi rend="small">ハリ</hi>即<hi rend="small">チ</hi>以<hi rend="small">テ㆓</hi>兩隅<hi rend="small">ヲ㆒</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">スル</hi>也經</ab>
+<ab xml:id="c029L04" type="column" n="L04">文雖<hi rend="small">㆑</hi>無<hi rend="small">シト㆘</hi>于使<hi rend="small">ムノ㆔</hi>之<hi rend="small">ヲ<unclear>メ</unclear></hi>作<hi rend="small">サ㆓</hi>四方<hi rend="small">ト㆒</hi>之五字<hi rend="small">㆖</hi>其<hi rend="small">ノ</hi>意含<hi rend="small">㆓</hi>蓄<hi rend="small">セリ</hi>于去<hi rend="small">リ</hi></ab>
 <ab xml:id="c029L05" type="column" n="L05"><hi rend="small">㆑</hi>半<hi rend="small">ハヲ</hi>已<hi rend="small">ハリノ</hi>之中<hi rend="small">ニ㆒</hi>矣是<hi rend="small">レ</hi>聖經<hi rend="small">ノ</hi>之蘊奧也未<hi rend="small">タ㆑</hi>有<hi rend="small">ラ㆓</hi>四方<hi rend="small">ノ</hi>之物<hi rend="small">ノ㆒</hi></ab>
-<ab xml:id="c029L06" type="column" n="L06">而何<hi rend="small">ヲ</hi>合<hi rend="small">セテ</hi>而得<hi rend="small">ンヤ㆓</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">スルコトヲ㆒</hi>歟不<hi rend="small">レハ㆑</hi>然<hi rend="small">ラ</hi>則經文何<hi rend="small">ヲ</hi>指<hi rend="small">シテ</hi>謂<hi rend="small">ヒ㆑</hi>已<hi rend="small">ハリ</hi>何<hi rend="small">ヲ</hi></ab>
-<ab xml:id="c029L07" type="column" n="L07">以<hi rend="small">テ</hi>謂<hi rend="small">ト㆓</hi>兩隅<hi rend="small">ト㆒</hi>何<hi rend="small">ヲ</hi>合<hi rend="small">テ</hi>謂<hi rend="small">ンヤ㆓</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">スト㆒</hi>乎哉學者其<hi rend="small">レ</hi>察<hi rend="small">セヨ㆑</hi>諸<hi rend="small">ヲ</hi>仆惟<hi rend="small">ルニ</hi></ab>
-<ab xml:id="c029L08" type="column" n="L08">雖<hi rend="small">モ㆑</hi>恐<hi rend="small">ル㆓</hi>憚<hi rend="small">リヲ</hi>於聖典<hi rend="small">ニ㆒</hi>私<hi rend="small">カニ</hi>加<hi rend="small">ヘテ㆘</hi>使<hi rend="small">ム㆓</hi>之<hi rend="small">ヲシテ</hi>作<hi rend="small">サ㆑</hi>四方<hi rend="small">ト㆒</hi>之五字<hi rend="small">ヲ</hi>於經</ab>
-<ab xml:id="c029L09" type="column" n="L09">文<hi rend="small">ニ㆖</hi>而便<hi rend="small">ス㆓</hi>于初學<hi rend="small">ニ㆒</hi>不<hi rend="small">㆓</hi>敢<hi rend="small">テ</hi>爲<hi rend="small">ニモ㆓</hi>達人<hi rend="small">ノ㆒</hi>也</ab>
+<ab xml:id="c029L06" type="column" n="L06">而何<hi rend="small">ヲ</hi>合<hi rend="small">セテ</hi>而得<hi rend="small">ンヤ㆓</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">スルコトヲ㆒</hi>歟不<hi rend="small"><unclear>ス</unclear>ハ㆑</hi>然<hi rend="small">ラ</hi>則經文何<hi rend="small">ヲ</hi>指<hi rend="small">シテ</hi>謂<hi rend="small">ヒ㆑</hi>已<hi rend="small">ハリ</hi>何<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c029L07" type="column" n="L07">以<hi rend="small">テ</hi>謂<hi rend="small">ヒ㆓</hi>兩隅<hi rend="small">ト㆒</hi>何<hi rend="small">ヲ</hi>合<hi rend="small">テ</hi>謂<hi rend="small">ンヤ㆓</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">スト㆒</hi>乎哉學者其<hi rend="small">レ</hi>察<hi rend="small">セヨ㆑</hi>諸<hi rend="small">ヲ</hi>伏<hi rend="small">メ</hi>惟<hi rend="small">ルニ</hi></ab>
+<ab xml:id="c029L08" type="column" n="L08">雖<hi rend="small">㆑</hi>恐<hi rend="small">ルト㆑</hi>憚<hi rend="small">リヲ㆓</hi>於聖典<hi rend="small">ニ㆒</hi>私<hi rend="small">カニ</hi>加<hi rend="small">ヘテ㆘</hi>使<hi rend="small">ムノ㆔</hi>之<hi rend="small">ヲ<unclear>メ</unclear></hi>作<hi rend="small">サ㆓</hi>四方<hi rend="small">ト㆒</hi>之五字<hi rend="small">ヲ</hi>於經</ab>
+<ab xml:id="c029L09" type="column" n="L09">文<hi rend="small">ニ㆖</hi>而便<hi rend="small">ス㆓</hi>于初學<hi rend="small">ニ㆒</hi>不<hi rend="small">㆔</hi>敢<hi rend="small">テ</hi>爲<hi rend="small">ニモ㆓</hi>達人<hi rend="small">ノ㆒</hi>也</ab>
 <pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/29"/>
 <ab xml:id="c030R01" type="column" n="R01">○十六草度之方象國字解</ab>
-<ab xml:id="c030R02" type="column" n="R02">愚按スルニ草度ノ法諸家紛紜ノ說多クシテ初學ヲ迷ハ</ab>
-<ab xml:id="c030R03" type="column" n="R03">シム唐ノ啓<hi rend="small">ケイ</hi>玄子王冰<hi rend="small">ギヤウ</hi>ヒトリ草度ノ法經旨ヲ得タリ</ab>
+<ab xml:id="c030R02" type="column" n="R02">愚按スルニ草度ノ法諸家紛紜ノ說多ク〆初學ヲ迷ハ</ab>
+<ab xml:id="c030R03" type="column" n="R03">シム唐ノ啓<hi rend="small">ケイ</hi>玄子王氷<hi rend="small">ギヤウ</hi>ヒトリ草度ノ法經旨ヲ得タリ</ab>
 <ab xml:id="c030R04" type="column" n="R04">以テ據トスヘシ然レ𪜈其註文簡約ニ〆初學曉シカタ</ab>
-<ab xml:id="c030R05" type="column" n="R05">シ明<hi rend="small">ミン</hi>ノ玄臺子馬蒔<hi rend="small">バジ</hi><hi rend="small">ナウ</hi>化<hi rend="small">クワ</hi>ガ註證發微ニ草度ノ法解アリ</ab>
-<ab xml:id="c030R06" type="column" n="R06">其註文紛紜トハ正シカラズ惟ソノ云トコロ其ノ兩隅當<hi rend="small">ニシテ</hi>以<hi rend="small">テ㆓</hi></ab>
-<ab xml:id="c030R07" type="column" n="R07">三寸<hi rend="small">ヲ㆒</hi>為<hi rend="small">㆑</hi>闊<hi rend="small">ト</hi>則<hi rend="small">ハ</hi>各兪正合<hi rend="small">フ</hi>去<hi rend="small">ルコト㆑</hi>脊<hi rend="small">ヲ</hi>一寸五分ノ之處ト云フモノ</ab>
+<ab xml:id="c030R05" type="column" n="R05">シ明<hi rend="small">ミン</hi>ノ玄臺子馬<hi rend="small">バ</hi><unclear>註</unclear><hi rend="small">チウ</hi>化<hi rend="small">クハ</hi>ガ註證發微ニ草度ノ法解アリ</ab>
+<ab xml:id="c030R06" type="column" n="R06">其註文紛紜トノ正シカラズ惟ソノ云トコロ其ノ兩隅當<hi rend="small">ニシ㆘</hi>以<hi rend="small">テ㆒</hi></ab>
+<ab xml:id="c030R07" type="column" n="R07">三寸<hi rend="small">ヲ㆒</hi>爲<hi rend="small">㆖㆑</hi>闊<hi rend="small">ト</hi>則<hi rend="small">ハ</hi>各兪正合<hi rend="small">フ</hi>去<hi rend="small">ルコト㆑</hi>脊<hi rend="small">ヲ</hi>一寸五分ノ之度ト云フモノ</ab>
 <ab xml:id="c030R08" type="column" n="R08">背兪篇トアリ其他ノ文言通シ難シ同世張介賓類</ab>
-<ab xml:id="c030R09" type="column" n="R09">經ノ大事ヲ成セリ然メ草度ノ法解アレ𪜈其法<hi rend="small">キム</hi>象ヲ</ab>
+<ab xml:id="c030R09" type="column" n="R09">經ノ大事ヲ成セリ然メ草度ノ法解アレ𪜈其法象ヲ</ab>
 <ab xml:id="c030R10" type="column" n="R10">錯リ背兪ノ寸法ヲ誤マル百有餘年誤リヲ世ニ傳ルト</ab>
-<ab xml:id="c030L01" type="column" n="L01">イヘ𪜈敢テ其非ヲ正ス者有ルコヲ聞カズ嘆スヘキカナ今</ab>
+<ab xml:id="c030L01" type="column" n="L01">イヘ𪜈敢テ其非ヲ正ス者有ルコヲ聞カズ嘆スベキカナ今</ab>
 <ab xml:id="c030L02" type="column" n="L02">予獨リ其非ヲ正サント欲ス故ニ初學童蒙ノタメニ和語</ab>
 <ab xml:id="c030L03" type="column" n="L03">ヲ以テ草度ノ法ヲ圖解スルコト左ノ如シ</ab>
-<ab xml:id="c030L04" type="column" n="L04">血氣形志篇<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>欲<hi rend="small">セハ㆑</hi>知<hi rend="small">コト㆓</hi>背兪<hi rend="small">ヲ㆒</hi>先<hi rend="small">ツ</hi>度<hi rend="small">リ㆓</hi>其<hi rend="small">ノ</hi>兩乳<hi rend="small">ノ</hi>間<hi rend="small">ヲ㆒</hi>中<hi rend="small">ニ</hi>折<hi rend="small">リ㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c030L04" type="column" n="L04">血氣形志篇<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>欲<hi rend="small">セハ㆑</hi>知<hi rend="small"><unclear>ラント</unclear>㆓</hi>背兪<hi rend="small">ヲ㆒</hi>先<hi rend="small">ツ</hi>度<hi rend="small">リ㆓</hi>其<hi rend="small">ノ</hi>兩乳<hi rend="small">ノ</hi>間<hi rend="small">ヲ㆒</hi>中<hi rend="small">ニ</hi>折<hi rend="small">リ㆑</hi>之<hi rend="small">ヲ</hi></ab>
 <ab xml:id="c030L05" type="column" n="L05">更<hi rend="small">ラニ</hi>以<hi rend="small">テ㆓</hi>他<hi rend="small">ノ</hi>草<hi rend="small">ヲ㆒</hi>度<hi rend="small">カリ</hi>去<hi rend="small">リ㆑</hi>半<hi rend="small">ハヲ</hi>已<hi rend="small">ハリ</hi>即<hi rend="small">チ</hi>以<hi rend="small">テ㆓</hi>兩隅<hi rend="small">ヲ㆒</hi>相<hi rend="small">ヒ</hi>柱<hi rend="small">ス</hi>也　云云</ab>
 <ab xml:id="c030L06" type="column" n="L06">先<hi rend="small">ツ</hi>度<hi rend="small">ル㆓</hi>其<hi rend="small">ノ</hi>兩乳<hi rend="small">ノ</hi>間<hi rend="small">ヲ㆒</hi>トハ度ハ量ナリ古ハ細長草ヲ以テ</ab>
 <ab xml:id="c030L07" type="column" n="L07">量リシナリ今ハ細長キ紙ヲ用ユ便利ナル故ナレバナリ紙ヲ</ab>
 <ab xml:id="c030L08" type="column" n="L08">細ク截ツテ先ヅ兩乳ノアイダヲ量ル是ヲ八寸トス</ab>
 <ab xml:id="c030L09" type="column" n="L09">中<hi rend="small">ニ</hi>折<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>トハ右ノ乳ノ間ヲ量リシ八寸ノ紙ヲ真ン中カヨ</ab>
-<ab xml:id="c030L10" type="column" n="L10">リ二ツニ折レバカタヘ四寸トナル也</ab>
+<ab xml:id="c030L10" type="column" n="L10">リ二ツニ折レバカタ<unclear>〱</unclear>四寸トナル也</ab>
 <pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/30"/>
 <ab xml:id="c031R01" type="figure-group" n="R01">中折之</ab>
 <ab xml:id="c031R02" type="figure-group" n="R02">偏四寸</ab>
@@ -1089,23 +1089,23 @@
 <ab xml:id="c031R05" type="figure-group" n="R05">カタ四寸ヅヽニナルナリ圖上</ab>
 <ab xml:id="c031R06" type="figure-group" n="R06">ノコトシ</ab>
 <ab xml:id="c031R07" type="figure-group" n="R07">更<hi rend="small">ラニ</hi>以<hi rend="small">テ㆓</hi>他<hi rend="small">ノ</hi>草<hi rend="small">ヲ㆒</hi>度<hi rend="small">カル</hi>トハ更ハ改ナリ他ハ別ナリ改メテ別ニ外ノ</ab>
-<ab xml:id="c031R08" type="figure-group" n="R08">細キ紙ヲ以テ前ノ中ニ折ル四寸ノ紙ニクラヘ是ヲモ又</ab>
+<ab xml:id="c031R08" type="figure-group" n="R08">細キ紙ヲ以テ前ノ中ニ折ル四寸ノ紙ニクラベ是ヲモ又</ab>
 <ab xml:id="c031R09" type="figure-group" n="R09">四寸トス圖左リノ如シ</ab>
 <ab xml:id="c031R10" type="figure-group" n="R10">長四寸</ab>
 <ab xml:id="c031R11" type="figure-group" n="R11">更ラニ別ノ紙ヲ以テ前ノカタノ四</ab>
-<ab xml:id="c031R12" type="figure-group" n="R12">寸ニクラヘハカリ取ルナリ</ab>
+<ab xml:id="c031R12" type="figure-group" n="R12">寸ニクラベハカリ取ルナリ</ab>
 <ab xml:id="c031R13" type="figure-group" n="R13">去<hi rend="small">リ㆑</hi>半<hi rend="small">バヲ</hi>已<hi rend="small">ハル</hi>トハ右ノ四寸ノ紙ヲ又マン中ヨリ二ツニヲル也二</ab>
-<ab xml:id="c031L01" type="figure-group" n="L01">ツニ折レバ二寸トナルカタヘ捨テ二寸ヲトル故ニ半バヲ</ab>
+<ab xml:id="c031L01" type="figure-group" n="L01">ツニ折レバ二寸トナルカタ<unclear>〱</unclear>捨テ二寸ヲトル故ニ半バヲ</ab>
 <ab xml:id="c031L02" type="figure-group" n="L02">去ルト云</ab>
 <ab xml:id="c031L03" type="figure-group" n="L03">二寸去リステ</ab>
 <ab xml:id="c031L04" type="figure-group" n="L04">二寸ヲトル</ab>
 <ab xml:id="c031L05" type="figure-group" n="L05">二寸</ab>
 <ab xml:id="c031L06" type="figure-group" n="L06">上ミ二寸ヲ切リステ下モ二寸ヲ用ユ</ab>
 <ab xml:id="c031L07" type="figure-group" n="L07">此ノ二寸ノ紙ヲ以テ法トシ紙ヲ四角ニ切テ</ab>
-<ab xml:id="c031L08" type="figure-group" n="L08">二寸四方トナス是ヲスヂカヒニ折リ角ト角トカサネ</ab>
+<ab xml:id="c031L08" type="figure-group" n="L08">二寸四方トナス是ヲスヂカヒニ折リ角ト角トカサ<unclear>子</unclear></ab>
 <ab xml:id="c031L09" type="figure-group" n="L09">合セテ三角ウロコノ象トナスナリ即チ以<hi rend="small">テ㆓</hi>兩隅相<hi rend="small">ヒ</hi>柱<hi rend="small">スル</hi></ab>
 <ab xml:id="c031L10" type="figure-group" n="L10">也トハ是ヲ云フナリ隅ハ角ナリ四角ノ紙ヲ角ト角ト</ab>
-<ab xml:id="c031L11" type="figure-group" n="L11">ヲアハスレハ三角トナル此ノ三角トナリタル形ヲ指スト</ab>
+<ab xml:id="c031L11" type="figure-group" n="L11">ヲアハスレハ三角トナル此ノ三角トナリタル形ヲ<unclear>指</unclear>スト</ab>
 <ab xml:id="c031L12" type="figure-group" n="L12">云フナリ圖左ノ如シ</ab>
 <pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/31"/>
 <ab xml:id="c032R01" type="figure-group" n="R01">二寸</ab>
@@ -1127,121 +1127,121 @@
 <ab xml:id="c032R17" type="figure-group" n="R17">イニ折リタル如此三角ニ成リ鱗形ノ如</ab>
 <ab xml:id="c032L01" type="figure-group" n="L01">ク琴柱ニ似タリ經文ノ柱ノ字ハ是ノ義ナリ</ab>
 <ab xml:id="c032L02" type="figure-group" n="L02">乃<hi rend="small">チ</hi>舉<hi rend="small">テ</hi>以<hi rend="small">テ</hi>度<hi rend="small">ル㆓</hi>其<hi rend="small">ノ</hi>背<hi rend="small">ヲ㆒</hi>令<hi rend="small">メ㆓</hi>其<hi rend="small">ノ</hi>一隅<hi rend="small">ヲシテ</hi>居<hi rend="small">ラ㆑</hi>上<hi rend="small">ニ</hi>齊<hi rend="small">フシ㆓</hi>脊<hi rend="small">ノ</hi>大推<hi rend="small">ニ㆒</hi>兩隅在<hi rend="small">リ</hi></ab>
-<ab xml:id="c032L03" type="figure-group" n="L03"><hi rend="small">㆑</hi>下<hi rend="small">ニ㆒</hi>當<hi rend="small">ル㆓</hi>其<hi rend="small">ノ</hi>下隅<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>肺<hi rend="small">ノ</hi>之兪也　云云</ab>
+<ab xml:id="c032L03" type="figure-group" n="L03"><hi rend="small">㆑</hi>下<hi rend="small">ニ㆓</hi>當<hi rend="small">ル㆓</hi>其<hi rend="small">ノ</hi>下隅<hi rend="small">ニ㆒</hi>者<hi rend="small">ノ</hi>肺<hi rend="small">ノ</hi>之兪也　云云</ab>
 <ab xml:id="c032L04" type="figure-group" n="L04">右ノ三隅ノ象ヲアケテ以テ背ヲハカル上ミノ尖リヲ大推ニア</ab>
 <ab xml:id="c032L05" type="figure-group" n="L05">テ下モ兩傍ノトカリ便チ背ノ二行ニアタルナリ圖ノ如シ</ab>
 <ab xml:id="c032L06" type="figure-group" n="L06">大推</ab>
 <ab xml:id="c032L07" type="figure-group" n="L07">下兩隅ノ端シニ點ス兩兪</ab>
 <ab xml:id="c032L08" type="figure-group" n="L08">相去ルコト全ク三寸ナリ是レ</ab>
 <ab xml:id="c032L09" type="figure-group" n="L09">背兪篇ト相合ス</ab>
-<ab xml:id="c032L10" type="figure-group" n="L10">復<hi rend="small">タ</hi>下<hi rend="small">スレハ㆓</hi>一度<hi rend="small">ヲ㆒</hi>心<hi rend="small">ノ</hi>之兪也　云云</ab>
+<ab xml:id="c032L10" type="figure-group" n="L10">復<hi rend="small">タ</hi>下<hi rend="small"><unclear>タセハ</unclear>㆓</hi>一度<hi rend="small">ヲ㆒</hi>心<hi rend="small">ノ</hi>之兪也　云云</ab>
 <ab xml:id="c032L11" type="figure-group" n="L11">是レ背兪篇トアハズ按ズルニ心ノ之兪也以下ノ經文ウタ</ab>
 <pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/32"/>
-<ab xml:id="c033R01" type="column" n="R01">ガウラクハ缺語アラン背兪篇トアハズ先輩ノ註解モ詳</ab>
-<ab xml:id="c033R02" type="column" n="R02">カナラズ予コヽヲ以テ疑ヒヲ缺テ〆ヌ草度三隅ノ象ヲ</ab>
-<ab xml:id="c033R03" type="column" n="R03">用テ復<hi rend="small">タ</hi>下<hi rend="small">シ㆓</hi>一度<hi rend="small">ヲ㆒</hi>復<hi rend="small">タ</hi>下<hi rend="small">ス㆓</hi>一度<hi rend="small">ヲ㆒</hi>ノ法ヲ用ヒズ三隅象下ノ</ab>
+<ab xml:id="c033R01" type="column" n="R01">ガウラクハ缺語アラン背兪篇ト<unclear>ア</unclear>ハズ先輩ノ註解モ詳</ab>
+<ab xml:id="c033R02" type="column" n="R02">カナラズ予コヽヲ以テ疑ヒヲ缺テ<hi rend="small">㆑</hi><unclear>メ</unclear>、草度三隅ノ象ヲ</ab>
+<ab xml:id="c033R03" type="column" n="R03">用テ復<hi rend="small"><unclear>タ</unclear></hi>下<hi rend="small">シ㆓</hi>一度<hi rend="small">ヲ㆒</hi>復<hi rend="small">タ</hi>下<hi rend="small">ス㆓</hi>一度<hi rend="small">ヲ㆒</hi>ノ法ヲ用ヒズ三隅象下ノ</ab>
 <ab xml:id="c033R04" type="column" n="R04">兩隅ヲ用テ背兪ノ二行<hi rend="small">カウ</hi>ヲ量リテ其兩隅ノハシニ點ス</ab>
 <ab xml:id="c033R05" type="column" n="R05">兩兪アヒ去ルコト全ク三寸ナリ背兪篇トアヘリ故ニ背兪</ab>
 <ab xml:id="c033R06" type="column" n="R06">篇ヲ主トシ草度モ亦三隅ノ象下ノ兩隅ヲ用ルナリ五</ab>
-<ab xml:id="c033R07" type="column" n="R07">藏兪ニ點セハ背兪篇ニシタガイ某ノ兪ハ某ノ推下</ab>
-<ab xml:id="c033R08" type="column" n="R08">ニアリ幾度モ脊推ヲ數ヱ正シ詳ニシ誤ルコト勿レ譬ヘハ肝</ab>
+<ab xml:id="c033R07" type="column" n="R07">藏兪ニ點セハ背兪篇ニシタガイ某ノ兪ハ某ノ椎下</ab>
+<ab xml:id="c033R08" type="column" n="R08">ニアリ幾度モ脊推ヲ數エ正シ詳ニシ誤ルコト勿レ譬ヘ<unclear>ハ</unclear>肝</ab>
 <ab xml:id="c033R09" type="column" n="R09">兪ニ點セハ九ノ推ノ下脊中ニ假點シカノ三隅ノ象ヲ以テ</ab>
-<ab xml:id="c033R10" type="column" n="R10">竪テニ二ツニ折リ下兩隅ヲ合セ　如此折メノ下角ヲ</ab>
+<ab xml:id="c033R10" type="column" n="R10">竪テニ二ツニ折リ下兩隅ヲ合セ　脊中　如此折メノ下角ヲ</ab>
 <ab xml:id="c033L01" type="column" n="L01">假點ニ合セ左右ニヒラキ兩隅ノ端シニ點ス兩點相去ルコト全ク</ab>
-<ab xml:id="c033L02" type="column" n="L02">三寸ナリ二行<hi rend="small">カウ</hi>通〆皆是ニ倣ユ是レ予ガ臆說ニ非ス背</ab>
+<ab xml:id="c033L02" type="column" n="L02">三寸ナリ二行<hi rend="small">カウ</hi>通〆皆是ニ倣<unclear>エ</unclear>是レ予ガ臆說ニ非ス背</ab>
 <ab xml:id="c033L03" type="column" n="L03">兪形志ノ二篇並行シテ相悖ラザルナリ又一法アリ胸腹</ab>
-<ab xml:id="c033L04" type="column" n="L04">背ニ鍼灸ヲ施ス横ニ開ク骨度ノ寸法ハ其ノ兩乳ノ間ヲ</ab>
+<ab xml:id="c033L04" type="column" n="L04">背ニ鍼灸ヲ施ス横ニ開ク骨度ノ寸法ハ某ノ兩乳ノ間ヲ</ab>
 <ab xml:id="c033L05" type="column" n="L05">細紙ヲ以テ量リ八寸トス四ツニ折リ一折ヲ去ル三折ヲ取リマ</ab>
-<ab xml:id="c033L06" type="column" n="L06">ンナカヨリ二ツニ折ル偏<hi rend="small">カタ</hi>ヘ三寸ナリ折メヲ脊中ニアテ左右ニ</ab>
+<ab xml:id="c033L06" type="column" n="L06">ンナカヨリ二ツニ折ル偏<hi rend="small">カタ</hi><unclear>〻</unclear>三寸ナリ折メヲ脊中ニアテ左右ニ</ab>
 <ab xml:id="c033L07" type="column" n="L07">開キ其ハシヲ背ノ三行<hi rend="small">カウ</hi>トヲリトス譬ハ魄戶ニ點セハ三推</ab>
 <ab xml:id="c033L08" type="column" n="L08">ノ下脊中ニ假點シ彼ノ細紙ノ折メヲ假點ニアテ左右ニ開キ</ab>
-<ab xml:id="c033L09" type="column" n="L09">其端ニ點ス三行<hi rend="small">カウ</hi>通リ各兪皆コレニ倣ユ三行ハ上附<hi rend="small">フ</hi>分<hi rend="small">ブン</hi>ヨリ</ab>
-<ab xml:id="c033L10" type="column" n="L10">下秩<hi rend="small">チツ</hi>邊<hi rend="small">ヘン</hi>ニ至リ各脊中ヲ相去ルコト三寸ナリ二行ハ上ミ大杼</ab>
+<ab xml:id="c033L09" type="column" n="L09">其端ニ點ス三行<hi rend="small">カウ</hi>通リ各兪皆コレニ倣<unclear>エ</unclear>三行ハ上附<hi rend="small">フ</hi>分<hi rend="small">ブン</hi>ヨリ</ab>
+<ab xml:id="c033L10" type="column" n="L10">下秩<hi rend="small">チツ</hi>邊<hi rend="small">ヘン</hi>ニ至リ各脊中ヲ相去ルコト三<unclear>寸ナ</unclear>リ二行ハ上ミ大杼</ab>
 <pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/33"/>
 <ab xml:id="c034R01" type="column" n="R01">ヨリ白環ニ至リ脊中ヲ相去コト各一寸五分ナリ皆兩乳八</ab>
-<ab xml:id="c034R02" type="column" n="R02">寸ノ骨度ヲ用ユ二行三行ニ點セハ背兪篇ニ說ク所ノ如ク</ab>
+<ab xml:id="c034R02" type="column" n="R02">寸ノ骨度ヲ用ユ二行三行ニ點セハ背兪篇ニ說ク所ノ如シ</ab>
 <ab xml:id="c034R03" type="column" n="R03">肺兪ハ三焦ノ間ニアリト云ハ三推ノ下四推ノ上脊中ニ假リ</ab>
-<ab xml:id="c034R04" type="column" n="R04">點シ點ヨリ横ニ開クコト一寸五分ナリ肺兪以下コレニ倣ユ脊</ab>
+<ab xml:id="c034R04" type="column" n="R04">點シ點ヨリ横ニ開クコト一寸五分ナリ肺兪以下コレニ倣エ脊</ab>
 <ab xml:id="c034R05" type="column" n="R05">推ヲ數ルコト再三詳ニシ差フコト勿レ</ab>
 <ab xml:id="c034R06" type="column" n="R06">○十七脊骨二十一節アリ大推ヨリ尾骶骨ニ至リ長サ三尺ナリ上ミ</ab>
 <ab xml:id="c034R07" type="column" n="R07">七節中七節下七節長短同シカラズ中七節ハ推節ナ</ab>
-<ab xml:id="c034R08" type="column" n="R08">ガシ上七節ハ中ヨリ短ク下七節ハ又短シ按スルニ馬蒔</ab>
+<ab xml:id="c034R08" type="column" n="R08">ガシ上七節ハ中ヨリ短ク下七節ハ又短シ按スル<unclear>ニ甲</unclear>乙</ab>
 <ab xml:id="c034R09" type="column" n="R09">經註證發微類經等ニ脊節ノ長短ヲ說クコト詳ナリ</ab>
 <ab xml:id="c034R10" type="column" n="R10">類註ニ曰上節各長一寸四分分ノ一即チ一寸四分一釐ナ</ab>
 <ab xml:id="c034L01" type="column" n="L01">リ共九寸八分七釐中七節各長一寸六分一厘共一尺</ab>
 <ab xml:id="c034L02" type="column" n="L02">一寸二分七厘第十四節與臍平也下七節各長一寸</ab>
 <ab xml:id="c034L03" type="column" n="L03">二分六釐共八寸八分二厘總共二尺九寸九分六釐未</ab>
-<ab xml:id="c034L04" type="column" n="L04">足四厘者有零未盡云愚按スルニ脊推ヲ己數ユガタ</ab>
-<ab xml:id="c034L05" type="column" n="L05">シ三子ノ說尤モ是ナリ然𪜈初學其真ニ當リガタシ予コ</ab>
+<ab xml:id="c034L04" type="column" n="L04">足四厘者有零未盡云愚按スルニ脊推尤モ數エガタ</ab>
+<ab xml:id="c034L05" type="column" n="L05">シ三子ノ說尤モ是ナリ然𪜈初學其眞ニ當リガタシ予コ</ab>
 <ab xml:id="c034L06" type="column" n="L06">レヲ師ニ得タリ別ニ口授アリ</ab>
 <ab xml:id="c034L07" type="column" n="L07">○十八或人問テ曰吾子カ云フトコロノ草度ノ法二寸ヲ以テ法トシ</ab>
 <ab xml:id="c034L08" type="column" n="L08">四角ニ作リ二寸四方トシ是ヲ斜メニ折リ角ト角ト合セテ三隅</ab>
-<ab xml:id="c034L09" type="column" n="L09">ノ象トナスト云フ經文ニ見ヱズ證トスヘキナシ恐クハ臆說ナラ</ab>
-<ab xml:id="c034L10" type="column" n="L10">ン乎答テ曰經文ノ蘊奧容易ニ曉スヘカラズ篤ク學ヒ深ク思ヒ</ab>
+<ab xml:id="c034L09" type="column" n="L09">ノ象トナスト云フ經文ニ見エズ證トスベキナシ恐クハ臆說ナラ</ab>
+<ab xml:id="c034L10" type="column" n="L10">ン乎答テ曰經文ノ<unclear>蘊</unclear>奧容易ニ曉スベ<unclear>カラ</unclear>ズ篤ク學ヒ深ク思ヒ</ab>
 <pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/34"/>
-<ab xml:id="c035R01" type="column" n="R01">久クシテ然後ニ意味ノ深長ヲ覺ヘシ去<hi rend="small">リ㆑</hi>半<hi rend="small">ヲ</hi>已<hi rend="small">ハリ</hi>即<hi rend="small">チ</hi>以<hi rend="small">㆓</hi>兩隅<hi rend="small">ヲ㆒</hi>相</ab>
+<ab xml:id="c035R01" type="column" n="R01">久フシテ然後ニ意味ノ深長ヲ覺ベシ去<hi rend="small">リ㆑</hi>半<hi rend="small">ヲ</hi>已<hi rend="small">ハリ</hi>即<hi rend="small">チ</hi>以<hi rend="small">㆓</hi>兩隅<hi rend="small">ヲ㆒</hi>相</ab>
 <ab xml:id="c035R02" type="column" n="R02">柱ストキハ柱セザル前去<hi rend="small">ル㆑</hi>半<hi rend="small">ヲ</hi>是ヲ法トシ四方ニ作リ已リ兩隅ヲ</ab>
-<ab xml:id="c035R03" type="column" n="R03">以テ相柱スヘシ柱スルトキハ三隅ノ象トナル蓋シ三隅ノ象四隅</ab>
+<ab xml:id="c035R03" type="column" n="R03">以テ相柱スベシ柱スルトキハ三隅ノ象トナル蓋シ三隅ノ象四隅</ab>
 <ab xml:id="c035R04" type="column" n="R04">ヨリ生ス四角ナルモノ角ト角トヲ合テ三角生ス是レ四隅文中ニ</ab>
-<ab xml:id="c035R05" type="column" n="R05">含<hi rend="small">ガン</hi>蓄<hi rend="small">チク</hi>ス古文辭ノ語意カクノ如シ學者熟讀玩味シ後得ヘシ</ab>
+<ab xml:id="c035R05" type="column" n="R05">含<hi rend="small">ガン</hi>蓄<hi rend="small"><unclear>キク</unclear></hi>ス古文辭ノ語意カクノ如シ學者熟讀玩味シ後得ベシ</ab>
 <ab xml:id="c035R06" type="column" n="R06">○柱ノ字字彙ニ本音直呂切音除上聲楹也家ノ柱</ab>
-<ab xml:id="c035R07" type="column" n="R07">ヲナリ又腫與切音主掌<hi rend="small">シヤウ</hi>也掌ハ邪柱ナリ邪ノ</ab>
+<ab xml:id="c035R07" type="column" n="R07">ラナリ又腫與切音主牚<hi rend="small">トウ</hi>也牚ハ邪柱ナリ邪ノ</ab>
 <ab xml:id="c035R08" type="column" n="R08">字ナヽメト訓ス邪柱ハハシラノ斜ニユガミタルナリ經文ノ</ab>
 <ab xml:id="c035R09" type="column" n="R09">相柱ストハ相ハアヒ對スル義ナリ二本ノ邪柱アヒ對スレバ</ab>
 <ab xml:id="c035R10" type="column" n="R10">上ミ尖リ下ヒロシ鱗ノナリノ如ク琴ノ柱<hi rend="small">ヂ</hi>ニ似タリ故柱ト云</ab>
-<ab xml:id="c035L01" type="figure-group" n="L01">○十九張介賓考ル草度三隅ノ象經旨ニ彷<hi rend="small">ホウ</hi>彿<hi rend="small">フツ</hi>タリトイヘ𪜈其</ab>
+<ab xml:id="c035L01" type="figure-group" n="L01">○十九張介賓考ルハ蓋度三隅ノ象經旨ニ彷<hi rend="small">ホウ</hi>彿<hi rend="small">フツ</hi>タリトイヘ𪜈其</ab>
 <ab xml:id="c035L02" type="figure-group" n="L02">象竪<hi rend="small">タテ</hi>長ク横<hi rend="small">ヨコ</hi>廣シ圖左リノ如シ</ab>
 <ab xml:id="c035L03" type="figure-group" n="L03">四寸</ab>
-<ab xml:id="c035L04" type="figure-group" n="L04">四寸</ab>
+<ab xml:id="c035L04" type="figure-group" n="L04">四<unclear>寸</unclear></ab>
 <ab xml:id="c035L05" type="figure-group" n="L05">四寸</ab>
 <ab xml:id="c035L06" type="figure-group" n="L06">八寸中折ノ長草ヲタテニ立テ四寸ノ短草ヲ</ab>
 <ab xml:id="c035L07" type="figure-group" n="L07">下ニヲキ中折ノ兩端ニ加エテ三角ノ象トナ</ab>
 <ab xml:id="c035L08" type="figure-group" n="L08">ス此ノ圖ヲ以テ背ノ兪穴ヲ量ルトキハ穴處ノビテ各々其</ab>
 <ab xml:id="c035L09" type="figure-group" n="L09">本位ニアタラズ背兪篇トアハズ用ヒガタシ</ab>
 <ab xml:id="c035L10" type="figure-group" n="L10">○予ガ考ル草度三隅ノ象下ノ兩隅相去ルコト三寸背兪篇ニ</ab>
-<ab xml:id="c035L11" type="figure-group" n="L11">合スト云ヱ𪜈タテ短ク〆肺兪以下復タ一度ヲ下スノ法ニ</ab>
+<ab xml:id="c035L11" type="figure-group" n="L11">合スト云ヱ𪜈タテ短クシテ肺兪以下復タ一度ヲ下スノ法ニ</ab>
 <ab xml:id="c035L12" type="figure-group" n="L12">アハズ彼ニ因テ是ヲ見レハ草度ノ法疑ヒアリテ用ヒガタシ斯</ab>
 <ab xml:id="c035L13" type="figure-group" n="L13">以ソノ疑ヲ闕ヒテ用ヒズ背兪篇疑ナキヲ以テ正キ據トシ二行<hi rend="small">カウ</hi></ab>
 <pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/35"/>
 <ab xml:id="c036R01" type="column" n="R01">脊中ヨリ一寸五分三行<hi rend="small">カウ</hi>脊中ヨリ三寸トスルコト是レ經ノ</ab>
 <ab xml:id="c036R02" type="column" n="R02">本旨ナリ疑フコト勿レ蓋シ兪穴ヲ取ルニ其ノ兪ハ某推下ノ</ab>
-<ab xml:id="c036R03" type="column" n="R03">左右ニアリ能推節ヲ數ユ正シ取ルヘシ推節數ユ難シ口授アリ</ab>
+<ab xml:id="c036R03" type="column" n="R03">左右ニアリ能推節ヲ數エ正シ取ルベシ推節數エ難シ口授アリ</ab>
 <ab xml:id="c036R04" type="column" n="R04">○二十再按草度ノ法介賓經旨ヲ觀ルコト錯レリ故ニ草度ノ法</ab>
 <ab xml:id="c036R05" type="column" n="R05">象四寸三面ノ形象トナル是レヲ以テ五藏ノ兪穴ヲ量ル兩穴</ab>
-<ab xml:id="c036R06" type="column" n="R06">相ヒ去ルコト四寸ナリ尚又四寸トナスヘキノ証トシ背兪篇ニ所謂</ab>
-<ab xml:id="c036R07" type="column" n="R07">皆俠<hi rend="small">サシハサンテ㆑</hi>脊<hi rend="small">ヲ</hi>相<hi rend="small">ヒ</hi>去<hi rend="small">コト</hi>三寸所<hi rend="small">ロ</hi>ト云フヲ據トシ圖翼曰云云前ニ見ユ</ab>
-<ab xml:id="c036R08" type="column" n="R08">タリ其<hi rend="small">ノ</hi>俠<hi rend="small">ム㆑</hi>脊<hi rend="small">ヲ</hi>ト云經文ニ因テ脊骨一寸除<hi rend="small">キ</hi>脊外ヨリ量ルトハ</ab>
-<ab xml:id="c036R09" type="column" n="R09">經旨ニ非ス自見臆說ナリ予經文中ヲ閱ルニ俠ト云字ヲ</ab>
+<ab xml:id="c036R06" type="column" n="R06">相ヒ去ルコト四寸ナリ尚又四寸トナスベキノ証トシ背兪篇ニ所謂</ab>
+<ab xml:id="c036R07" type="column" n="R07">皆俠<hi rend="small">サシハサンテ㆑</hi>脊<hi rend="small">ヲ</hi>相<hi rend="small">ヒ</hi>去<hi rend="small">コト</hi>三寸所<hi rend="small">ロ</hi>ト云フヲ據トシ圖翼曰云云前ニ見エ</ab>
+<ab xml:id="c036R08" type="column" n="R08">タリ其<hi rend="small">ノ</hi>俠<hi rend="small">ム㆑</hi>脊<hi rend="small">ヲ</hi>ト云經文ニ因テ脊骨一寸除キ脊外ヨリ量ル<unclear>者</unclear></ab>
+<ab xml:id="c036R09" type="column" n="R09">經旨ニ非ス自見臆說ナリ予經文中ヲ閱ルニ俠ノ字ヲ</ab>
 <ab xml:id="c036R10" type="column" n="R10">加フコト背兪篇ノミニ非ス氣府論足ノ陽明曰俠<hi rend="small">ムト㆓</hi>鳩尾ノ外<hi rend="small">ヲ㆒</hi></ab>
 <ab xml:id="c036L01" type="column" n="L01">云云俠<hi rend="small">ム㆓</hi>胃脘<hi rend="small">ヲ㆒</hi>云云俠<hi rend="small">ム㆑</hi>臍<hi rend="small">ヲ</hi>云云下<hi rend="small">ルコト㆑</hi>臍<hi rend="small">ヲ</hi>二寸俠<hi rend="small">ム㆑</hi>之<hi rend="small">ヲ</hi>云云此</ab>
-<ab xml:id="c036L02" type="column" n="L02">俠也是ヲノゾカバ何ン寸トシテ除クヘキヤ介賓コレヲ如何</ab>
-<ab xml:id="c036L03" type="column" n="L03">學者コレヲ思ヘ脊骨ハ中ニ在リ二行<hi rend="small">カウ</hi>三行ソノ兩旁ヲ</ab>
-<ab xml:id="c036L04" type="column" n="L04">メクル鳩尾胃脘臍トモニ中ニ在リ胃經ソノ兩旁ヲメ</ab>
+<ab xml:id="c036L02" type="column" n="L02">俠也是ヲノゾカバ何ン寸トシ除クベキヤ介賓コレヲ如何</ab>
+<ab xml:id="c036L03" type="column" n="L03">學者コレヲ思ヘ脊骨ハ中ニ在リ二行<hi rend="small">カウ</hi>三行ソノ兩旁<unclear>ヲ</unclear></ab>
+<ab xml:id="c036L04" type="column" n="L04">メグル鳩尾胃脘臍トモニ中ニ在リ胃經ソノ兩旁ヲメ</ab>
 <ab xml:id="c036L05" type="column" n="L05">クル故ニ俠ト云フナリ俠ノ字深意ナシ介賓ガ說恐</ab>
-<ab xml:id="c036L06" type="column" n="L06">ラクハ經旨ニアラズ故ニ予脊骨ヲノゾカズ脊中ヨリハカ</ab>
+<ab xml:id="c036L06" type="column" n="L06">ラクハ經旨ニアラズ故ニ予脊骨ヲノゾカズ脊中ヨリ<unclear>ハカ</unclear></ab>
 <ab xml:id="c036L07" type="column" n="L07">ル者此レガタメナリ</ab>
 <ab xml:id="c036L08" type="column" n="L08">骨度正誤圖說終</ab>
 <ab xml:id="c036L09" type="column" n="L09">江戸日本橋通三町目</ab>
-<ab xml:id="c036L10" type="column" n="L10">書肆　須原屋平左衞門</ab>
+<ab xml:id="c036L10" type="column" n="L10">書肆　須原屋平左衛門</ab>
 <pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/36"/>
 <ab xml:id="c037L01" type="column" n="L01">骨度正誤跋</ab>
-<ab xml:id="c037L02" type="column" n="L02">醫<hi rend="small">ハ</hi>民命<hi rend="small">ノ</hi>所<hi rend="small">㆑</hi>係<hi rend="small">ル</hi>任重<hi rend="small">ク</hi>業博<hi rend="small">シ</hi>爲<hi rend="small">ル㆓</hi>其<hi rend="small">ノ</hi>術<hi rend="small">ヲ㆒</hi>内經<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>本<hi rend="small">ト</hi>方藥<hi rend="small">ヲ</hi>爲</ab>
-<ab xml:id="c037L03" type="column" n="L03"><hi rend="small">㆑</hi>末<hi rend="small">ト</hi>病論定<hi rend="small">テ㆒</hi>而治療立<hi rend="small">チ</hi>本末明<hi rend="small">テ</hi>而治療施<hi rend="small">ス</hi>譬<hi rend="small">フ㆔</hi>諸<hi rend="small">レヲ</hi>大匠<hi rend="small">ノ</hi></ab>
-<ab xml:id="c037L04" type="column" n="L04">作<hi rend="small">ルニ㆓</hi>于廣廈堂宇<hi rend="small">ヲ㆒</hi>規矩準繩得<hi rend="small">テ㆑</hi>心應<hi rend="small">ス㆑</hi>手<hi rend="small">ニ</hi>無<hi rend="small">シ㆓</hi>施<hi rend="small">トシテ</hi>而不可<hi rend="small">㆒</hi></ab>
+<ab xml:id="c037L02" type="column" n="L02">醫<hi rend="small">ハ</hi>民命<hi rend="small">ノ</hi>所<hi rend="small">㆑</hi>係<hi rend="small">ル</hi>任重<hi rend="small">ク</hi>業博<hi rend="small">シ</hi>爲<hi rend="small">ル㆓</hi>其<hi rend="small">ノ</hi>術<hi rend="small">㆒</hi>内經<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>本<hi rend="small">ト</hi>方藥<hi rend="small">ヲ</hi>爲</ab>
+<ab xml:id="c037L03" type="column" n="L03"><hi rend="small">㆑</hi>末<hi rend="small">ト</hi>病論定<hi rend="small">テ㆒</hi>而治療立<hi rend="small">チ</hi>本末明<hi rend="small">テ</hi>而治療施<hi rend="small">ス</hi>譬<hi rend="small">フ㆔</hi>諸<hi rend="small">レヲ</hi>大匠<hi rend="small"><unclear>ノ</unclear></hi></ab>
+<ab xml:id="c037L04" type="column" n="L04">作<hi rend="small">ルニ㆓</hi>于廣廈堂宇<hi rend="small">ヲ㆒</hi>規矩準繩得<hi rend="small">テ㆑</hi>心應<hi rend="small">ス㆑</hi>手<hi rend="small">ニ</hi>無<hi rend="small">シ㆓</hi>施<hi rend="small"><unclear>トシ</unclear></hi>而不可<hi rend="small">㆒</hi></ab>
 <ab xml:id="c037L05" type="column" n="L05">也故<hi rend="small">ニ</hi>醫<hi rend="small">シ㆑</hi>國<hi rend="small">ヲ</hi>濟<hi rend="small">フ㆓</hi>天下<hi rend="small">ヲ㆒</hi>之名<hi rend="small">アリ</hi>也漢唐<hi rend="small">ノ</hi>之間諸名家出<hi rend="small">テ</hi>而</ab>
-<ab xml:id="c037L06" type="column" n="L06">從<hi rend="small">テ㆓</hi>内經<hi rend="small">ニ㆒</hi>有<hi rend="small">リモ㆑</hi>不<hi rend="small">ル㆑</hi>失<hi rend="small">ハ㆓</hi>其<hi rend="small">ノ</hi>義<hi rend="small">ヲ㆒</hi>者<hi rend="small">㆖</hi>矣歷<hi rend="small">㆑</hi>世<hi rend="small">ヲ</hi>到<hi rend="small">リ㆓</hi>今日<hi rend="small">ニ㆒</hi>醫家者流</ab>
-<ab xml:id="c037L07" type="column" n="L07">勃然<hi rend="small">トシテ㆓</hi>于世<hi rend="small">ニ㆒</hi>立<hi rend="small">テ㆑</hi>功<hi rend="small">ヲ</hi>爭<hi rend="small">フ㆑</hi>名<hi rend="small">ヲ</hi>診候<hi rend="small">ノ</hi>之務<hi rend="small">ムル</hi>摩<hi rend="small">テ㆑</hi>頂<hi rend="small">キヲ</hi>放<hi rend="small">テ㆑</hi>踵<hi rend="small">ニ</hi>無<hi rend="small">ク㆑</hi>不<hi rend="small">ルコト㆑</hi>盡<hi rend="small">サ</hi></ab>
+<ab xml:id="c037L06" type="column" n="L06">從<hi rend="small">テ㆓</hi>内經<hi rend="small">ニ㆒</hi>有<hi rend="small">リ<unclear>モ</unclear></hi>不<hi rend="small">ル㆑</hi>失<hi rend="small">ハ㆓</hi>其<hi rend="small">ノ</hi>義<hi rend="small">ヲ㆒</hi>者<hi rend="small">㆖</hi>矣歷<hi rend="small">㆑</hi>世<hi rend="small">ヲ</hi>到<hi rend="small">リ㆓</hi>今日<hi rend="small">ニ㆒</hi>醫家者流</ab>
+<ab xml:id="c037L07" type="column" n="L07">勃<hi rend="small">㆓</hi>然<hi rend="small">トシテ</hi>于世<hi rend="small">ニ㆒</hi>立<hi rend="small">テ㆑</hi>功<hi rend="small">ヲ</hi>爭<hi rend="small">フ㆑</hi>名<hi rend="small">ヲ</hi>診候<hi rend="small">ノ</hi>之務<hi rend="small">ムル</hi>摩<hi rend="small">テ㆑</hi>頂<hi rend="small">キヲ</hi>放<hi rend="small"><unclear>マテ</unclear>㆑</hi>踵<hi rend="small">スニ</hi>無<hi rend="small"><unclear>シ</unclear>㆑</hi>不<hi rend="small">ル㆑</hi>盡<hi rend="small">サ</hi></ab>
 <ab xml:id="c037L08" type="column" n="L08">惟方是<hi rend="small">レ</hi>求<hi rend="small">メ</hi>惟治是<hi rend="small">レ</hi>求<hi rend="small">ム</hi>蓋<hi rend="small">シ</hi>治療<hi rend="small">ノ</hi>之要雖<hi rend="small">モ㆑</hi>在<hi rend="small">ト㆓</hi>于方藥<hi rend="small">ニ㆒</hi>捨<hi rend="small">テ</hi></ab>
 <ab xml:id="c037L09" type="column" n="L09"><hi rend="small">㆑</hi>本<hi rend="small">ヲ</hi>務<hi rend="small">ム㆑</hi>末<hi rend="small">ヲ</hi>雖<hi rend="small">モ㆑</hi>多<hi rend="small">シト㆓</hi>奚<hi rend="small">ヲカ</hi>爲<hi rend="small">ンヤ</hi>乎同寮宗占平素讀<hi rend="small">ム㆓</hi>内經<hi rend="small">ヲ㆒</hi>精力</ab>
 <ab xml:id="c037L10" type="column" n="L10">過絶<hi rend="small">ス㆑</hi>人<hi rend="small">ニ</hi>遂<hi rend="small">ニ</hi>得<hi rend="small">タリ㆓</hi>其<hi rend="small">ノ</hi>旨統<hi rend="small">ヲ㆒</hi>嘗<hi rend="small">テ</hi>著<hi rend="small">ス㆓</hi>骨度正誤<hi rend="small">ヲ㆒</hi>又素問血氣</ab>
 <pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/37"/>
-<ab xml:id="c038R01" type="column" n="R01">形志篇草度<hi rend="small">ノ</hi>之文簡約<hi rend="small">ニシテ</hi>而旨意深淵讀<hi rend="small">ム</hi>者難<hi rend="small">シス㆑</hi>爲類</ab>
-<ab xml:id="c038R02" type="column" n="R02">經草度<hi rend="small">ノ</hi>解雖<hi rend="small">モ㆓</hi>張氏聰惠辨博<hi rend="small">ト㆒</hi>未<hi rend="small">タ㆑</hi>盡<hi rend="small">サ㆑</hi>焉於<hi rend="small">テ㆑</hi>是<hi rend="small">ニ</hi>乎草度<hi rend="small">ノ</hi></ab>
-<ab xml:id="c038R03" type="column" n="R03">之方象出<hi rend="small">メ㆑</hi>圖<hi rend="small">ヲ</hi>而書<hi rend="small">メ㆓</hi>於所<hi rend="small">ヲ㆑</hi>得<hi rend="small">ル㆒</hi>以<hi rend="small">テ</hi>辨解<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>大<hi rend="small">ヒニ</hi>發明<hi rend="small">メ㆓</hi>經旨<hi rend="small">ヲ㆒</hi></ab>
-<ab xml:id="c038R04" type="column" n="R04">無<hi rend="small">シ㆓</hi>餘蘊<hi rend="small">㆒</hi>矣使<hi rend="small">ム㆓</hi>學者<hi rend="small">ヲシテ</hi>易<hi rend="small">ク㆑</hi>曉<hi rend="small">ラ</hi>指如<hi rend="small">㆑</hi>掌<hi rend="small">ヲ</hi>察<hi rend="small">タラ㆑</hi>目也發<hi rend="small">ス㆓</hi>先輩<hi rend="small">ノ</hi>之所<hi rend="small">ノ</hi></ab>
-<ab xml:id="c038R05" type="column" n="R05"><hi rend="small">㆓</hi>未<hi rend="small">タル㆑</hi>發<hi rend="small">セ㆒</hi>也誠<hi rend="small">ニ</hi>不朽<hi rend="small">ノ</hi>之確言也嗚呼經<hi rend="small">ノ</hi>之蘊奧非<hi rend="small">シテハ㆓</hi>闇記</ab>
-<ab xml:id="c038R06" type="column" n="R06">研究日久<hi rend="small">キニ㆒</hi>豈<hi rend="small">ニ</hi>可<hi rend="small">ンヤ㆑</hi>其<hi rend="small">レ</hi>得<hi rend="small">㆑</hi>乎骨度正誤形志篇草度方</ab>
-<ab xml:id="c038R07" type="column" n="R07">解合<hi rend="small">セテ</hi>而著<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>發<hi rend="small">メ㆓</hi>張氏<hi rend="small">カ</hi>之未<hi rend="small">タルヲ㆑</hi>備<hi rend="small">ハラ㆒</hi>而遂<hi rend="small">ニ</hi>成<hi rend="small">ス㆓</hi>一家<hi rend="small">ノ</hi>言<hi rend="small">ヲ㆒</hi>者也</ab>
+<ab xml:id="c038R01" type="column" n="R01">形志篇草度<hi rend="small">ノ</hi>之文簡約<hi rend="small">ニシテ</hi>而旨意深淵讀<hi rend="small">ム</hi>者難<hi rend="small">シス㆓</hi>爲類</ab>
+<ab xml:id="c038R02" type="column" n="R02">經草度<hi rend="small">ノ</hi>解雖<hi rend="small">モ㆓</hi>張氏聰惠辨博<hi rend="small">ト㆒</hi>未<hi rend="small">タ㆑</hi>盡<hi rend="small">サ</hi>焉於<hi rend="small">テ㆑</hi>是<hi rend="small">ニ</hi>乎草度<hi rend="small">ノ</hi></ab>
+<ab xml:id="c038R03" type="column" n="R03">之方象出<hi rend="small">メ㆑</hi>圖<hi rend="small">ヲ</hi>而書<hi rend="small">メ㆓</hi>於所<hi rend="small">ヲ㆑</hi>得<hi rend="small">ル㆒</hi>以<hi rend="small">テ</hi>辨解<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>大<hi rend="small">ヒニ</hi>發<hi rend="small">㆓</hi>明<hi rend="small">メ</hi>經旨<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c038R04" type="column" n="R04">無<hi rend="small">シ㆓</hi>餘蘊<hi rend="small">㆒</hi>矣使<hi rend="small">ム㆓</hi>學者<hi rend="small">ヲシテ</hi>易<hi rend="small">ク㆑</hi>曉<hi rend="small">シ</hi>指<hi rend="small">如㆑</hi>掌<hi rend="small">ヲ</hi>察<hi rend="small">タラ㆑</hi>目<hi rend="small">㆒</hi>也發<hi rend="small">ス㆓</hi>先輩<hi rend="small">ノ</hi>之所<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c038R05" type="column" n="R05"><hi rend="small">㆓</hi>未<hi rend="small">タル㆑</hi>發<hi rend="small">セ㆒</hi>也誠<hi rend="small">ニ</hi>不朽<hi rend="small">ノ</hi>之確言也嗚呼經<hi rend="small">ノ</hi>之蘊奧非<hi rend="small">ンハ㆓</hi>闇記</ab>
+<ab xml:id="c038R06" type="column" n="R06">研究日久<hi rend="small">キニ㆒</hi>豈<hi rend="small">ニ</hi>可<hi rend="small">ンヤ㆑</hi>其<hi rend="small">レ</hi>得<hi rend="small">㆒</hi>乎骨度正誤形志篇草度方</ab>
+<ab xml:id="c038R07" type="column" n="R07">解合<hi rend="small">セテ</hi>而著<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>發<hi rend="small">メ㆓</hi>張氏<hi rend="small">カ</hi>之未<hi rend="small">タルヲ㆑</hi>備<hi rend="small">ハラ㆒</hi>而遂<hi rend="small">ヒニ</hi>成<hi rend="small">ス㆓</hi>一家<hi rend="small">ノ</hi>言<hi rend="small">ヲ㆒</hi>者也</ab>
 <ab xml:id="c038R08" type="column" n="R08">寶曆二年壬申五月七日　與<hi rend="small">忠廣</hi>玄伸書<hi rend="small">ス㆓</hi>于東都</ab>
 <ab xml:id="c038R09" type="column" n="R09">茅坡園<hi rend="small">ニ㆒</hi></ab>
 <pb n="039" facs="https://kokusho.nijl.ac.jp/biblio/300055350/canvas/38"/>
