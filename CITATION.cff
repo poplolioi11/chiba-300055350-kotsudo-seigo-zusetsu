@@ -1,0 +1,48 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《骨度正誤圖説》（村上宗占，寶曆二年跋，千葉大學附屬圖書館亥鼻分館，國書 300055350） / Kotsudo seigo zusetsu — Body Measurements and Medical Illustrations in Edo Japan",
+  "doi": "10.5281/zenodo.25424357",
+  "version": "0.1.0",
+  "date-released": "2026-12-20",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "東亞醫學",
+    "East Asian medicine",
+    "鍼灸史",
+    "History of acupuncture",
+    "人體測量史",
+    "History of anthropometry",
+    "身體史",
+    "History of the body",
+    "醫學插圖",
+    "Medical illustration",
+    "解剖學史",
+    "History of anatomy",
+    "度量衡史",
+    "History of measurement",
+    "江戶時代",
+    "Edo period",
+    "漢文訓讀",
+    "Kanbun kundoku",
+    "古籍轉錄",
+    "Historical transcription",
+    "數位人文",
+    "Digital humanities",
+    "骨度正誤",
+    "Kotsudo seigo"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055350-kotsudo-seigo-zusetsu",
+  "license": "CC-BY-4.0"
+}
