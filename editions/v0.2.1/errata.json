@@ -1,0 +1,72 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25425062",
+  "concept_doi": "10.5281/zenodo.25424356",
+  "base_archive_sha256": "49b3b3a337bc91caafee783f36b7d0997d3f3bc698b1604df621a20b834cf052",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 7,
+      "unit": "007L05",
+      "start": 5,
+      "end": 6,
+      "before": "兪",
+      "after": "俞",
+      "decision": "採用",
+      "reason": "人字頭下，右側豎鉤可見。",
+      "source_image_sha256": "2fc0abb169c46bb640c620f561c3a1228f4e470edb168a7e27f069ec276fac4d",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055350/v4/CBUL/CBUL-10965/CBUL-10965-00006.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1470,
+        683,
+        1676,
+        3132
+      ],
+      "bbox_image_sha256": "2fc0abb169c46bb640c620f561c3a1228f4e470edb168a7e27f069ec276fac4d"
+    },
+    {
+      "id": "C002",
+      "frame": 5,
+      "unit": "005L05",
+      "start": 4,
+      "end": 5,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "血下點筆上起，為字。",
+      "source_image_sha256": "e04a4000304880926a4daf44d921c86ba78b3fde755e19d3b593831b4c3b875d",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055350/v4/CBUL/CBUL-10965/CBUL-10965-00004.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1362,
+        653,
+        1588,
+        3138
+      ],
+      "bbox_image_sha256": "e04a4000304880926a4daf44d921c86ba78b3fde755e19d3b593831b4c3b875d"
+    },
+    {
+      "id": "C003",
+      "frame": 28,
+      "unit": "028L03",
+      "start": 10,
+      "end": 11,
+      "before": "兪",
+      "after": "俞",
+      "decision": "採用",
+      "reason": "之下字內側雙豎鉤形。",
+      "source_image_sha256": "ab4832bfad9121ca21e25b19bdd3dab52e0d0d97a403cd85181f4360e8eb097f",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055350/v4/CBUL/CBUL-10965/CBUL-10965-00027.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1848,
+        622,
+        2055,
+        3144
+      ],
+      "bbox_image_sha256": "ab4832bfad9121ca21e25b19bdd3dab52e0d0d97a403cd85181f4360e8eb097f"
+    }
+  ]
+}
